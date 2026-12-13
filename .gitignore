@@ -1,6 +1,7 @@
 # Godot 缓存与导出产物
 /.godot/
 /export/
+/tests/
 *.app
 *.dmg
 .DS_Store
