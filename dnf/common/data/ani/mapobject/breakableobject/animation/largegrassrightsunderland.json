@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/breakableobject/animation/largegrassrightsunderland.ani","loop":1,"frames":[{"delay":150,"pos":[-22,-88],"dmg":[[-13,-8,0,26,16,83]],"img":["map/breakableobject/grass1sunderland",5]},{"delay":150,"pos":[-22,-88],"dmg":[[-13,-8,0,26,16,83]],"img":["map/breakableobject/grass1sunderland",6]}],"total_ms":300}

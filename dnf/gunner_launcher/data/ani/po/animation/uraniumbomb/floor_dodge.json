@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/uraniumbomb/floor_dodge.ani","loop":0,"frames":[{"delay":0,"pos":[-228,-82],"fx":2},{"delay":1100,"pos":[-228,-82],"fx":2,"img":["character/gunner/effect/uraniumbomb/floor",1]},{"delay":0,"pos":[-228,-82],"rgba":[255,255,255,0],"fx":2,"img":["character/gunner/effect/uraniumbomb/floor",1]}],"total_ms":1100}

@@ -1,0 +1,88 @@
+{
+ "_说明": "死亡之塔（开发文档“死亡之塔”）。楼层 / APC 数据由 tools/build_tower.py 生成到 assets_gen/tower/；每层固定 APC 见 data/tower/floor_apcs.json。这里只放规则与估值。",
+ "_open_types": "开放的楼层类型：apc = 纯 APC 层（固定 / 随机）；monster = 纯怪物层；mixed = 怪物 + APC。二期起全部开放（45 层）；去掉某类型即跳过该类楼层，开放层按顺序连起来打（一期只开 apc）。",
+ "open_types": [
+  "apc",
+  "monster",
+  "mixed"
+ ],
+ "_start_unlock": "起始楼层按该职业历史最高段位解锁：[楼层, 需要的 best_rank]（rank 10 = 1 段，15 = 6 段，20 = 至尊 1，25 = 至尊 6）。起始层未开放时从它之后第一个开放层开始。",
+ "start_unlock": [
+  [
+   1,
+   0
+  ],
+  [
+   11,
+   10
+  ],
+  [
+   21,
+   15
+  ],
+  [
+   31,
+   20
+  ],
+  [
+   41,
+   25
+  ]
+ ],
+ "_apc_stats": "APC 属性 = 公平决斗场面板 × 等级曲线（levels.json 的 stat_scale 按 APC 原等级线性插值，42 级以下按同斜率外推，不低于 level_min_scale）× 楼层系数（1 + (层 − 1) × floor_scale_per_floor）。原等级还决定能用哪些技能（觉醒 48 级）。全部为估值。0.005 时 45 层 ≈ 1.22；探针（高手 AI 代打 Lv60）：2~24 层轻松，38~39 层勉强通过、剩 10~50% HP，30 层（两个 Lv50 同时上）十几秒倒下。",
+ "level_min_scale": 0.35,
+ "floor_scale_per_floor": 0.005,
+ "_ai_tiers": "各层 APC 的 AI 行为参数档（data/ai/difficulty.json），[起始层, 档]；决策统一用该 APC 原版 aic 脚本（brain = apc，按路径指定），aic 读不到时退回通用策略。",
+ "ai_tiers": [
+  [
+   1,
+   "beginner"
+  ],
+  [
+   11,
+   "skilled"
+  ],
+  [
+   31,
+   "master"
+  ]
+ ],
+ "_random": "随机 APC 层：按 [apc random point] 预算从随机池抽（点数不超过剩余预算），同时在场不超过 random_max_alive（0 = 不限，只受出生点数限制；默认 1 = 一个接一个，估），死一个补一个（间隔 respawn_ms）。原版是否同时刷满出生点没有数据；探针里同时 4 个敌人时高手 AI 30 层以上十几秒就倒下。",
+ "random_max_alive": 1,
+ "random_respawn_ms": 1500,
+ "_recovery": "层间回复读 deathtowerclient.etc [dead tower recovery]：按通关时 HP% 所在区间回复最大 HP 的对应百分比；第 3 个数当作 MP 回复%（估）；41 层起（max stair 40）不回复。",
+ "_flow": "加载画面（剧情立绘）loading_ms；开场 / 通关台词每句 dialog_ms（X 跳过）；通关后走到右侧楼梯（exit_reach 像素内）上楼；死亡后 ko 慢动作 + dead_wait_ms 进结算。",
+ "loading_ms": 1800,
+ "dialog_ms": 2600,
+ "exit_reach": 70,
+ "dead_wait_ms": 2500,
+ "fade_ms": 300,
+ "_client_coefs": "deathtowerclient.etc 的系数：apc_damage_rate（skill damage equalization 0.75，APC 对玩家伤害）、dot_user_rate（active status user to user 0.5，APC 异常状态伤害）。作用对象原版没写明，默认关闭（enabled=false），按手感再开。",
+ "client_coefs": {
+  "enabled": false,
+  "apc_damage_rate": 0.75,
+  "dot_user_rate": 0.5
+ },
+ "_monster": "二期怪物（DnfSummon.spawn_monster，开发文档“召唤体系 · 怪物”）。等级固定 50；HP = ref_hp × .mob [ability category] HP MAX% × 楼层系数，攻击力 = ref_attack × EQUIPMENT_*_ATTACK% × 楼层系数，防御 = ref_defense × EQUIPMENT_*_DEFENSE%；楼层系数 = 1 + (层 − 1) × floor_scale_per_floor。monsterbaseparameter.tbl 50 级那行的列含义未确认，ref_* 按公平决斗场面板（HP 45005、攻击 3851）估。移速 = .mob [move speed] / move_speed_ref（与职业 fairpvpstat 同单位，剑魂 850）。其余为模块估值。全部为估值。 同屏数量：只数 ≤ max_alive（估 8，0 = 不限）且威胁值合计 ≤ max_threat（估 8.0；威胁值 = HP MAX% × 攻击% × √(1500 / attack delay)，强韧之玩具士兵 3.4、雷鸣之玩具士兵 3.1、哥布林 0.8；至少放 1 只），其余排队，前面的倒下后每 respawn_ms 补一只，按原版坐标出场（原版一次刷满；23 / 25 / 27 层 18~20 只时限流）。",
+ "monster": {
+  "level": 50,
+  "ref_hp": 12000.0,
+  "ref_attack": 1500.0,
+  "ref_defense": 2500.0,
+  "floor_scale_per_floor": 0.01,
+  "move_speed_ref": 850.0,
+  "range_default": 80.0,
+  "range_y_default": 30.0,
+  "warlike_wait_ms": 400.0,
+  "first_attack_delay_ms": 600.0,
+  "dash_speed_scale": 1.5,
+  "hold_unit_ms": 100.0,
+  "hold_tick_ms": 400.0,
+  "hold_tick_pct": 35.0,
+  "counter_approach_px": 160.0,
+  "jump_vx_max": 420.0,
+  "max_alive": 8,
+  "respawn_ms": 800.0,
+  "max_threat": 8.0
+ }
+}

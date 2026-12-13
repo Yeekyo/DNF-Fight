@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"damage","push_aside":30,"lift_up":100,"hit_wav":"R_SLESSSWDA_HIT","hit_info":["","",-1,5.0],"ignore_weight":1,"unknown":{"[inner]":[]},"knock_back":[3,10],"src":"passiveobject/character/swordman/attackinfo/hundredswordhit.atk"}

@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"dark","reaction":"damage","push_aside":100,"lift_up":50,"direction":"horizon","hit_wav":"R_DRAWING_SWORD_HIT","hit_info":"blow","unknown":{"[cut]":[100,6.0]},"hit_direction":"front","ignore_super_armor":1,"src":"character/priest/attackinfo/ripper.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/animation/halloweenbuster2.ani","loop":1,"frames":[{"delay":100,"pos":[-67,-70],"fx":2,"img":["character/mage/effect/halloweenbuster2",0]},{"delay":100,"pos":[-67,-70],"fx":2,"img":["character/mage/effect/halloweenbuster2",1]},{"delay":100,"pos":[-67,-70],"fx":2,"img":["character/mage/effect/halloweenbuster2",2]}],"total_ms":300}

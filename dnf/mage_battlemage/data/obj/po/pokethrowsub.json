@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/pokethrowsub.obj","raw":{},"name":"圆舞棍","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/pokethrowsub1"],"etc motion":["po/animation/pokethrowsub2"],"/etc motion":[]},"attack_info":["po/attackinfo/pokethrowsub"]}

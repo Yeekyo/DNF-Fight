@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/execution/15_press_shockwave_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":80},{"pos":[-448,-503],"delay":80,"img":[0,7],"rate":[2.0,4.0],"fx":2},{"pos":[-440,-503],"delay":400,"img":[0,7],"rate":[4.0,4.0],"fx":2,"interp":1},{"pos":[-440,-503],"delay":80,"img":[0,7],"rate":[4.0,4.0],"rgba":[255,255,255,0],"fx":2}]}

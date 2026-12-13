@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/reload.ani","loop":0,"frames":[{"delay":75,"pos":[-248,-375],"dmg":[[9,-5,1,38,10,122],[48,-5,94,28,10,20]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",37]},{"delay":225,"pos":[-248,-375],"dmg":[[9,-5,3,40,10,122],[50,-5,92,22,10,20]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",38]}],"total_ms":300}

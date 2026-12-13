@@ -1,0 +1,1 @@
+{"src":"character/mage/animation/wink1.ani","loop":0,"frames":[{"delay":80,"pos":[-248,-378],"dmg":[[-11,-5,0,24,10,85]],"img":["character/mage/equipment/avatar/skin/mg_body%04d",144]},{"delay":800,"pos":[-248,-378],"dmg":[[-11,-5,0,24,10,85]],"img":["character/mage/equipment/avatar/skin/mg_body%04d",145]}],"total_ms":880}

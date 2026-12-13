@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/failtyphoon.ani","loop":0,"frames":[{"delay":240,"pos":[-248,-380],"dmg":[[22,-5,0,31,10,80],[-20,-5,0,52,10,44]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",97]}],"total_ms":240}

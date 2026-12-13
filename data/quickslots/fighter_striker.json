@@ -1,0 +1,17 @@
+{
+ "_说明": "快捷栏 1~12 的技能（skl 文件名）。双人模式只启用前 6 格，其余技能用出招指令。",
+ "slots": [
+  "suplex",
+  "closepunch",
+  "dashpunch",
+  "earthbreak",
+  "crashlowkick",
+  "lightningdance",
+  "energyball",
+  "singlekick",
+  "damagelowkick",
+  "shouldercharge",
+  "superarmor",
+  "strongestlowkick"
+ ]
+}

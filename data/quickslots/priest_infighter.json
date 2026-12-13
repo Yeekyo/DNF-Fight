@@ -1,0 +1,17 @@
+{
+ "_说明": "快捷栏 1~12 的技能（skl 文件名）。蓝拳：意念驱动放第 1 格（俯冲 / 摆动只能在意念驱动存在时用），俯冲派生技（俯冲直拳 / 腹拳 / 翔拳、破碎之捶）只能在俯冲 / 摆动中按 X 派生，不放快捷栏；第 12 格为觉醒。",
+ "slots": [
+  "willdriver",
+  "gorgeouscombination",
+  "sidewind",
+  "machinegunjab",
+  "divinecrush",
+  "holycounter",
+  "shadowboxer",
+  "sway",
+  "quakearea",
+  "grasphandofanger",
+  "striking",
+  "bigbangpunch"
+ ]
+}

@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/waveeyestart.ani","loop":0,"frames":[{"delay":80,"pos":[-232,-333],"dmg":[[-17,-5,0,30,10,90],[14,-4,1,12,9,84]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",79]},{"delay":320,"pos":[-232,-333],"dmg":[[-17,-5,0,30,10,90],[14,-4,1,12,9,84]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",78]}],"total_ms":400}

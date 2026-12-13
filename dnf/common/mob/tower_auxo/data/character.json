@@ -1,0 +1,161 @@
+{
+ "id": "common/mob/tower_auxo",
+ "name": "魔界之花袄索",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/monsterflower/animation/stay"
+  ],
+  "damage_1": [
+   "animation/monsterflower/animation/damage1"
+  ],
+  "damage_2": [
+   "animation/monsterflower/animation/damage2"
+  ],
+  "attack": [
+   "animation/monsterflower/animation/attack1",
+   "animation/monsterflower/animation/attack2",
+   "animation/monsterflower/animation/attack3"
+  ]
+ },
+ "attack_info": [
+  "animation/monsterflower/attackinfo/attack1",
+  "animation/monsterflower/attackinfo/attack2",
+  "animation/monsterflower/attackinfo/attack3"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/monsterflower/tower_auxo.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 130,
+   "EQUIPMENT_PHYSICAL_ATTACK": 130,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 130,
+   "EQUIPMENT_MAGICAL_ATTACK": 130,
+   "EQUIPMENT_MAGICAL_DEFENSE": 130
+  },
+  "category": [
+   "[plant]",
+   "[melee combat]",
+   "[close-manace]",
+   "[fixture]"
+  ],
+  "summon_skill_status_up_rate": [
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0,
+   2.0
+  ],
+  "level": [
+   19,
+   29
+  ],
+  "move_speed": [
+   0,
+   0
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   800,
+   800
+  ],
+  "weight": [
+   80000,
+   80000
+  ],
+  "sight": 400,
+  "targeting_nearest": 1,
+  "attack_delay": 500,
+  "warlike": 80,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    200,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    350,
+    0,
+    350,
+    0,
+    50,
+    0,
+    50,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   10,
+   3
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   116
+  ],
+  "attack_info": [
+   "animation/monsterflower/attackinfo/attack1",
+   "animation/monsterflower/attackinfo/attack2",
+   "animation/monsterflower/attackinfo/attack3"
+  ],
+  "int_data": [
+   10,
+   100,
+   130,
+   30350,
+   1,
+   1,
+   10
+  ],
+  "name": "魔界之花袄索",
+  "id": 55025
+ }
+}

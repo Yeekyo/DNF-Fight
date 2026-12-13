@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/wishitemdrop/skin/circle"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-300,-300],"delay":20000,"img":[0,1],"rate":[0.6000000238418579,0.17000000178813934],"fx":2,"interp":1},{"pos":[-300,-300],"delay":0,"img":[0,1],"rate":[0.6000000238418579,0.17000000178813934],"rot":-6.28000020980835,"fx":2}]}

@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/sunburst4"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-106,-147],"delay":70,"img":[0,7],"fx":2},{"pos":[-106,-147],"delay":70,"img":[0,7],"fx":2,"interp":1},{"pos":[-106,-147],"delay":0,"img":[0,7],"rgba":[255,255,255,51],"fx":2}]}

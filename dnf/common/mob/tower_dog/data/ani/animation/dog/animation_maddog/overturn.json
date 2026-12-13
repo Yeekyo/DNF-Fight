@@ -1,0 +1,1 @@
+{"src":"monster/dog/animation_maddog/overturn.ani","loop":0,"frames":[{"delay":10000,"pos":[-180,-75],"dmg":[[-26,-8,0,72,16,54]],"rot":3.1415929794311523,"img":["monster/dog/maddog",22]}],"total_ms":10000}

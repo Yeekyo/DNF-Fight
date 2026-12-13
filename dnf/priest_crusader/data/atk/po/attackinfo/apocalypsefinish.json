@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"none","reaction":"down","push_aside":200,"lift_up":300,"hit_wav":"FG_HIT_01","hit_info":"blow","blood":[30,1.0],"src":"passiveobject/character/priest/attackinfo/apocalypsefinish.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/apocalypse/darklaser2.ani","loop":1,"frames":[{"delay":70,"pos":[-80,-94],"rate":[0.8999999761581421,0.8999999761581421],"fx":2,"img":["character/priest/effect/apocalypse/dark-laser1-d",1]},{"delay":70,"pos":[-80,-94],"fx":2,"img":["character/priest/effect/apocalypse/dark-laser1-d",1]}],"total_ms":140}

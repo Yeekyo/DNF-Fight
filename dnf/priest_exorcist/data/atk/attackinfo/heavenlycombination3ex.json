@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","direction":"horizon","hit_wav":"R_PUNCH12_HIT","hit_info":"etc","no_blood":[100,1.5],"hit_direction":"front","knock_back":-1,"src":"character/priest/attackinfo/heavenlycombination3ex.atk"}

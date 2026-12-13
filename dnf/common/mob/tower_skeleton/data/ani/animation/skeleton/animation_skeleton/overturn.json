@@ -1,0 +1,1 @@
+{"src":"monster/skeleton/animation_skeleton/overturn.ani","loop":0,"frames":[{"delay":10000,"pos":[-115,-97],"dmg":[[-20,-6,-1,31,12,77]],"rot":3.140022039413452,"img":["monster/skeleton/body1",2]}],"total_ms":10000}

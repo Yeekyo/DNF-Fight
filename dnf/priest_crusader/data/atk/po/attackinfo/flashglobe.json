@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"light","reaction":"damage","push_aside":100,"lift_up":50,"hit_wav":"FG_HIT_01","hit_info":"blow","no_blood":[50,0.2],"src":"passiveobject/character/priest/attackinfo/flashglobe.atk"}

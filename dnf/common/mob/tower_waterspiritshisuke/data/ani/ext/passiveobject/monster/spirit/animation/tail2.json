@@ -1,0 +1,1 @@
+{"src":"passiveobject/monster/spirit/animation/tail2.ani","loop":1,"frames":[{"delay":500,"pos":[-18,-18],"fx":2,"img":["monster/spirit/tail",1]},{"delay":0,"pos":[-18,-18],"rot":3.140000104904175,"fx":2,"img":["monster/spirit/tail",1]}],"total_ms":500}

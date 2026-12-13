@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/atbloodystrike/02.glow"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-139,-145],"delay":30,"img":[0,0],"fx":2},{"pos":[-139,-145],"delay":30,"img":[0,0],"dt":0,"rgba":[255,255,255,178],"fx":2},{"pos":[-139,-145],"delay":30,"img":[0,0],"dt":0,"rgba":[255,255,255,102],"fx":2},{"pos":[0,0],"delay":30}]}

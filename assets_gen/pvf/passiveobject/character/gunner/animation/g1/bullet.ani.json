@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/g1/g1_ball"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-186,-135],"delay":150,"img":[0,0],"atk":[[-20,-15,-20,40,30,40]],"fx":2,"interp":1},{"pos":[-186,-135],"delay":0,"img":[0,0],"atk":[[-20,-15,-20,40,30,40]],"rot":-6.280044078826904,"fx":2}]}

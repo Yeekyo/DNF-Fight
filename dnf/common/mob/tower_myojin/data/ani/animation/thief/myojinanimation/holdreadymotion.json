@@ -1,0 +1,1 @@
+{"src":"monster/thief/myojinanimation/holdreadymotion.ani","loop":0,"frames":[{"delay":100,"pos":[-245,-383],"atk":[[23,-21,0,48,45,103]],"dmg":[[-1,-13,-6,55,26,107]],"rate":[1.2000000476837158,1.2000000476837158],"img":["monster/thief/myojin",24]}],"total_ms":100}

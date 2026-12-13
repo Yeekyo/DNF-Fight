@@ -1,0 +1,1 @@
+{"images":["","character/demonicswordsman/effect/gorecross/gorecross_obj_cross_ldodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-268,-136],"delay":40,"img":[0,0]},{"pos":[-268,-136],"delay":140,"img":[1,0],"atk":[[-83,-25,-96,142,50,193]]},{"pos":[-268,-136],"delay":70,"img":[1,1],"atk":[[-68,-25,-68,130,50,133]]},{"pos":[-268,-136],"delay":70,"img":[0,0]}]}

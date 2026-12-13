@@ -1,0 +1,1 @@
+{"src":"character/mage/animation/fusioncraftmake4.ani","loop":1,"frames":[{"delay":120,"pos":[-248,-351],"dmg":[[-36,-5,-3,43,10,62]],"sound":"R_WZ_FCRAFT","img":["character/mage/equipment/avatar/skin/mg_body%04d",90]},{"delay":120,"pos":[-258,-353],"dmg":[[-22,-5,-8,50,10,60]],"img":["character/mage/equipment/avatar/skin/mg_body%04d",91]}],"total_ms":240}

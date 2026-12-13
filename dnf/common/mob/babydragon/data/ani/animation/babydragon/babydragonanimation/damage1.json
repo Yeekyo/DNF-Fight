@@ -1,0 +1,1 @@
+{"src":"monster/babydragon/babydragonanimation/damage1.ani","loop":1,"frames":[{"delay":80,"pos":[-197,-249],"dmg":[[-28,-10,0,54,20,83]],"sound":"R_BIRD_CRY_D","img":["monster/babydragon/serred",38]}],"total_ms":80}

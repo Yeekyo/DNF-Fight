@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"dark","reaction":"down","push_aside":400,"knock_back":1,"lift_up":250,"hit_wav":"R_DRAWING_SWORD_HIT","hit_info":"blow","no_blood":[20,2.0],"hit_direction":"front","src":"character/priest/attackinfo/pandemoniumexawakening.atk"}

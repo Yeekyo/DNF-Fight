@@ -1,0 +1,1 @@
+{"images":["common/hiteffect/lighthit2"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-3,-7],"delay":250,"img":[0,1],"rate":[2.0,2.0],"fx":2},{"pos":[-3,-7],"delay":100,"img":[0,1],"rate":[1.5,1.5],"fx":2}]}

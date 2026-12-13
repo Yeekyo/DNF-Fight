@@ -1,0 +1,1 @@
+{"attack_type":"magic","element":"water","reaction":"damage","push_aside":200,"lift_up":100,"hit_wav":"CHASER_WATER_HIT","hit_info":"blow","no_blood":[50,2.0],"slow":[0,0,0,0,0],"src":"passiveobject/character/mage/attackinfo/chaserwater.atk"}

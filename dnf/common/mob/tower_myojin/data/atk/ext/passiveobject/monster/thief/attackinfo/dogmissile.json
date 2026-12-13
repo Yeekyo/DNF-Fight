@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":300,"lift_up":200,"hit_wav":"R_DOG_DMG","direction":"horizon","hit_info":"blow","no_blood":[100,1.5],"unknown":{"[armor break]":[100,10,3000,5]},"src":"passiveobject/monster/thief/attackinfo/dogmissile.atk"}

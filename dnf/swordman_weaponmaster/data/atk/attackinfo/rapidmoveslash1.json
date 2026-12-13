@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":0,"direction":"down","hit_wav":"JAKYEOL_HIT","hit_direction":"front","hit_info":"cut","blood":[15,2.0],"src":"character/swordman/attackinfo/rapidmoveslash1.atk"}

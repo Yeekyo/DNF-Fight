@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/g1/g1_body_glow"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-126,-155],"delay":150,"img":[0,1],"rot":-0.34906598925590515,"fx":2,"interp":1},{"pos":[-126,-155],"delay":0,"img":[0,1],"rot":-0.34906598925590515,"rgba":[255,255,255,0],"fx":2}]}

@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/walkshootleftstay.ani","loop":0,"frames":[{"delay":100,"pos":[-248,-375],"dmg":[[-17,-5,0,30,10,126],[8,-5,104,40,10,14]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",78]}],"total_ms":100}

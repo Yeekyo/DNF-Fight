@@ -1,0 +1,131 @@
+{
+ "id": "common/mob/tower_darkspirit",
+ "name": "瑟冥特克",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/darkanimation/stay"
+  ],
+  "move": [
+   "animation/spirit/darkanimation/move"
+  ],
+  "sit": [
+   "animation/spirit/darkanimation/sit"
+  ],
+  "damage_1": [
+   "animation/spirit/darkanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/darkanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/darkanimation/attack1",
+   "animation/spirit/darkanimation/attack2"
+  ],
+  "etc": [
+   "animation/spirit/darkanimation/eatdecoy",
+   "animation/spirit/darkanimation/caststart",
+   "animation/spirit/darkanimation/castloop"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/dark1attack1",
+  "animation/spirit/attackinfo/dark1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_darkspirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 110,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "hit_recovery": [
+   850,
+   850
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "die_effect": [
+   0,
+   10,
+   3
+  ],
+  "sight": 300,
+  "warlike": 60,
+  "attack_delay": 1500,
+  "forced_knockback": [
+   20
+  ],
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    1.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   70
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/dark1attack1",
+   "animation/spirit/attackinfo/dark1attack2"
+  ],
+  "name": "瑟冥特克",
+  "id": 55019
+ }
+}

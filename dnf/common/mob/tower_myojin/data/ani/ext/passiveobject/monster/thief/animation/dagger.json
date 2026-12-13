@@ -1,0 +1,1 @@
+{"src":"passiveobject/monster/thief/animation/dagger.ani","loop":1,"frames":[{"delay":10000,"pos":[-22,-29],"atk":[[-31,-8,2,50,15,20]],"dmg":[[-32,-10,-1,55,20,25]],"img":["monster/thief/thief_female_sword",0]}],"total_ms":10000}

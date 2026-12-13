@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/hellbenter/sim1-dodge"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-28,-79],"delay":500,"img":[0,6],"fx":2,"interp":1},{"pos":[-28,-79],"delay":500,"img":[0,6],"rgba":[255,255,255,150],"fx":2,"interp":1},{"pos":[-28,-79],"delay":0,"img":[0,6],"fx":2}]}

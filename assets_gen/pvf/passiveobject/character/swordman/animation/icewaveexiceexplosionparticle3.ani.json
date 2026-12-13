@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/fireexplosion"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-53,-47],"delay":300,"img":[0,3],"rate":[0.30000001192092896,0.30000001192092896],"fx":2,"interp":1},{"pos":[-53,-47],"delay":400,"img":[0,3],"rot":0.20000000298023224,"rgba":[0,0,0,120],"interp":1},{"pos":[-53,-47],"delay":0,"img":[0,3],"rot":0.30000001192092896,"rgba":[0,0,0,0]}]}

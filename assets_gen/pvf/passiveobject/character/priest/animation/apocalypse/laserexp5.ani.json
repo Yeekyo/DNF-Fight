@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/stinger/exp_floor"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-62,-24],"delay":50,"rate":[0.5,0.5],"fx":2},{"pos":[-62,-24],"delay":400,"img":[0,1],"rate":[0.5,0.5],"fx":2},{"pos":[-62,-24],"delay":500,"img":[0,1],"rate":[0.5,0.5],"fx":2,"interp":1},{"pos":[-62,-24],"delay":0,"img":[0,1],"rate":[0.5,0.5],"rgba":[255,255,255,0],"fx":2}]}

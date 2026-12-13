@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"dark","reaction":"none","direction":"horizon","push_aside":0,"lift_up":150,"hit_info":"blow","no_blood":[50,2.0],"hit_wav":"SUPLEX_CRASH","blind":[0,0,0,0,0],"src":"character/mage/attackinfo/blackmantlehit.atk"}

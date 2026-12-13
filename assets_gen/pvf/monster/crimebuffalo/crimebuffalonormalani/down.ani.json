@@ -1,0 +1,1 @@
+{"images":["monster/crimebuffalo/crimebuffalonormal/crimebuffalonormal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-250,-359],"delay":80,"img":[0,42],"dmg":[[-20,-10,33,76,20,43]]},{"pos":[-244,-382],"delay":80,"img":[0,43],"dmg":[[-44,-10,10,84,20,25]]},{"pos":[-238,-383],"delay":760,"img":[0,44],"dmg":[[-48,-120,-8,89,130,16]]}]}

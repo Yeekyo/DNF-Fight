@@ -1,0 +1,1 @@
+{"damage_bonus":10,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":400,"lift_up":200,"direction":"down","hit_wav":"SUPPER_HIT_02","hit_info":"blow","no_blood":[-1,-1],"hit_direction":"front","src":"character/priest/attackinfo/dashattacksmash.atk"}

@@ -1,0 +1,1 @@
+{"images":["map/breakableobject/grassparticle"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-25,-15],"delay":2000,"img":[0,6],"interp":1},{"pos":[-25,-15],"delay":0,"img":[0,6],"rot":6.28000020980835}]}

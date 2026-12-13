@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"damage","direction":"down","hit_wav":"TWINSWD_HIT_01","hit_info":["","",10,1.5],"knock_back":[3,35],"push_aside":30,"lift_up":70,"src":"character/swordman/attackinfo/triplestab.atk"}

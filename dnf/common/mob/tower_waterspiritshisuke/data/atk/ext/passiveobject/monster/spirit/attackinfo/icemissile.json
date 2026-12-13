@@ -1,0 +1,1 @@
+{"damage_bonus":10,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"water","reaction":"damage","push_aside":30,"lift_up":100,"hit_wav":"ICICLE_HIT","unknown":{"[hit horizontal]":[]},"freeze":[10,0,3500],"hit_info":"blow","blood":[0,1.0],"src":"passiveobject/monster/spirit/attackinfo/icemissile.atk"}

@@ -1,0 +1,1 @@
+{"src":"monster/crimebuffalo/crimebuffalogeneralani/stay.ani","loop":0,"frames":[{"delay":80,"pos":[-255,-374],"dmg":[[-22,-10,3,52,20,77]],"img":["monster/crimebuffalo/crimebuffalogeneral/crimebuffalogeneral",9]}],"total_ms":80,"als":[["[use animation]",["../../../equipment/monster/crimebuffalo/buffalogeneral/stay.ani","EQ0"]],["[add]",[0,700,"EQ0"]]]}

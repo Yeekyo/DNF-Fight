@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/animation/grandwave1.ani","loop":0,"frames":[{"delay":40,"pos":[-257,-242],"atk":[[-63,-25,1,62,50,31],[-74,-25,84,84,50,49],[-7,-25,31,55,50,69]],"rate":[0.800000011920929,0.800000011920929],"img":["character/swordman/effect/grandwave",0]}],"total_ms":40}

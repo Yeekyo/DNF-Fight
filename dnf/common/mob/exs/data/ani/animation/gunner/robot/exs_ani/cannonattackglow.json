@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/exs_ani/cannonattackglow.ani","loop":1,"frames":[{"delay":60,"pos":[-289,-366],"fx":2,"img":["monster/gunner/exs/exs_cannonglow",0]},{"delay":60,"pos":[-289,-366],"fx":2,"img":["monster/gunner/exs/exs_cannonglow",1]},{"delay":60,"pos":[-289,-366],"fx":2,"img":["monster/gunner/exs/exs_cannonglow",2]}],"total_ms":180}

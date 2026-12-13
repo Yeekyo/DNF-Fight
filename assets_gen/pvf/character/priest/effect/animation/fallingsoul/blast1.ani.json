@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/fallingsoul/1_action_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-102,-49],"delay":400,"img":[0,0],"rate":[1.0,-1.0],"interp":1},{"pos":[-102,-49],"delay":80,"img":[0,0],"rate":[1.0,-1.0],"rgba":[255,255,255,0]}]}

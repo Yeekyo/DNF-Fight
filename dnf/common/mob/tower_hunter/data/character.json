@@ -1,0 +1,197 @@
+{
+ "id": "common/mob/tower_hunter",
+ "name": "夜叉",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/hunter/hunterani/stay"
+  ],
+  "move": [
+   "animation/hunter/hunterani/move"
+  ],
+  "sit": [
+   "animation/hunter/hunterani/standup"
+  ],
+  "damage_1": [
+   "animation/hunter/hunterani/damage1"
+  ],
+  "damage_2": [
+   "animation/hunter/hunterani/damage2"
+  ],
+  "down": [
+   "animation/hunter/hunterani/down"
+  ],
+  "overturn": [
+   "animation/hunter/hunterani/overturn"
+  ],
+  "jump": [],
+  "attack": [
+   "animation/hunter/hunterani/attack",
+   null,
+   null,
+   null,
+   "animation/hunter/hunterani/cry"
+  ]
+ },
+ "attack_info": [
+  "animation/hunter/hunterattackinfo/attack",
+  null,
+  null,
+  null,
+  "animation/hunter/hunterattackinfo/cryingattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/hunter/tower_hunter.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 160,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[beast]",
+   "[melee combat]",
+   "[close-manace]"
+  ],
+  "level": [
+   30,
+   33
+  ],
+  "move_speed": [
+   650,
+   650
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "cast_speed": [
+   910,
+   1000
+  ],
+  "hit_recovery": [
+   900,
+   900
+  ],
+  "jump_power": [
+   900,
+   900
+  ],
+  "jump_speed": [
+   200,
+   200
+  ],
+  "weight": [
+   90000,
+   90000
+  ],
+  "sight": 400,
+  "targeting_time_term": [
+   -1
+  ],
+  "warlike": 100,
+  "attack_delay": 2000,
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    1.0,
+    1,
+    90,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    15.0,
+    0.0,
+    0.0,
+    1,
+    200,
+    0,
+    50,
+    0,
+    50,
+    0,
+    50,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   9,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   30
+  ],
+  "attack_info": [
+   "animation/hunter/hunterattackinfo/attack",
+   null,
+   null,
+   null,
+   "animation/hunter/hunterattackinfo/cryingattack"
+  ],
+  "int_data": 50,
+  "name": "夜叉",
+  "id": 55014
+ }
+}

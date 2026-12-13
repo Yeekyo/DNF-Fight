@@ -1,0 +1,645 @@
+{
+ "id": "mage_battlemage",
+ "name": "战斗法师",
+ "job": "mage",
+ "grow": 3,
+ "growtype_names": [
+  "魔法师",
+  "元素女神",
+  "召唤师",
+  "战斗法师",
+  "魔道学者",
+  "魔法师"
+ ],
+ "chr": "character/mage/mage.chr",
+ "base": {
+  "width": [
+   40,
+   10
+  ],
+  "HP MAX": 20.0,
+  "MP MAX": 80.0,
+  "physical attack": 1.5,
+  "physical defense": 1.5,
+  "magical attack": 1.5,
+  "magical defense": 1.5,
+  "inventory limit": 34000.0,
+  "move speed": 800.0,
+  "attack speed": 1000.0,
+  "cast speed": 1000.0,
+  "hit recovery": 500.0,
+  "jump power": 350.0,
+  "weight": 40000.0,
+  "jump speed": 55
+ },
+ "fair_pvp_stats": {
+  "job": 3,
+  "grow": 3,
+  "HP MAX": 37411,
+  "MP MAX": 31050,
+  "physical attack": 3685,
+  "physical defense": 3065,
+  "magical attack": 3885,
+  "magical defense": 3315,
+  "dark resistance": 30,
+  "light resistance": 30,
+  "water resistance": 30,
+  "fire resistance": 30,
+  "inventory limit": 600000,
+  "MP regen speed": 3040,
+  "move speed": 8200,
+  "attack speed": 10000,
+  "cast speed": 10000,
+  "hit recovery": 7250,
+  "jump power": 3500,
+  "weight": 400000,
+  "jump speed": 550
+ },
+ "motions": {
+  "waiting": [
+   "animation/stay"
+  ],
+  "move": [
+   "animation/move"
+  ],
+  "sit": [
+   "animation/sit"
+  ],
+  "damage_1": [
+   "animation/damage1"
+  ],
+  "damage_2": [
+   "animation/damage2"
+  ],
+  "down": [
+   "animation/down"
+  ],
+  "overturn": [
+   "animation/overturn"
+  ],
+  "jump": [
+   "animation/jump"
+  ],
+  "jumpattack": [
+   "animation/jumpattack"
+  ],
+  "rest": [
+   "animation/rest"
+  ],
+  "throw_1-1": [
+   "animation/onehandthrow1"
+  ],
+  "throw_1-2": [
+   "animation/onehandthrow2"
+  ],
+  "throw_2-1": [
+   "animation/twohandthrow1"
+  ],
+  "throw_2-2": [
+   "animation/twohandthrow2"
+  ],
+  "throw_3-1": [
+   "animation/cast1"
+  ],
+  "throw_3-2": [
+   "animation/cast2"
+  ],
+  "throw_4-1": [
+   "animation/wink1"
+  ],
+  "throw_4-2": [
+   "animation/wink2"
+  ],
+  "dash": [
+   "animation/dash"
+  ],
+  "dashattack": [
+   "animation/dashattack"
+  ],
+  "getitem": [
+   "animation/getitem"
+  ],
+  "buff": [
+   "animation/buff"
+  ],
+  "attack": [
+   "animation/attack1",
+   "animation/attack2",
+   "animation/attack3"
+  ],
+  "ghost": [
+   "animation/ghost",
+   "animation/ghost_dodge"
+  ],
+  "simple_rest": [
+   "animation/simple_rest"
+  ],
+  "simple_move": [
+   "animation/simple_move"
+  ],
+  "back": [
+   "animation/strengthhandstrike"
+  ]
+ },
+ "attack_info": {
+  "jumpattack": [
+   "attackinfo/jumpattack"
+  ],
+  "dashattack": [
+   "attackinfo/dashattack"
+  ],
+  "attack": [
+   "attackinfo/attack1",
+   "attackinfo/attack2",
+   "attackinfo/attack3"
+  ]
+ },
+ "etc_motion": [
+  "animation/tumble",
+  "animation/thrust",
+  "animation/upperswing",
+  "animation/swing",
+  "animation/handstrike",
+  "animation/whip",
+  "animation/pokethrowtry",
+  "animation/pokethrowsmash",
+  "animation/chasersexplosion",
+  "animation/battlemageattack1",
+  "animation/battlemageattack2",
+  "animation/battlemageattack3",
+  "animation/randompiercestriketry",
+  "animation/randompiercestrikeloop",
+  "animation/randompiercestrikefinish",
+  "animation/strengthhandstrike",
+  "animation/strengthhandstrikereturn",
+  "animation/dragonspear",
+  "animation/changebellatrixcast",
+  "animation/changebellatrixup",
+  "animation/returnbellatrix",
+  "animation/jumpattacksecond",
+  "animation/powderattack1",
+  "animation/powderattack2",
+  "animation/powderattack3",
+  "animation/powderdashattack",
+  "animation/powderjumpattack",
+  "animation/powderjumpattacksecond",
+  "animation/powderupperswing",
+  "animation/powderthrust",
+  "animation/airdashside",
+  "animation/airdashup",
+  "animation/airfloating",
+  "animation/blackmantle",
+  "animation/broomspinready",
+  "animation/broomspinattack",
+  "animation/broomspindelay",
+  "animation/broomspintumble",
+  "animation/transformflapper",
+  "animation/transformflapperjump",
+  "animation/antigravitystarter",
+  "animation/megadrillsuccess",
+  "animation/megadrillgreat",
+  "animation/fluorecollidercast",
+  "animation/fluorecolliderappear",
+  "animation/fluorecolliderrun",
+  "animation/fluorecollidershock",
+  "animation/heatingfurnacecast",
+  "animation/heatingfurnacejump",
+  "animation/fusioncraftcast",
+  "animation/fusioncraftmake1",
+  "animation/fusioncraftmake2",
+  "animation/fusioncraftmake3",
+  "animation/fusioncraftmake4",
+  "animation/walloficeex",
+  "animation/walloficeexfinish",
+  "animation/randompiercestrikeloopex",
+  "animation/randompiercestrikechargeex",
+  "animation/randompiercestrikefinishex",
+  "animation/broomspinexfinishready",
+  "animation/flamevolcanovoidthrow1",
+  "animation/transformflapperex",
+  "animation/transformflapperjumpex",
+  "animation/swingex",
+  "animation/fusionchaser",
+  "animation/doubleswing1",
+  "animation/doubleswing2",
+  "animation/timerbomb",
+  "animation/unsummonmonster"
+ ],
+ "etc_attack_info": [
+  "attackinfo/thrust",
+  "attackinfo/upperswing",
+  "attackinfo/swing",
+  "attackinfo/handstrike",
+  "attackinfo/whiptomonster",
+  "attackinfo/whiptocharacter",
+  "attackinfo/whiptoenemy",
+  "attackinfo/trygrab",
+  "attackinfo/pokethrow",
+  "attackinfo/battlemageattack1",
+  "attackinfo/battlemageattack2",
+  "attackinfo/battlemageattack3",
+  "attackinfo/randompiercestrikeloop",
+  "attackinfo/randompiercestrikefinish",
+  "attackinfo/strengthhandstrike",
+  "attackinfo/dragonspear",
+  "attackinfo/bellatrixattack1",
+  "attackinfo/bellatrixattack2",
+  "attackinfo/bellatrixattack3",
+  "attackinfo/bellatrixjumpattack",
+  "attackinfo/bellatrixdashattack",
+  "attackinfo/bellatrixupper",
+  "attackinfo/bellatrixswing",
+  "attackinfo/jumpattacksecond",
+  "attackinfo/blackmantle",
+  "attackinfo/blackmantlehit",
+  "attackinfo/broomspin",
+  "attackinfo/transformflapper",
+  "attackinfo/megadrill",
+  "attackinfo/randompiercestrikeloopex",
+  "attackinfo/randompiercestrikefinishex",
+  "attackinfo/broomspinex",
+  "attackinfo/transformflapperex",
+  "attackinfo/swingex",
+  "attackinfo/fusionchaser",
+  "attackinfo/doubleswing1",
+  "attackinfo/doubleswing2",
+  "attackinfo/timerbomb"
+ ],
+ "skills": [
+  {
+   "id": 1,
+   "key": "enablefinishattack",
+   "level": 1,
+   "name": "龙花霸"
+  },
+  {
+   "id": 3,
+   "key": "warpondamage",
+   "level": 10,
+   "name": "替身草人"
+  },
+  {
+   "id": 4,
+   "key": "thrust",
+   "level": 25,
+   "name": "龙牙"
+  },
+  {
+   "id": 5,
+   "key": "chaserdefault",
+   "level": 21,
+   "name": "炫纹 : 无属性"
+  },
+  {
+   "id": 6,
+   "key": "chaserfire",
+   "level": 21,
+   "name": "炫纹 : 火属性"
+  },
+  {
+   "id": 7,
+   "key": "chaserwater",
+   "level": 21,
+   "name": "炫纹 : 冰属性"
+  },
+  {
+   "id": 8,
+   "key": "chaserdark",
+   "level": 21,
+   "name": "炫纹 : 暗属性"
+  },
+  {
+   "id": 9,
+   "key": "chaserlight",
+   "level": 21,
+   "name": "炫纹 : 光属性"
+  },
+  {
+   "id": 11,
+   "key": "magicmissile",
+   "level": 1,
+   "name": "魔法星弹"
+  },
+  {
+   "id": 12,
+   "key": "upperswing",
+   "level": 10,
+   "name": "天击"
+  },
+  {
+   "id": 13,
+   "key": "swing",
+   "level": 10,
+   "name": "碎霸"
+  },
+  {
+   "id": 14,
+   "key": "handstrike",
+   "level": 25,
+   "name": "落花掌"
+  },
+  {
+   "id": 18,
+   "key": "launchblackcat",
+   "level": 6,
+   "name": "暗影夜猫"
+  },
+  {
+   "id": 25,
+   "key": "summonhodor",
+   "level": 6,
+   "name": "契约召唤 : 赫德尔"
+  },
+  {
+   "id": 28,
+   "key": "disenchant",
+   "level": 10,
+   "name": "驱散魔法"
+  },
+  {
+   "id": 37,
+   "key": "aurashield",
+   "level": 10,
+   "name": "魔法护盾"
+  },
+  {
+   "id": 39,
+   "key": "chaserlaunch",
+   "level": 1,
+   "name": "炫纹发射"
+  },
+  {
+   "id": 40,
+   "key": "chaserautocreate",
+   "level": 4,
+   "name": "自动炫纹"
+  },
+  {
+   "id": 43,
+   "key": "provocationdoll",
+   "level": 6,
+   "name": "挑衅人偶 : 舒露露"
+  },
+  {
+   "id": 60,
+   "key": "aurashieldmastery",
+   "level": 1,
+   "name": "魔法护盾强化"
+  },
+  {
+   "id": 65,
+   "key": "pokethrow",
+   "level": 25,
+   "name": "圆舞棍"
+  },
+  {
+   "id": 66,
+   "key": "randompiercestrike",
+   "level": 15,
+   "name": "流星闪影击"
+  },
+  {
+   "id": 67,
+   "key": "fightleathermastery",
+   "level": 1,
+   "name": "魔斗士皮甲专精"
+  },
+  {
+   "id": 83,
+   "key": "bellatrix",
+   "level": 1,
+   "name": "变身贝亚娜"
+  },
+  {
+   "id": 84,
+   "key": "combomastery",
+   "level": 1,
+   "name": "斗神意志"
+  },
+  {
+   "id": 125,
+   "key": "doubleswing",
+   "level": 20,
+   "name": "双重锤击"
+  },
+  {
+   "id": 169,
+   "key": "backstep",
+   "level": 1,
+   "name": "后跳"
+  },
+  {
+   "id": 174,
+   "key": "basicattackup",
+   "level": 80,
+   "name": "基础精通"
+  },
+  {
+   "id": 175,
+   "key": "jumppowerup",
+   "level": 6,
+   "name": "跃翔"
+  },
+  {
+   "id": 190,
+   "key": "quickstanding",
+   "level": 1,
+   "name": "受身蹲伏"
+  },
+  {
+   "id": 195,
+   "key": "basichpmaxup",
+   "level": 14,
+   "name": "生命之源"
+  }
+ ],
+ "static_skills": [
+  195,
+  14
+ ],
+ "appearance": [
+  {
+   "img": "character/mage/equipment/weapon/rod/mg_rod0000d",
+   "z": 200,
+   "part": "weapon"
+  },
+  {
+   "img": "character/mage/equipment/weapon/rod/mg_rod0000b",
+   "z": 650,
+   "part": "weapon"
+  },
+  {
+   "img": "character/mage/equipment/avatar/hair/mg_hair0000b",
+   "z": 800,
+   "part": "hair"
+  },
+  {
+   "img": "character/mage/equipment/avatar/coat/mg_coat0000b",
+   "z": 900,
+   "part": "coat"
+  },
+  {
+   "img": "character/mage/equipment/avatar/skin/mg_body0000",
+   "z": 1000,
+   "part": "skin"
+  },
+  {
+   "img": "character/mage/equipment/avatar/pants/mg_pants0000d",
+   "z": 1150,
+   "part": "pants"
+  },
+  {
+   "img": "character/mage/equipment/avatar/shoes/mg_shoes0000b",
+   "z": 1200,
+   "part": "shoes"
+  },
+  {
+   "img": "character/mage/equipment/avatar/shoes/mg_shoes0000a",
+   "z": 1400,
+   "part": "shoes"
+  },
+  {
+   "img": "character/mage/equipment/avatar/pants/mg_pants0000a",
+   "z": 1500,
+   "part": "pants"
+  },
+  {
+   "img": "character/mage/equipment/avatar/coat/mg_coat0000a",
+   "z": 1800,
+   "part": "coat"
+  },
+  {
+   "img": "character/mage/equipment/avatar/hair/mg_hair0000a",
+   "z": 2000,
+   "part": "hair"
+  },
+  {
+   "img": "character/mage/equipment/weapon/rod/mg_rod0000a",
+   "z": 2150,
+   "part": "weapon"
+  },
+  {
+   "img": "character/mage/equipment/avatar/coat/mg_coat0000c",
+   "z": 2300,
+   "part": "coat"
+  },
+  {
+   "img": "character/mage/equipment/weapon/rod/mg_rod0000c",
+   "z": 2790,
+   "part": "weapon"
+  }
+ ],
+ "weapons": {
+  "spear": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 65.0,
+    "push": 1.3,
+    "unknown": [
+     0.2,
+     -0.15
+    ]
+   },
+   "skill": [
+    1.1,
+    1.05,
+    0.95,
+    0.95
+   ],
+   "speed": [
+    -50,
+    0
+   ]
+  },
+  "pole": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 85.0,
+    "push": 1.0,
+    "unknown": [
+     0.1,
+     -0.1
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    50,
+    0
+   ]
+  },
+  "rod": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 60.0,
+    "push": 0.8,
+    "unknown": [
+     -0.2,
+     0.1
+    ]
+   },
+   "skill": [
+    0.95,
+    0.95,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    100,
+    50
+   ]
+  },
+  "staff": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 120.0,
+    "push": 1.0,
+    "unknown": [
+     -0.1,
+     0.2
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    1.1,
+    1.1
+   ],
+   "speed": [
+    -100,
+    0
+   ]
+  },
+  "broom": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 80.0,
+    "push": 1.0,
+    "unknown": [
+     0.0,
+     0.1
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    60,
+    0
+   ]
+  }
+ },
+ "default_weapon": "rod"
+}

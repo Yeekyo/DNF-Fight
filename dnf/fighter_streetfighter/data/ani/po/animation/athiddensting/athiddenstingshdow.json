@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/athiddensting/athiddenstingshdow.ani","loop":0,"frames":[{"delay":30,"pos":[-97,-16],"atk":[[-26,-10,-14,40,20,29]],"img":["character/fighter/effect/athiddensting/needle",0]},{"delay":30,"pos":[-97,-16],"atk":[[-26,-10,-14,40,20,29]],"img":["character/fighter/effect/athiddensting/needle",1]}],"total_ms":60}

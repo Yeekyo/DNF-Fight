@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/exs_ani/attackglow.ani","loop":1,"frames":[{"delay":60,"pos":[-289,-418],"fx":2,"img":["monster/gunner/exs/exs_bodyglow",0]},{"delay":60,"pos":[-289,-418],"fx":2,"img":["monster/gunner/exs/exs_bodyglow",1]},{"delay":60,"pos":[-289,-418],"fx":2,"img":["monster/gunner/exs/exs_bodyglow",2]}],"total_ms":180}

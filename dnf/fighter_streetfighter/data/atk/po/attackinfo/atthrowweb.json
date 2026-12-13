@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":100,"hit_wav":"SUPLEX_HIT","direction":"down","hit_info":"blow","no_blood":[50,1.0],"stuck_time":-1000,"hold":[100,100,2000],"src":"passiveobject/character/fighter/attackinfo/atthrowweb.atk"}

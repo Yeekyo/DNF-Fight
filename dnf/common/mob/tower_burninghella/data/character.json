@@ -1,0 +1,148 @@
+{
+ "id": "common/mob/tower_burninghella",
+ "name": "燃烧者赫拉",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/magma/animation_burninghella/stay"
+  ],
+  "move": [
+   "animation/magma/animation_burninghella/move"
+  ],
+  "sit": [
+   "animation/magma/animation_burninghella/sit"
+  ],
+  "damage_1": [
+   "animation/magma/animation_burninghella/damage1"
+  ],
+  "damage_2": [
+   "animation/magma/animation_burninghella/damage2"
+  ],
+  "down": [
+   "animation/magma/animation_burninghella/down"
+  ],
+  "overturn": [
+   "animation/magma/animation_burninghella/overturn"
+  ],
+  "attack": [
+   "animation/magma/animation_burninghella/attack",
+   "animation/magma/animation_burninghella/trybite"
+  ],
+  "etc": [
+   "animation/magma/animation_burninghella/bite",
+   "animation/magma/animation_burninghella/releasebite"
+  ]
+ },
+ "attack_info": [
+  "animation/magma/attackinfo/helaattack",
+  "animation/magma/attackinfo/helatrybite"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/magma/tower_burninghella.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 110,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 110,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[undead]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   18,
+   33
+  ],
+  "move_speed": [
+   900,
+   900
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "cast_speed": [
+   700,
+   700
+  ],
+  "hit_recovery": [
+   900,
+   900
+  ],
+  "weight": [
+   60000,
+   60000
+  ],
+  "sight": 400,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_kind": [
+   [
+    70.0,
+    0.0,
+    1.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    10,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   14,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   115
+  ],
+  "attack_info": [
+   "animation/magma/attackinfo/helaattack",
+   "animation/magma/attackinfo/helatrybite"
+  ],
+  "etc_attack_info": [
+   "animation/magma/attackinfo/helabite"
+  ],
+  "int_data": [
+   2,
+   5,
+   10,
+   100,
+   1,
+   3000
+  ],
+  "name": "燃烧者赫拉",
+  "id": 50501
+ }
+}

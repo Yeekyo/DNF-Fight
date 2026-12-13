@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/glow/circle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-248,-266],"delay":30,"img":[0,0],"rate":[1.0,0.5],"rgba":[0,54,255,255],"fx":2},{"pos":[0,0],"delay":30},{"pos":[-248,-266],"delay":30,"img":[0,0],"dt":0,"rate":[1.0,0.5],"rgba":[0,54,255,255],"fx":2},{"pos":[0,0],"delay":30}]}

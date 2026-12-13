@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/healwind/buff_light"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-234,-102],"delay":1800,"img":[0,3],"fx":2,"interp":1},{"pos":[-234,-102],"delay":1800,"img":[0,3],"rot":3.140022039413452,"rgba":[100,200,255,255],"fx":2,"interp":1},{"pos":[-234,-102],"delay":0,"img":[0,3],"rot":6.28000020980835,"fx":2}]}

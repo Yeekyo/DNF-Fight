@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/wildcannonspike/particle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-400,-90],"delay":550,"img":[0,0],"rate":[1.2999999523162842,1.2999999523162842],"rot":3.49065899848938,"fx":2,"interp":1},{"pos":[-400,-90],"delay":0,"img":[0,0],"rate":[1.7999999523162842,1.7999999523162842],"rot":3.49065899848938,"rgba":[255,255,255,0],"fx":2}]}

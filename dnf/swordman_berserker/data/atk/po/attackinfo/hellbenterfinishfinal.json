@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","push_aside":200,"lift_up":300,"hit_wav":"ASTORM_HIT_FIRE","hit_info":"blow","no_blood":[40,1.0],"src":"passiveobject/character/swordman/attackinfo/hellbenterfinishfinal.atk"}

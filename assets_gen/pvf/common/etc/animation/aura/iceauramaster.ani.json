@@ -1,0 +1,1 @@
+{"images":["common/etc/auramaster"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-77,-30],"delay":500,"img":[0,2],"fx":2,"interp":1},{"pos":[-77,-30],"delay":500,"img":[0,2],"rate":[0.800000011920929,0.800000011920929],"rgba":[255,255,255,180],"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"images":["character/fighter/equipment/avatar/skin/ft_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-248,-380],"delay":300,"img":[0,55],"flag":0},{"pos":[-274,-331],"delay":80,"img":[0,109],"flag":1,"rot":-1.570796012878418},{"pos":[-285,-354],"delay":80,"img":[0,65],"flag":2,"rot":-1.570796012878418},{"pos":[-248,-380],"delay":8000,"img":[0,65],"flag":3}]}

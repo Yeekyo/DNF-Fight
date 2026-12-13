@@ -1,0 +1,1 @@
+{"src":"monster/zealot/commonani/defensebarrier.ani","loop":1,"frames":[{"delay":500,"pos":[-134,-210],"rate":[-0.550000011920929,0.550000011920929],"fx":2,"img":["monster/draconian/shield",0]},{"delay":500,"pos":[-134,-210],"rate":[-0.550000011920929,0.550000011920929],"rgba":[255,255,255,100],"fx":2,"img":["monster/draconian/shield",0]}],"total_ms":1000}

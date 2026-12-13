@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/breakableobject/animation/skc_sqboxdest03.ani","loop":1,"frames":[{"delay":500,"pos":[-13,-13],"img":["map/breakableobject/skycastle/squareboxdestroy",2]},{"delay":0,"pos":[-13,-13],"rot":6.248279094696045,"img":["map/breakableobject/skycastle/squareboxdestroy",2]}],"total_ms":500}

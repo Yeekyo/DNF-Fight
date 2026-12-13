@@ -1,0 +1,17 @@
+{
+ "_说明": "快捷栏 1~12 的技能（skl 文件名）。自动挑选：去掉有前置条件（空中 / 前冲攻击中等）的技能，实测能命中的主动技能优先，第 12 格为觉醒（通用实现阶段，待细化时调整）。",
+ "slots": [
+  "hardattack",
+  "tripleslash",
+  "khazan",
+  "normalwave",
+  "grabblastblood",
+  "upperslash",
+  "vaneslash",
+  "gorecross",
+  "hopsmash",
+  "frenzy",
+  "guard",
+  "hellbenter"
+ ]
+}

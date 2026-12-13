@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/windmillstand.ani","loop":0,"frames":[{"delay":100,"pos":[-248,-375],"dmg":[[-7,-5,5,47,10,95]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",119]},{"delay":200,"pos":[-248,-375],"dmg":[[-23,-5,14,69,10,57]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",120]}],"total_ms":300}

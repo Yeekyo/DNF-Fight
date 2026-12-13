@@ -1,0 +1,141 @@
+{
+ "id": "common/mob/tempester",
+ "name": "风暴",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/gunner/robot/tempesterani/bodystand"
+  ],
+  "move": [
+   "animation/gunner/robot/tempesterani/bodymove"
+  ],
+  "damage_1": [
+   "animation/gunner/robot/tempesterani/bodydamage1"
+  ],
+  "damage_2": [
+   "animation/gunner/robot/tempesterani/bodydamage2"
+  ],
+  "down": [
+   "animation/gunner/robot/tempesterani/bodydown"
+  ],
+  "overturn": [
+   "animation/gunner/robot/tempesterani/bodyoverturn"
+  ],
+  "attack": [
+   "animation/gunner/robot/tempesterani/bodygun1",
+   "animation/gunner/robot/tempesterani/bodymissile"
+  ],
+  "etc": [
+   "animation/gunner/robot/tempesterani/bodybackmove",
+   "animation/gunner/robot/tempesterani/bodydash",
+   "animation/gunner/robot/tempesterani/effectdash",
+   "animation/gunner/robot/tempesterani/bodygun2",
+   "animation/gunner/robot/tempesterani/bodygun3",
+   "animation/gunner/robot/tempesterani/bodygun4",
+   "animation/gunner/robot/tempesterani/bodygun5",
+   "animation/gunner/robot/tempesterani/bodygun6",
+   "animation/gunner/robot/tempesterani/bodygun7",
+   "animation/gunner/robot/tempesterani/effectbooststay",
+   "animation/gunner/robot/tempesterani/effectboostfront1",
+   "animation/gunner/robot/tempesterani/effectboostfront2",
+   "animation/gunner/robot/tempesterani/effectboostback1",
+   "animation/gunner/robot/tempesterani/effectboostback2",
+   "animation/gunner/robot/tempesterani/effectboostattack"
+  ]
+ },
+ "attack_info": [],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/gunner/robot/tempester.mob",
+  "name": "风暴",
+  "width": [
+   40,
+   10
+  ],
+  "floating_height": 150,
+  "ability": {
+   "HP MAX": 50,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[fort armor]",
+   "[machine]",
+   "[range combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   1,
+   99
+  ],
+  "move_speed": [
+   1100,
+   1100
+  ],
+  "attack_speed": [
+   750,
+   750
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   500,
+   1500
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 600,
+  "warlike": 100,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    0,
+    400,
+    0,
+    25,
+    0,
+    25,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    550,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   147
+  ],
+  "attack_info": [],
+  "etc_attack_info": [
+   "animation/gunner/robot/attackinfo/tempesterdash"
+  ],
+  "id": 60018
+ }
+}

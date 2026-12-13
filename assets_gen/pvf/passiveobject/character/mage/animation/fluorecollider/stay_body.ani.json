@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/fluorecollider/stay_body"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-250,-254],"delay":70,"img":[0,0],"dmg":[[-44,-20,0,88,40,68],[-26,-10,66,52,20,133]]},{"pos":[-250,-254],"delay":70,"img":[0,1],"dmg":[[-44,-20,0,88,40,68],[-26,-10,66,52,20,133]]}]}

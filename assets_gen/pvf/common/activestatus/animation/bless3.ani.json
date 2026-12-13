@@ -1,0 +1,1 @@
+{"images":["common/activestatus/bless2"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-5,-50],"delay":1000,"img":[0,1],"rate":[0.4000000059604645,0.10000000149011612],"fx":2,"interp":1},{"pos":[-5,-72],"delay":1000,"img":[0,1],"rate":[0.4000000059604645,1.0],"fx":2}]}

@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/targetit/capsule"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-10,-10],"delay":200,"img":[0,0],"atk":[[-25,-15,-25,50,30,50]],"interp":1},{"pos":[-10,-10],"delay":0,"img":[0,0],"atk":[[-25,-15,-25,50,30,50]],"rot":-6.280044078826904}]}

@@ -1,0 +1,80 @@
+{
+ "id": "common/mob/ez8",
+ "name": "",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/gunner/robot/ez8_ani/stay1"
+  ],
+  "damage_1": [
+   "animation/gunner/robot/ez8_ani/damage1"
+  ],
+  "etc": [
+   "animation/gunner/robot/ez8_ani/stay2",
+   "animation/gunner/robot/ez8_ani/boom"
+  ]
+ },
+ "attack_info": [],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/gunner/robot/ez8.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 50,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[fort armor]",
+   "[machine]",
+   "[melee combat]",
+   "[close-passive]"
+  ],
+  "level": [
+   1,
+   99
+  ],
+  "move_speed": [
+   800,
+   800
+  ],
+  "attack_speed": [
+   750,
+   750
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   500,
+   1500
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": -1,
+  "targeting_time_term": [
+   -1
+  ],
+  "warlike": 0,
+  "face_image": [
+   "Monster/MonsterFace.img",
+   55
+  ],
+  "int_data": [],
+  "name": "",
+  "id": 60003
+ }
+}

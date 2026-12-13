@@ -1,0 +1,1 @@
+{"images":["character/demonicswordsman/effect/reflectguard/eg-ball"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-70,-70],"delay":70,"img":[0,1]},{"pos":[-70,-70],"delay":70,"img":[0,2],"rgba":[255,255,255,200]},{"pos":[-70,-70],"delay":70,"img":[0,3],"rgba":[255,255,255,130]},{"pos":[-70,-70],"delay":70,"img":[0,4],"rgba":[255,255,255,60]}]}

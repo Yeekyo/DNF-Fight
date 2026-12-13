@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"down","push_aside":300,"lift_up":50,"hit_wav":"DUPPER_HIT","direction":"horizon","hit_info":"blow","no_blood":[50,1.0],"src":"passiveobject/character/priest/attackinfo/smasherbodyhit.atk"}

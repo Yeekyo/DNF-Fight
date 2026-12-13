@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/breakableobject/animation/smallgrassleftsunderland.ani","loop":1,"frames":[{"delay":150,"pos":[-24,-84],"dmg":[[-7,-4,0,14,8,74]],"img":["map/breakableobject/grass2sunderland",5]},{"delay":150,"pos":[-24,-84],"dmg":[[-7,-4,0,14,8,74]],"img":["map/breakableobject/grass2sunderland",6]}],"total_ms":300}

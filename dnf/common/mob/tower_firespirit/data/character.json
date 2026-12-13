@@ -1,0 +1,128 @@
+{
+ "id": "common/mob/tower_firespirit",
+ "name": "亚德炎",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/fireanimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/fireanimation/sit"
+  ],
+  "move": [
+   "animation/spirit/fireanimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/fireanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/fireanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/fireanimation/attack1",
+   "animation/spirit/fireanimation/attack2start"
+  ],
+  "etc": [
+   "animation/spirit/fireanimation/eatdecoy",
+   "animation/spirit/fireanimation/caststart",
+   "animation/spirit/fireanimation/castloop",
+   "animation/spirit/fireanimation/attack2loop"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/fire1attack1",
+  "animation/spirit/attackinfo/fire1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_firespirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 80,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 80,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "hit_recovery": [
+   850,
+   850
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "forced_knockback": [
+   20
+  ],
+  "sight": 300,
+  "warlike": 70,
+  "attack_delay": 1500,
+  "face_image": [
+   "Monster/MonsterFace.img",
+   67
+  ],
+  "attack_kind": [
+   [
+    90.0,
+    0.0,
+    1.0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/fire1attack1",
+   "animation/spirit/attackinfo/fire1attack2"
+  ],
+  "name": "亚德炎",
+  "id": 55020
+ }
+}

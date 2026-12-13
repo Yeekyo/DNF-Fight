@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/standalonewaveready.ani","loop":0,"frames":[{"delay":3000,"pos":[-232,-333],"dmg":[[-19,-5,0,36,10,96]],"dt":1,"img":["character/swordman/equipment/avatar/skin/sm_body%04d",188]}],"total_ms":3000}

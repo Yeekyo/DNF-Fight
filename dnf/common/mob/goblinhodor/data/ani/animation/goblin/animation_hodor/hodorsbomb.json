@@ -1,0 +1,1 @@
+{"src":"monster/goblin/animation_hodor/hodorsbomb.ani","loop":0,"frames":[{"delay":80,"pos":[-19,-60],"img":["monster/goblin/passiveobject/kagelbomb",0]},{"delay":80,"pos":[-35,-90],"img":["monster/goblin/passiveobject/kagelbomb",0]},{"delay":500,"pos":[-2,-104],"img":["monster/goblin/passiveobject/kagelbomb",0]}],"total_ms":660}

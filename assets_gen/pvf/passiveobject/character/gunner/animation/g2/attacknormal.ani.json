@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/g2/g2_body"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-143,-155],"delay":225,"img":[0,18],"atk":[[-20,-20,-50,320,40,100]]},{"pos":[-143,-155],"delay":200,"img":[0,19],"interp":1},{"pos":[-133,-155],"delay":200,"img":[0,19]}]}

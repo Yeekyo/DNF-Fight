@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/smashertrygrab.ani","loop":0,"frames":[{"delay":300,"pos":[-222,-314],"atk":[[12,-10,26,74,20,48]],"dmg":[[-32,-7,0,53,14,87]],"img":["character/priest/equipment/avatar/skin/pr_body%04d",129]}],"total_ms":300}

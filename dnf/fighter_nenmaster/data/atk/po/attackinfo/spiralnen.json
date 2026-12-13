@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"light","lightning":[0,0,0,0],"reaction":"none","hit_wav":"SPIRAL_NEN_HIT","hit_info":"blow","no_blood":[10,0.1],"src":"passiveobject/character/fighter/attackinfo/spiralnen.atk"}

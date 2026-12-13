@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/bigbangpunch/stone-3"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-49,-167],"delay":100,"img":[0,0]},{"pos":[-49,-167],"delay":100,"img":[0,1]},{"pos":[-49,-167],"delay":100,"img":[0,2]},{"pos":[-49,-167],"delay":300,"img":[0,3],"interp":1},{"pos":[-49,-170],"delay":0,"img":[0,3],"rgba":[255,255,255,0]}]}

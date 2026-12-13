@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"down","push_aside":600,"lift_up":300,"direction":"horizon","hit_wav":"PUNCH4_HIT","hit_info":"blow","no_blood":[250,6.0],"hit_direction":"front","ignore_super_armor":1,"src":"character/priest/attackinfo/bigbangpunch4.atk"}

@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/randomkickready.ani","loop":0,"frames":[{"delay":160,"pos":[-248,-380],"dmg":[[-6,-5,0,23,10,94]],"dt":1,"img":["character/fighter/equipment/avatar/skin/ft_body%04d",147]},{"delay":240,"pos":[-248,-380],"dmg":[[-8,-5,1,20,10,99]],"dt":1,"img":["character/fighter/equipment/avatar/skin/ft_body%04d",148]}],"total_ms":400}

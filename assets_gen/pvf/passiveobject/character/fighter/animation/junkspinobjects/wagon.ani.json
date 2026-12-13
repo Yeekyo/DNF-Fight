@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/junkspin/objects/wagon"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-82,-53],"delay":500,"img":[0,0],"atk":[[-75,-28,-80,150,56,120]],"interp":1},{"pos":[-82,-53],"delay":500,"img":[0,1],"atk":[[-75,-28,-80,150,56,120]],"interp":1}]}

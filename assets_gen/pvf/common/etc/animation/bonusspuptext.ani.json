@@ -1,0 +1,1 @@
+{"images":["common/etc/bonusspup"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-33,-24],"delay":250},{"pos":[-33,-24],"delay":50,"img":[0,0]},{"pos":[-33,-24],"delay":50,"img":[0,1]},{"pos":[-33,-24],"delay":400,"img":[0,2]},{"pos":[-33,-24],"delay":150,"img":[0,2],"interp":1},{"pos":[-33,16],"delay":0,"img":[0,2],"rgba":[255,255,255,0]}]}

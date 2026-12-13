@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/blockbusterex/block3glow"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-334,-486],"delay":80,"img":[0,0],"rgba":[255,255,255,150],"fx":2,"interp":1},{"pos":[-334,-436],"delay":80,"img":[0,0],"fx":2,"interp":1},{"pos":[-334,-356],"delay":80,"img":[0,0],"rgba":[255,255,255,200],"fx":2,"interp":1},{"pos":[-334,-356],"delay":80,"interp":1}]}

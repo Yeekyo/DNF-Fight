@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/extruder/extruder_body_fire"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-130,-241],"delay":70,"img":[0,1],"fx":2},{"pos":[-130,-241],"delay":70,"img":[0,1],"rgba":[255,200,200,150],"fx":2},{"pos":[-130,-241],"delay":70,"img":[0,1],"rgba":[255,150,150,50],"fx":2}]}

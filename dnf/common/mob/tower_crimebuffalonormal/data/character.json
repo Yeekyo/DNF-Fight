@@ -1,0 +1,131 @@
+{
+ "id": "common/mob/tower_crimebuffalonormal",
+ "name": "罪恶布法罗挖掘者",
+ "job": "mob",
+ "motions": {
+  "attack": [
+   "animation/crimebuffalo/crimebuffalonormalani/attacknormal"
+  ],
+  "waiting": [
+   "animation/crimebuffalo/crimebuffalonormalani/stay"
+  ],
+  "move": [
+   "animation/crimebuffalo/crimebuffalonormalani/move"
+  ],
+  "damage_1": [
+   "animation/crimebuffalo/crimebuffalonormalani/damage1"
+  ],
+  "damage_2": [
+   "animation/crimebuffalo/crimebuffalonormalani/damage2"
+  ],
+  "down": [
+   "animation/crimebuffalo/crimebuffalonormalani/down"
+  ],
+  "overturn": [
+   "animation/crimebuffalo/crimebuffalonormalani/overturn"
+  ],
+  "etc": [
+   "animation/crimebuffalo/crimebuffalonormalani/laugh",
+   "animation/crimebuffalo/crimebuffalonormalani/staylong",
+   "animation/crimebuffalo/crimebuffalonormalani/staywaitetc",
+   "animation/crimebuffalo/crimebuffalonormalani/virtualdie",
+   "animation/crimebuffalo/crimebuffalofxani/fxdown",
+   "animation/crimebuffalo/crimebuffalonormalani/runaway",
+   "animation/crimebuffalo/crimebuffalonormalani/disappear"
+  ]
+ },
+ "attack_info": [
+  "animation/crimebuffalo/attackinfo/attack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/crimebuffalo/tower_crimebuffalonormal.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 80,
+   "EQUIPMENT_PHYSICAL_ATTACK": 80,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 80,
+   "EQUIPMENT_MAGICAL_ATTACK": 80,
+   "EQUIPMENT_MAGICAL_DEFENSE": 80
+  },
+  "category": [
+   "[human]",
+   "[goblin]",
+   "[range combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   15,
+   25
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "cast_speed": [
+   820,
+   910
+  ],
+  "hit_recovery": [
+   700,
+   700
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 300,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_delay": 1800,
+  "attack_kind": [
+   [
+    70.0,
+    10.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ]
+  ],
+  "attack_info": [
+   "animation/crimebuffalo/attackinfo/attack"
+  ],
+  "die_effect": [
+   0,
+   10,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   128
+  ],
+  "int_data": [
+   20000,
+   10
+  ],
+  "equipment": [
+   "equipment/monster/crimebuffalo/buffalonormal.equ"
+  ],
+  "name": "罪恶布法罗挖掘者",
+  "id": 55015
+ }
+}

@@ -1,0 +1,2574 @@
+{
+ "1": {
+  "name": "龙花霸",
+  "name2": "龙花霸",
+  "type": "[passive]",
+  "explain": "魔斗士特有的武器术，可以改变所有普通攻击动作。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   102,
+   "Character/Mage/Effect/SkillIcon.img",
+   103
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   32,
+   0
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 1,
+  "key": "enablefinishattack",
+  "level": 1,
+  "file": "skill/mage/enablefinishattack.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "3": {
+  "name": "替身草人",
+  "name2": "Phase Shift",
+  "type": "[active]",
+  "explain": "在受到敌人攻击或倒地时可以借用替身草人瞬移避开敌人的追击。",
+  "max_level": 20,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令:(被攻击或倒地时)Z",
+  "level_property": [
+   1,
+   99,
+   "瞬移后僵直时间 : <float1>秒\r\n 召唤兽Buff效果\r\nBuff持续时间 : <float1>秒\r\n增加移动速度 : <float1>%%\r\n增加攻击速度 : <float1>%%\r\n增加力量 : <int>\r\n增加智力 : <int>\r\n 队员Buff效果\r\nBuff持续时间 : <float2>秒\r\n增加移动速度 : <float1>%%\r\n增加攻击速度 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   7,
+   0.001,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0
+  ],
+  "cool_time_ms": 45000,
+  "cool_time_raw": [
+   45000,
+   15000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   2,
+   "Character/Mage/Effect/SkillIcon.img",
+   3
+  ],
+  "mp": 43.68,
+  "mp_raw": [
+   20,
+   70
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   300
+  ],
+  "level_row": [
+   660,
+   20000,
+   250,
+   250,
+   100,
+   100,
+   37,
+   10000,
+   10,
+   10
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 3,
+  "key": "warpondamage",
+  "level": 10,
+  "file": "skill/mage/warpondamage.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "4": {
+  "name": "龙牙",
+  "name2": "龙牙",
+  "type": "[active]",
+  "explain": "用武器用力击刺敌人使其进入较长时间的僵直状态，命中敌人时，可以中断[龙牙]后立即使用[天击]、 [落花掌]、 [碎霸]中的任意一个技能。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令: →(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n攻击速度增加率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   10,
+   "Character/Mage/Effect/SkillIcon.img",
+   11
+  ],
+  "mp": 57.83,
+  "mp_raw": [
+   14,
+   140
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   298,
+   174,
+   21
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 4,
+  "key": "thrust",
+  "level": 25,
+  "file": "skill/mage/thrust.skl",
+  "awakening": false,
+  "anis": [
+   "animation/powderthrust",
+   "animation/thrust"
+  ],
+  "atks": [
+   "attackinfo/thrust"
+  ],
+  "objs": []
+ },
+ "5": {
+  "name": "炫纹 : 无属性",
+  "name2": "Chaser : Colorless",
+  "type": "[passive]",
+  "explain": "用[普通攻击的最后一击]攻击敌人并命中时，可以生成无属性炫纹。\r\n 用炫纹攻击敌人，可以增加自身的移动速度并使敌人受到无属性魔法伤害。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹持续时间 : <float1>秒\r\n普通炫纹大小比率 : <int>%%\r\n普通炫纹魔法攻击力 : <int>\r\n大炫纹大小比率 : <int>%%\r\n大炫纹魔法攻击力 : <int>\r\n超大炫纹大小比率 : <int>%%\r\n超大炫纹魔法攻击力 : <int>\r\n移动速度增加率 : <float1>%%\r\nBuff持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   4,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -2,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.001
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   54,
+   "Character/Mage/Effect/SkillIcon.img",
+   55
+  ],
+  "mp": 49.1,
+  "mp_raw": [
+   12,
+   140
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   7,
+   200,
+   1,
+   100,
+   15,
+   30
+  ],
+  "level_row": [
+   30000,
+   83,
+   118,
+   20000,
+   114,
+   142,
+   104,
+   171,
+   124
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 5,
+  "key": "chaserdefault",
+  "level": 21,
+  "file": "skill/mage/chaserdefault.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "6": {
+  "name": "炫纹 : 火属性",
+  "name2": "Chaser : Fire",
+  "type": "[passive]",
+  "explain": "用[落花掌]攻击敌人并命中时，可以生成火属性炫纹。\r\n 用炫纹攻击敌人时，可以增加自身的力量和智力，并使敌人受到火属性魔法伤害。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹持续时间 : <float1>秒\r\n普通炫纹大小比率 : <int>%%\r\n普通炫纹魔法攻击力 : <int>\r\n大炫纹大小比率 : <int>%%\r\n大炫纹魔法攻击力 : <int>\r\n超大炫纹大小比率 : <int>%%\r\n超大炫纹魔法攻击力 : <int>\r\n击飞力比率 : <float1>%%\r\n增加力量 : <int>\r\nBuff持续时间 : <float1>秒\r\n增加智力 : <int>",
+   -1,
+   0,
+   0.001,
+   -1,
+   6,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -2,
+   10,
+   1.0,
+   -1,
+   2,
+   0.3333,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   0.001,
+   -1,
+   11,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   56,
+   "Character/Mage/Effect/SkillIcon.img",
+   57
+  ],
+  "mp": 83.29,
+  "mp_raw": [
+   23,
+   231
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   300,
+   7,
+   200,
+   1,
+   105,
+   15,
+   30
+  ],
+  "level_row": [
+   30000,
+   77,
+   346,
+   150,
+   154,
+   20000,
+   114,
+   142,
+   96,
+   171,
+   115,
+   154
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 6,
+  "key": "chaserfire",
+  "level": 21,
+  "file": "skill/mage/chaserfire.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "7": {
+  "name": "炫纹 : 冰属性",
+  "name2": "Chaser : Water",
+  "type": "[passive]",
+  "explain": "用[龙牙]攻击敌人并命中时，可以生成冰属性炫纹。\r\n 用炫纹攻击敌人，可以增加自身的物防并使敌人受到冰属性魔法伤害。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹持续时间 : <float1>秒\r\n普通炫纹大小比率 : <int>%%\r\n普通炫纹魔法攻击力 : <int>\r\n大炫纹大小比率 : <int>%%\r\n大炫纹魔法攻击力 : <int>\r\n超大炫纹大小比率 : <int>%%\r\n超大炫纹魔法攻击力 : <int>\r\n减速几率 : <float1>%%\r\n减速持续时间 : <float2>秒\r\n减少移动速度 : <float1>%%\r\n减少攻击速度 : <float1>%%\r\n减速Lv : Lv<int>\r\n增加物防 : <int>\r\nBuff持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   9,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   10,
+   1.0,
+   -2,
+   11,
+   1.0,
+   -1,
+   12,
+   1.0,
+   -2,
+   13,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   4,
+   0.001,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -1,
+   8,
+   0.001
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   58,
+   "Character/Mage/Effect/SkillIcon.img",
+   59
+  ],
+  "mp": 55.29,
+  "mp_raw": [
+   15,
+   154
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   7,
+   200,
+   1,
+   105,
+   15,
+   30
+  ],
+  "level_row": [
+   30000,
+   70,
+   676,
+   64,
+   3000,
+   19,
+   19,
+   2311,
+   20000,
+   114,
+   142,
+   87,
+   171,
+   105
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 7,
+  "key": "chaserwater",
+  "level": 21,
+  "file": "skill/mage/chaserwater.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "8": {
+  "name": "炫纹 : 暗属性",
+  "name2": "Chaser : Dark",
+  "type": "[passive]",
+  "explain": "用[圆舞棍]攻击敌人并命中时，可以生成暗属性炫纹。\r\n 用炫纹攻击敌人时，可以增加自身的物理、 魔法暴击率，并使敌人受到暗属性魔法伤害。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹持续时间 : <float1>秒\r\n普通炫纹大小比率 : <int>%%\r\n普通炫纹魔法攻击力 : <int>\r\n大炫纹大小比率 : <int>%%\r\n大炫纹魔法攻击力 : <int>\r\n超大炫纹大小比率 : <int>%%\r\n超大炫纹魔法攻击力 : <int>\r\n吸附力比率 : <float1>%%\r\n物理、 魔法暴击增加率 : <float1>%%\r\nBuff持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   6,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -2,
+   10,
+   1.0,
+   -1,
+   2,
+   -0.3333,
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   0.001
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   62,
+   "Character/Mage/Effect/SkillIcon.img",
+   63
+  ],
+  "mp": 96.88,
+  "mp_raw": [
+   25,
+   273
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   400,
+   7,
+   200,
+   1,
+   100,
+   15,
+   30
+  ],
+  "level_row": [
+   30000,
+   92,
+   -369,
+   150,
+   189,
+   20000,
+   125,
+   156,
+   115,
+   188,
+   138,
+   189
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 8,
+  "key": "chaserdark",
+  "level": 21,
+  "file": "skill/mage/chaserdark.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "9": {
+  "name": "炫纹 : 光属性",
+  "name2": "Chaser : Light",
+  "type": "[passive]",
+  "explain": "用[天击]攻击敌人并命中时，可以生成光属性炫纹。\r\n 用炫纹攻击敌人，可以增加自身的攻击速度并使敌人受到光属性魔法伤害。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹持续时间 : <float1>秒\r\n普通炫纹大小比率 : <int>%%\r\n普通炫纹魔法攻击力 : <int>\r\n大炫纹大小比率 : <int>%%\r\n大炫纹魔法攻击力 : <int>\r\n超大炫纹大小比率 : <int>%%\r\n超大炫纹魔法攻击力 : <int>\r\n浮空力比率 : <float1>%%\r\n攻击速度增加率 : <float1>%%\r\nBuff持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   6,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -2,
+   10,
+   1.0,
+   -1,
+   3,
+   0.4,
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   0.001
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   60,
+   "Character/Mage/Effect/SkillIcon.img",
+   61
+  ],
+  "mp": 55.29,
+  "mp_raw": [
+   15,
+   154
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   7,
+   200,
+   1,
+   105,
+   15,
+   30
+  ],
+  "level_row": [
+   30000,
+   70,
+   120,
+   302,
+   142,
+   20000,
+   114,
+   142,
+   87,
+   171,
+   105
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 9,
+  "key": "chaserlight",
+  "level": 21,
+  "file": "skill/mage/chaserlight.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "11": {
+  "name": "魔法星弹",
+  "name2": "Magic Missile",
+  "type": "[active]",
+  "explain": "向前方敌人发射魔法星弹，可以用方向键调整魔法星弹的飞行方向。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "飞行距离 : <int>px\r\n魔法攻击力 : <int>%% + <int>\r\n基本穿刺力 : <int>%%",
+   -1,
+   2,
+   0.4,
+   -1,
+   0,
+   1.0,
+   -2,
+   4,
+   1.0,
+   4,
+   4,
+   1.0
+  ],
+  "cool_time_ms": 1100,
+  "cool_time_raw": [
+   1100,
+   1100
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   0,
+   "Character/Mage/Effect/SkillIcon.img",
+   1
+  ],
+  "mp": 8.0,
+  "mp_raw": [
+   8,
+   91
+  ],
+  "casting_time_ms": 420.0,
+  "static_data": [
+   400,
+   30,
+   50,
+   0,
+   70,
+   70
+  ],
+  "level_row": [
+   31,
+   31,
+   700,
+   700,
+   32,
+   32
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 11,
+  "key": "magicmissile",
+  "level": 1,
+  "file": "skill/mage/magicmissile.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/magicmissile",
+   "po/enhancedmagicmissile"
+  ]
+ },
+ "12": {
+  "name": "天击",
+  "name2": "天击",
+  "type": "[active]",
+  "explain": "用武器向上击打敌人并使其浮空，若发动时按住上下方向键，则能向一旁侧滑后再返回攻击。",
+  "max_level": 50,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n出击速度增加率 : <float1>%%\r\n浮空力比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.2857
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   14,
+   "Character/Mage/Effect/SkillIcon.img",
+   15
+  ],
+  "mp": 12.24,
+  "mp_raw": [
+   6,
+   40
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   158,
+   100,
+   500,
+   100,
+   40
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 12,
+  "key": "upperswing",
+  "level": 10,
+  "file": "skill/mage/upperswing.skl",
+  "awakening": false,
+  "anis": [
+   "animation/powderupperswing",
+   "animation/upperswing"
+  ],
+  "atks": [
+   "attackinfo/upperswing"
+  ],
+  "objs": []
+ },
+ "13": {
+  "name": "碎霸",
+  "name2": "碎霸",
+  "type": "[active]",
+  "explain": "大幅度挥动武器，使大范围内的所有敌人受到伤害。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n[碎霸]发动速度增加率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 10000,
+  "cool_time_raw": [
+   10000,
+   10000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   6,
+   "Character/Mage/Effect/SkillIcon.img",
+   7
+  ],
+  "mp": 123.39,
+  "mp_raw": [
+   60,
+   546
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   100
+  ],
+  "level_row": [
+   203,
+   300,
+   200
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 13,
+  "key": "swing",
+  "level": 10,
+  "file": "skill/mage/swing.skl",
+  "awakening": false,
+  "anis": [
+   "animation/bellatrix/swingdodge",
+   "animation/bellatrix/swingnone",
+   "animation/swing",
+   "animation/swingex"
+  ],
+  "atks": [
+   "attackinfo/swing",
+   "attackinfo/swingex"
+  ],
+  "objs": []
+ },
+ "14": {
+  "name": "落花掌",
+  "name2": "落花脏",
+  "type": "[active]",
+  "explain": "�V�e��ĤH�o�X�r�O�@�x�A�i�N�ĤH�����}�������쪺�ĤH���z�ˮ`�C\r\n �Y�W�a�Z�o�ʡA�h�i�H�W�[�����O�F�Y�����ɫ����V�Z��V��A�h�i�H��a�����C\r\n �W�a�F�̤j�ȦZ�����ĤH�A�i�H�ϼ����پ����ĤH������[�ˮ`�}�V�W�u�}�C",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →→ + Z",
+  "level_property": [
+   1,
+   99,
+   "攻击速度增加率 : <float1>%%\r\n直接物理攻击力 : <int>%% + <int>%%\r\n达蓄气上限时物理攻击力 : <int>%% + <int>\r\n击飞力比率 : <float1>%%\r\n间接物理攻击力 : <int>~<int>%%武器物攻\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   4,
+   0.1,
+   -1,
+   0,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   9,
+   1.0,
+   -1,
+   2,
+   0.25,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   2,
+   2,
+   0.001
+  ],
+  "cool_time_ms": 3000,
+  "cool_time_raw": [
+   3000,
+   3000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   8,
+   "Character/Mage/Effect/SkillIcon.img",
+   9
+  ],
+  "mp": 86.09,
+  "mp_raw": [
+   20,
+   210
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   -800,
+   500,
+   200,
+   500,
+   200
+  ],
+  "level_row": [
+   300,
+   375,
+   566,
+   283,
+   166,
+   164,
+   248,
+   168,
+   43,
+   64
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 14,
+  "key": "handstrike",
+  "level": 25,
+  "file": "skill/mage/handstrike.skl",
+  "awakening": false,
+  "anis": [
+   "animation/handstrike",
+   "animation/strengthhandstrike",
+   "animation/strengthhandstrikereturn"
+  ],
+  "atks": [
+   "attackinfo/strengthhandstrike",
+   "attackinfo/handstrike"
+  ],
+  "objs": [
+   "po/handstrike"
+  ]
+ },
+ "18": {
+  "name": "暗影夜猫",
+  "name2": "Launch Pluto",
+  "type": "[active]",
+  "explain": "向敌人发射暗属性的暗影夜猫，使其前扑一段距离后再返回并给予敌人最多2次伤害。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→ + Z",
+  "level_property": [
+   1,
+   99,
+   "暗影夜猫速度增加率 : <float1>~<float1>%%\r\n射程 : <int>~<int>px\r\n魔法攻击力 : <int>%% + <int>\r\n达蓄气上限时魔法攻击力 : <int>%% + <int>\r\n暗影夜猫大小 : <float1>~<float1>\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   8,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 1500,
+  "cool_time_raw": [
+   1500,
+   1500
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   96,
+   "Character/Mage/Effect/SkillIcon.img",
+   97
+  ],
+  "mp": 33.77,
+  "mp_raw": [
+   20,
+   210
+  ],
+  "casting_time_ms": 600.0,
+  "static_data": [
+   600,
+   600,
+   2000
+  ],
+  "level_row": [
+   34,
+   67,
+   86,
+   586,
+   198,
+   298,
+   1043,
+   1147,
+   8,
+   17
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 18,
+  "key": "launchblackcat",
+  "level": 6,
+  "file": "skill/mage/launchblackcat.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/launchblackcat"
+  ]
+ },
+ "25": {
+  "name": "契约召唤 : 赫德尔",
+  "name2": "Invoke Hodor",
+  "type": "[active]",
+  "explain": "召唤出哥布林赫德尔，使其协助自身攻击敌人。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "赫德尔Lv : Lv<int>\r\n召唤兽存在时间 : <float1>秒\r\n召唤数量上限 : <int>\r\n棒攻击冷却时间 : <float1>秒\r\nBuff冷却时间 : <float1>秒\r\n重击冷却时间 : <float1>秒\r\n投掷石头冷却时间 : <float1>秒\r\n3连投冷却时间 : <float1>秒\r\n扩散投冷却时间 : <float1>秒\r\n投掷爆弹冷却时间 : <float1>秒\r\n棒攻击物理攻击力 : <int>%% + <int>\r\n重击物理攻击力 : <int>%% + <int>\r\n投掷石头物理攻击力 : <int>%% + <int>\r\n3连投物理攻击力 : <int>%% + <int>\r\n扩散投物理攻击力 : <int>%% + <int>\r\n投掷爆弹物理攻击力 : <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   3,
+   0.001,
+   -1,
+   2,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -1,
+   5,
+   0.001,
+   -1,
+   6,
+   0.001,
+   -1,
+   7,
+   0.001,
+   -1,
+   8,
+   0.001,
+   -1,
+   9,
+   0.001,
+   -1,
+   10,
+   0.001,
+   -1,
+   13,
+   1.0,
+   -2,
+   14,
+   1.0,
+   -1,
+   15,
+   1.0,
+   -2,
+   16,
+   1.0,
+   -1,
+   17,
+   1.0,
+   -2,
+   18,
+   1.0,
+   -1,
+   19,
+   1.0,
+   -2,
+   20,
+   1.0,
+   -1,
+   21,
+   1.0,
+   -2,
+   22,
+   1.0,
+   -1,
+   25,
+   1.0,
+   -2,
+   26,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   34,
+   "Character/Mage/Effect/SkillIcon.img",
+   35
+  ],
+  "mp": 36.83,
+  "mp_raw": [
+   24,
+   201
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   2,
+   0,
+   900,
+   2,
+   700,
+   100,
+   1,
+   0,
+   0,
+   10
+  ],
+  "level_row": [
+   16,
+   1,
+   1,
+   20000,
+   2056,
+   61681,
+   4112,
+   2467,
+   8224,
+   14392,
+   41121,
+   269,
+   16,
+   17,
+   17,
+   25,
+   25,
+   15,
+   15,
+   12,
+   12,
+   11,
+   11,
+   8,
+   8,
+   51,
+   51
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "death tower",
+   "pvp"
+  ],
+  "id": 25,
+  "key": "summonhodor",
+  "level": 6,
+  "file": "skill/mage/summonhodor.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "28": {
+  "name": "驱散魔法",
+  "name2": "Disenchant",
+  "type": "[active]",
+  "explain": "驱散周围敌人的Buff，并降低敌人的攻击速度、 移动速度和施法速度。",
+  "max_level": 20,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "效果范围 : <int>px\r\n驱散数量上限 : <int>个\r\n增加力量 : <int>\r\n增加智力 : <int>\r\n增加力量、 智力的持续时间 : <float1>秒\r\n敌人攻击速度减少率 : <float1>%%\r\n敌人移动速度减少率 : <float1>%%\r\n敌人施放速度减少率 : <float1>%%\r\n减少敌人攻击速度、 移动速度、 施放速度的持续时间 : <float1>秒",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   -1,
+   8,
+   0.001
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   98,
+   "Character/Mage/Effect/SkillIcon.img",
+   99
+  ],
+  "mp": 75.47,
+  "mp_raw": [
+   30,
+   126
+  ],
+  "casting_time_ms": 573.68,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   480,
+   3,
+   30,
+   30,
+   20000,
+   100,
+   100,
+   100,
+   1000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 28,
+  "key": "disenchant",
+  "level": 10,
+  "file": "skill/mage/disenchant.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "37": {
+  "name": "魔法护盾",
+  "name2": "Aura Shield",
+  "type": "[active]",
+  "explain": "受到敌人攻击时，可以用MP的削减来代替一定比率的HP消减。",
+  "max_level": 20,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "吸收伤害 : <int>%%\r\n每1点HP与MP变换比率 : <float2>",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   0.01
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   146,
+   "Character/Mage/Effect/SkillIcon.img",
+   147
+  ],
+  "mp": 11.89,
+  "mp_raw": [
+   10,
+   14
+  ],
+  "casting_time_ms": 1000.0,
+  "static_data": [],
+  "level_row": [
+   20,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 37,
+  "key": "aurashield",
+  "level": 10,
+  "file": "skill/mage/aurashield.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "39": {
+  "name": "炫纹发射",
+  "name2": "Chaser Launch",
+  "type": "[active]",
+  "explain": "向直接攻击的最后1名敌人发射当前炫纹中的1个，只能在直接攻击敌人后的一定时间内使用。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "炫纹发射持续时间 : <float1>秒",
+   0,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 1000,
+  "cool_time_raw": [
+   1000,
+   1000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   150,
+   "Character/Mage/Effect/SkillIcon.img",
+   151
+  ],
+  "mp": 0,
+  "mp_raw": [
+   0,
+   0
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   350
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 39,
+  "key": "chaserlaunch",
+  "level": 1,
+  "file": "skill/mage/chaserlaunch.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "40": {
+  "name": "自动炫纹",
+  "name2": "Auto Chaser",
+  "type": "[active]",
+  "explain": "以一定的时间间隔自动生成一个炫纹，效果持续一定时间。\r\n 当直接攻击敌人或操作、 技巧的评分上升时，有一定几率多生成一个炫纹。\r\n 自动生成的炫纹与技能使用前最后生成的炫纹属性相同; 若之前未生成过炫纹，则自动生成的炫纹无属性。",
+  "max_level": 20,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ←→ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n生成间隔 : <float1>秒\r\n 多生成一个炫纹的几率\r\n普通攻击时 : <float1>%%\r\n直接攻击型技能时 : <float1>%%\r\n获得操作、 技巧分数时 : <float1>%%\r\n超大炫纹生成几率 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   5,
+   0.001,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   0.1,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": 60000,
+  "cool_time_raw": [
+   60000,
+   60000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   152,
+   "Character/Mage/Effect/SkillIcon.img",
+   153
+  ],
+  "mp": 33.84,
+  "mp_raw": [
+   10,
+   161
+  ],
+  "casting_time_ms": 800.0,
+  "static_data": [],
+  "level_row": [
+   30000,
+   40,
+   40,
+   80,
+   80,
+   10500
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 40,
+  "key": "chaserautocreate",
+  "level": 4,
+  "file": "skill/mage/chaserautocreate.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "43": {
+  "name": "挑衅人偶 : 舒露露",
+  "name2": "Provocation Doll : Shururu",
+  "type": "[active]",
+  "explain": "向前方抛出人偶舒露露挑衅敌人，吸引周围敌人攻击舒露露的同时使敌人降低魔防。",
+  "max_level": 50,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : → + Space",
+  "level_property": [
+   1,
+   99,
+   "舒露露Lv : Lv<int>\r\n吸引范围 : <int>px\r\n减少魔防 : <int>\r\n持续时间 : <float1>秒",
+   -1,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   158,
+   "Character/Mage/Effect/SkillIcon.img",
+   159
+  ],
+  "mp": 43.88,
+  "mp_raw": [
+   25,
+   210
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   400
+  ],
+  "level_row": [
+   10000,
+   395,
+   1118,
+   28
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 43,
+  "key": "provocationdoll",
+  "level": 6,
+  "file": "skill/mage/provocationdoll.skl",
+  "awakening": false,
+  "anis": [
+   "animation/zrr_ani/doll_3"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "60": {
+  "name": "魔法护盾强化",
+  "name2": "Concentration Aura Shield",
+  "type": "[passive]",
+  "explain": "提升[魔法护盾]的威力，若在[魔法护盾]已施展状态下受到敌人攻击，则可以减少MP消耗比率。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   194,
+   "Character/Mage/Effect/SkillIcon.img",
+   195
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   500
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 60,
+  "key": "aurashieldmastery",
+  "level": 1,
+  "file": "skill/mage/aurashieldmastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "65": {
+  "name": "圆舞棍",
+  "name2": "Round spin",
+  "type": "[active]",
+  "explain": "用武器向前直刺挑起前方敌人，并把其猛力砸摔向后方，砸摔时会引发冲击波并给予周围敌人一定伤害。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n冲击波物理攻击力 : <int>\r\n直刺速度增加率 : <int>%%\r\n可抓取敌人的数量 : <int>",
+   -1,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   1,
+   1,
+   1.0,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   186,
+   "Character/Mage/Effect/SkillIcon.img",
+   187
+  ],
+  "mp": 112.57,
+  "mp_raw": [
+   27,
+   273
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   1
+  ],
+  "level_row": [
+   410,
+   246,
+   38,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 65,
+  "key": "pokethrow",
+  "level": 25,
+  "file": "skill/mage/pokethrow.skl",
+  "awakening": false,
+  "anis": [
+   "animation/pokethrowsmash",
+   "animation/pokethrowtry"
+  ],
+  "atks": [
+   "attackinfo/pokethrow"
+  ],
+  "objs": [
+   "po/pokethrowsub"
+  ]
+ },
+ "66": {
+  "name": "流星闪影击",
+  "name2": "Meteor cast",
+  "type": "[active]",
+  "explain": "向前方敌人发出连续直刺，最后攻击时出现气场并击飞敌人。\r\n 发动后自身会进入霸体状态，按跳跃键可以中断技能。\r\n 连续按攻击键时，可以给予敌人更多直刺攻击并增加最后的终结攻击伤害。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "直刺次数 : <int>~<int>次\r\n直刺物理攻击力 : <int>%%\r\n终结物理攻击力 : <int>~<int>%%",
+   3,
+   3,
+   1.0,
+   4,
+   4,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   188,
+   "Character/Mage/Effect/SkillIcon.img",
+   189
+  ],
+  "mp": 305.8,
+  "mp_raw": [
+   180,
+   800
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   4,
+   200,
+   6,
+   10
+  ],
+  "level_row": [
+   45,
+   134,
+   223
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 66,
+  "key": "randompiercestrike",
+  "level": 15,
+  "file": "skill/mage/randompiercestrike.skl",
+  "awakening": false,
+  "anis": [
+   "animation/randompiercestrikechargeex",
+   "animation/randompiercestrikefinish",
+   "animation/randompiercestrikefinishex",
+   "animation/randompiercestrikeloop",
+   "animation/randompiercestrikeloopex",
+   "animation/randompiercestriketry"
+  ],
+  "atks": [
+   "attackinfo/randompiercestrikeloopex",
+   "attackinfo/randompiercestrikeloop",
+   "attackinfo/randompiercestrikefinishex",
+   "attackinfo/randompiercestrikefinish"
+  ],
+  "objs": []
+ },
+ "67": {
+  "name": "魔斗士皮甲专精",
+  "name2": "BattleMage's Leather Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备皮甲系防具时，可以增加攻击速度、 施放速度、 物理暴击率、 力量、 智力、 体力、 精神、 MP恢复速度、 MP最大值和HP最大值。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   192,
+   "Character/Mage/Effect/SkillIcon.img",
+   193
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   4,
+   10,
+   0,
+   0,
+   4,
+   10,
+   0,
+   125,
+   100,
+   75,
+   0,
+   20,
+   100,
+   50,
+   0,
+   0,
+   20,
+   10,
+   20,
+   10,
+   0,
+   100
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 67,
+  "key": "fightleathermastery",
+  "level": 1,
+  "file": "skill/mage/fightleathermastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "83": {
+  "name": "变身贝亚娜",
+  "name2": "Teana Transformation",
+  "type": "[active]",
+  "explain": "变身成魔斗士的终极形态--贝亚娜进行战斗。\r\n 变身为贝亚娜时会获得新技能 : 苍天击(浮空技能)、 天地碎霸(范围斩击)、 贝亚娜炫纹\r\n [苍天击]操作指令 : Z\r\n[天地碎霸]操作指令 : ←→ + Z\r\n [苍天击]和[天地碎霸]可在普通攻击中强制使用。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "变身需要的炫纹数 : <int>\r\n变身持续时间 : <float1>秒\r\n贝亚娜HP量 : <int>\r\n增加物理防御 : <int>点\r\n增加攻击速度和移动速度 : <float1>%%\r\n普通攻击第1击物理攻击力 : <int>X 2\r\n普通攻击第2击物理攻击力 : <int>\r\n普通攻击第3击物理攻击力 : <int>\r\n前冲攻击物理攻击力 : <int>\r\n前冲攻击多段攻击次数 : <int>\r\n跳跃物理攻击力 : <int>\r\n贝亚娜炫纹魔法攻击力 : <int>\r\n[苍天击]物理攻击力 : <int>\r\n[苍天击]浮空力比率 : <float1>%%\r\n[苍天击]冷却时间 : <float1>秒\r\n[天地碎霸]斩击物理攻击力 : <int>\r\n[天地碎霸]爆炸魔法攻击力 : <int>\r\n[天地碎霸]冷却时间 : <float1>秒",
+   0,
+   0,
+   1.0,
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   0.1,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -1,
+   16,
+   1.0,
+   -1,
+   10,
+   1.0,
+   -1,
+   11,
+   1.0,
+   -1,
+   12,
+   1.0,
+   -1,
+   13,
+   0.2,
+   -1,
+   17,
+   0.001,
+   -1,
+   14,
+   1.0,
+   -1,
+   15,
+   1.0,
+   3,
+   3,
+   0.001
+  ],
+  "cool_time_ms": 200000,
+  "cool_time_raw": [
+   200000,
+   200000
+  ],
+  "start_cool_ms": 90000,
+  "required_level": 48,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   220,
+   "Character/Mage/Effect/SkillIcon.img",
+   221
+  ],
+  "mp": 1000.0,
+  "mp_raw": [
+   1000,
+   1000
+  ],
+  "casting_time_ms": 800.0,
+  "static_data": [
+   4,
+   0,
+   0,
+   7000,
+   30000,
+   10000,
+   500,
+   300,
+   -1000,
+   500,
+   -1000
+  ],
+  "level_row": [
+   20000,
+   133,
+   2160,
+   100,
+   100,
+   80,
+   40,
+   80,
+   100,
+   48,
+   96,
+   92,
+   120,
+   500,
+   60,
+   240,
+   3,
+   2000,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 83,
+  "key": "bellatrix",
+  "level": 1,
+  "file": "skill/mage/bellatrix.skl",
+  "awakening": true,
+  "anis": [
+   "animation/changebellatrixcast",
+   "animation/changebellatrixup",
+   "animation/returnbellatrix"
+  ],
+  "atks": [
+   "attackinfo/bellatrixattack3",
+   "attackinfo/bellatrixattack2",
+   "attackinfo/bellatrixswing",
+   "attackinfo/bellatrixjumpattack",
+   "attackinfo/bellatrixattack1",
+   "attackinfo/bellatrixupper",
+   "attackinfo/bellatrixdashattack"
+  ],
+  "objs": [
+   "po/bellatrixswingexplosionphysical",
+   "po/bellatrixswingexplosion",
+   "po/chaserbellatrix"
+  ]
+ },
+ "84": {
+  "name": "斗神意志",
+  "name2": "Battle Groove",
+  "type": "[passive]",
+  "explain": "贝亚娜斗神的独门绝学，可以使自身在战斗中随某种特定的节奏进入忘我的境界，并且会越战越强。\r\n 自身增加的力量、智力和回避率会随攻击的连击数变化，即连击数越高，增加的力量、 智力和回避率就越大; 最多可提升六个阶段。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "第1阶段连击数 : <int>连击\r\n第2阶段连击数 : <int>连击\r\n第3阶段连击数 : <int>连击\r\n第4阶段连击数 : <int>连击\r\n第5阶段连击数 : <int>连击\r\n第6阶段连击数 : <int>连击\r\n第1阶段力量、智力增加 : <int>\r\n第1阶段回避率增加 : <float1>%%\r\n第2阶段力量、智力增加 : <int>\r\n第2阶段回避率增加 : <float1>%%\r\n第3阶段力量、智力增加 : <int>\r\n第3阶段回避率增加 : <float1>%%\r\n第4阶段力量、智力增加 : <int>\r\n第4阶段回避率增加 : <float1>%%\r\n第5阶段力量、智力增加 : <int>\r\n第5阶段回避率增加 : <float1>%%\r\n第6阶段力量、智力增加 : <int>\r\n第6阶段回避率增加 : <float1>%%",
+   0,
+   0,
+   1.0,
+   1,
+   1,
+   1.0,
+   2,
+   2,
+   1.0,
+   3,
+   3,
+   1.0,
+   4,
+   4,
+   1.0,
+   5,
+   5,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   0.1,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   0.1,
+   -1,
+   10,
+   1.0,
+   -1,
+   11,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 48,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   226,
+   "Character/Mage/Effect/SkillIcon.img",
+   227
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   2,
+   8,
+   12,
+   32,
+   60,
+   120,
+   3000
+  ],
+  "level_row": [
+   11,
+   8,
+   17,
+   12,
+   23,
+   17,
+   28,
+   21,
+   34,
+   25,
+   56,
+   41,
+   11,
+   17,
+   23,
+   28,
+   34,
+   56
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 84,
+  "key": "combomastery",
+  "level": 1,
+  "file": "skill/mage/combomastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "125": {
+  "name": "双重锤击",
+  "name2": "Double Swing",
+  "type": "[active]",
+  "explain": "利用武器锤击敌人，然后在空中用力旋转身体并再次向敌人发出强威力的锤击。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "第一击物理攻击力 : <int>%%\r\n最后一击物理攻击力 : <int>%%\r\n冲击波独立物理攻击力 : <int>\r\n冲击波范围 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 10000,
+  "cool_time_raw": [
+   10000,
+   10000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   342,
+   "Character/Mage/Effect/SkillIcon.img",
+   343
+  ],
+  "mp": 193.83,
+  "mp_raw": [
+   60,
+   546
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   84,
+   196,
+   176,
+   119
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 125,
+  "key": "doubleswing",
+  "level": 20,
+  "file": "skill/mage/doubleswing.skl",
+  "awakening": false,
+  "anis": [
+   "animation/doubleswing1",
+   "animation/doubleswing2"
+  ],
+  "atks": [
+   "attackinfo/doubleswing1",
+   "attackinfo/doubleswing2"
+  ],
+  "objs": [
+   "po/doubleswing"
+  ]
+ },
+ "169": {
+  "name": "后跳",
+  "name2": "Back Step",
+  "type": "[active]",
+  "explain": "使自身向后方小跳并避开敌人的攻击。",
+  "max_level": 1,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+C",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   0,
+   "Character/Common/SkillIcon.img",
+   1
+  ],
+  "mp": 1,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 169,
+  "key": "backstep",
+  "level": 1,
+  "file": "skill/mage/backstep.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "174": {
+  "name": "基础精通",
+  "name2": "Basic Attack Power Up",
+  "type": "[passive]",
+  "explain": "增加基本攻击、 前冲攻击、 跳跃攻击的攻击力。",
+  "max_level": 100,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "基本攻击力增加量 : <float1>%%\r\n前冲攻击力增加量 : <float1>%%\r\n跳跃攻击力增加量 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   76,
+   "Character/Common/SkillIcon.img",
+   77
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 174,
+  "key": "basicattackup",
+  "level": 80,
+  "file": "skill/mage/basicattackup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "175": {
+  "name": "跃翔",
+  "name2": "跳跃",
+  "type": "[active]",
+  "explain": "增加自身的跳跃力， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   6,
+   "Character/Common/SkillIcon.img",
+   7
+  ],
+  "mp": 21.16,
+  "mp_raw": [
+   13,
+   44
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   9000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 175,
+  "key": "jumppowerup",
+  "level": 6,
+  "file": "skill/mage/jumppowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "190": {
+  "name": "受身蹲伏",
+  "name2": "Quick Standing",
+  "type": "[active]",
+  "explain": "使自身在倒地状态下迅速起身并采取蹲伏姿势； 蹲伏状态下， 自身会进入无敌状态， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (倒地状态下) C",
+  "level_property": [
+   1,
+   99,
+   "蹲伏姿势无敌时间 : <float1>秒\r\n起身时霸体时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   46,
+   "Character/Common/SkillIcon.img",
+   47
+  ],
+  "mp": 1.0,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   0
+  ],
+  "level_row": [
+   1500,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 190,
+  "key": "quickstanding",
+  "level": 1,
+  "file": "skill/mage/quickstanding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "195": {
+  "name": "生命之源",
+  "name2": "The source of life",
+  "type": "[passive]",
+  "explain": "增加HP最大值。",
+  "max_level": 30,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "HP最大值变化量 : <int>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 0,
+  "icon": [
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   112,
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   113
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   2400
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 195,
+  "key": "basichpmaxup",
+  "level": 14,
+  "file": "skill/mage/basichpmaxup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ }
+}

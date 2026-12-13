@@ -1,0 +1,1 @@
+{"src":"passiveobject/actionobject/map/antber/bamboo_wall.obj","raw":{"basic action":["Action/Bamboo_wall.act"]},"width":[125,80],"floating_height":0,"layer":"[normal]","pass_type":"[do not pass]","actions":{"basic action":[{"src":"passiveobject/actionobject/map/antber/action/bamboo_wall.act","ani":"actionobject/map/antber/animation/bamboo_wall","triggers":[]}]}}

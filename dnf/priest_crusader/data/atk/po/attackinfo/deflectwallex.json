@@ -1,0 +1,1 @@
+{"attack_type":"magic","reaction":"down","push_aside":100,"lift_up":350,"hit_wav":"BLUNT_HIT","hit_info":"blow","no_blood":[50,1.0],"hit_direction":"front","element":"light","src":"passiveobject/character/priest/attackinfo/deflectwallex.atk"}

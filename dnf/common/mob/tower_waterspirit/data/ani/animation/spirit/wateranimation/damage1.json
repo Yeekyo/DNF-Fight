@@ -1,0 +1,1 @@
+{"src":"monster/spirit/wateranimation/damage1.ani","loop":0,"frames":[{"delay":60,"pos":[-151,-175],"dmg":[[-17,-7,-3,29,13,54]],"img":["monster/spirit/naias",35]},{"delay":10000,"pos":[-151,-175],"dmg":[[-22,-7,-1,36,13,52]],"img":["monster/spirit/naias",36]}],"total_ms":10060}

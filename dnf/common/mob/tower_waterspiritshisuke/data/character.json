@@ -1,0 +1,528 @@
+{
+ "id": "common/mob/tower_waterspiritshisuke",
+ "name": "冰精史鲁克",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/shisukeanimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/shisukeanimation/sit"
+  ],
+  "move": [
+   "animation/spirit/shisukeanimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/shisukeanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/shisukeanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/shisukeanimation/attack1",
+   "animation/spirit/shisukeanimation/casting",
+   "animation/spirit/shisukeanimation/casting2"
+  ],
+  "etc": [
+   "animation/spirit/shisukeanimation/eatdecoy"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/water1attack1",
+  "animation/spirit/attackinfo/water1attack2",
+  "animation/spirit/attackinfo/water1attack3"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_waterspiritshisuke.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 140,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 120,
+   "EQUIPMENT_MAGICAL_ATTACK": 130,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   900,
+   900
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "hit_recovery": [
+   850,
+   850
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "forced_knockback": [
+   20
+  ],
+  "die_effect": [
+   1,
+   29,
+   2
+  ],
+  "sight": 600,
+  "warlike": 60,
+  "attack_delay": 2000,
+  "face_image": [
+   "Monster/MonsterFace.img",
+   68
+  ],
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    1.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    20.0,
+    0.0,
+    0.0,
+    1,
+    320,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    80.0,
+    0.0,
+    0.0,
+    1,
+    320,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ]
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/water1attack1",
+   "animation/spirit/attackinfo/water1attack2",
+   "animation/spirit/attackinfo/water1attack3"
+  ],
+  "name": "冰精史鲁克",
+  "modules": {
+   "throw": [
+    {
+     "attack_index": [
+      2
+     ],
+     "passive_object_number": [
+      8
+     ],
+     "passive_object_filename": [
+      "Monster/Spirit/Particle/IceMissileCenter.ptl",
+      "Monster/Spirit/Particle/IceMissileDown.ptl",
+      "Monster/Spirit/Particle/IceMissileUp.ptl",
+      "Monster/Spirit/Particle/IceMissileBack.ptl",
+      "Monster/Spirit/Particle/IceMissileCenterUp.ptl",
+      "Monster/Spirit/Particle/IceMissileCenterDown.ptl",
+      "Monster/Spirit/Particle/IceMissileBackDown.ptl",
+      "Monster/Spirit/Particle/IceMissileBackUp.ptl"
+     ],
+     "object_type": [
+      0
+     ],
+     "passive_object_index": [
+      30416
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      5
+     ],
+     "passive_object_start_x_cood": [
+      110,
+      0,
+      0,
+      -110,
+      65,
+      65,
+      -65,
+      -65
+     ],
+     "passive_object_start_y_cood": [
+      0,
+      73,
+      -73,
+      0,
+      -58,
+      58,
+      -58,
+      58
+     ],
+     "passive_object_start_z_cood": [
+      20,
+      20,
+      20,
+      20,
+      18,
+      18,
+      18,
+      18
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      "SHESKE_ATK"
+     ],
+     "obj": "ext/passiveobject/monster/spirit/shisukeicemissile",
+     "move": [
+      {
+       "src": "monster/spirit/particle/icemissilecenter.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissiledown.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissileup.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissileback.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissilecenterup.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissilecenterdown.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissilebackdown.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/icemissilebackup.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 2000.0,
+       "landing": "stop"
+      }
+     ]
+    },
+    {
+     "attack_index": [
+      2
+     ],
+     "passive_object_number": [
+      8
+     ],
+     "passive_object_filename": [
+      "Monster/Spirit/Particle/IceEffectCenter.ptl",
+      "Monster/Spirit/Particle/IceEffectDown.ptl",
+      "Monster/Spirit/Particle/IceEffectUp.ptl",
+      "Monster/Spirit/Particle/IceEffectBack.ptl",
+      "Monster/Spirit/Particle/IceEffectCenterUp.ptl",
+      "Monster/Spirit/Particle/IceEffectCenterDown.ptl",
+      "Monster/Spirit/Particle/IceEffectBackDown.ptl",
+      "Monster/Spirit/Particle/IceEffectBackUp.ptl"
+     ],
+     "object_type": [
+      0
+     ],
+     "passive_object_index": [
+      30415
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      0
+     ],
+     "passive_object_start_x_cood": [
+      110,
+      0,
+      0,
+      -110,
+      65,
+      65,
+      -65,
+      -65
+     ],
+     "passive_object_start_y_cood": [
+      0,
+      73,
+      -73,
+      0,
+      -58,
+      58,
+      -58,
+      58
+     ],
+     "passive_object_start_z_cood": [
+      20,
+      20,
+      20,
+      20,
+      18,
+      18,
+      18,
+      18
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      ""
+     ],
+     "obj": "ext/passiveobject/monster/spirit/shisukeiceeffect",
+     "move": [
+      {
+       "src": "monster/spirit/particle/iceeffectcenter.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectdown.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectup.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectback.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectcenterup.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectcenterdown.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectbackdown.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      },
+      {
+       "src": "monster/spirit/particle/iceeffectbackup.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 300.0
+       },
+       "z": {
+        "type": "sin",
+        "v1": 5.0,
+        "v2": 1600.0
+       },
+       "life_ms": 3000.0,
+       "landing": "stop"
+      }
+     ]
+    }
+   ],
+   "ready": [
+    {
+     "motion_index": [
+      2
+     ],
+     "effect_ani_file_layer_index": [
+      1,
+      "../Spirit/WaterAnimation/FlyBombFlash.ani",
+      100
+     ],
+     "effect_ani": [
+      "monster/spirit/wateranimation/flybombflash.ani"
+     ]
+    }
+   ]
+  },
+  "id": 50502
+ }
+}

@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/shikigami/feathers_b02"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-21,-24],"delay":1200,"img":[0,0],"rate":[0.800000011920929,0.800000011920929],"fx":2,"interp":1},{"pos":[-21,-24],"delay":0,"img":[0,0],"rate":[0.800000011920929,0.800000011920929],"rot":1.0,"rgba":[255,255,255,0],"fx":2}]}

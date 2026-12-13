@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/handstrike.obj","raw":{"etc attack info":["AttackInfo/HandStrikeHitWall.atk","AttackInfo/HandStrikeHitFloor.atk"],"/etc attack info":[]},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/handstrikehit"]},"attack_info":["po/attackinfo/handstrikehit"],"name":"芦苇攻击"}

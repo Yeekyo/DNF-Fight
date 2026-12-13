@@ -1,0 +1,1 @@
+{"damage_bonus":20,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":300,"knock_back":0,"direction":"down","hit_wav":"AXE_DMG","hit_info":"cut","blood":[200,1.0],"src":"monster/toy/attackinfo/punch.atk"}

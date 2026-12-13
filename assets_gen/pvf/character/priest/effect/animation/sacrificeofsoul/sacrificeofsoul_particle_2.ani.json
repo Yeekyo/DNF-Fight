@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/sacrificeofsoul/particle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-10,-10],"delay":1000,"img":[0,1],"fx":2,"interp":1},{"pos":[-10,-10],"delay":0,"img":[0,1],"rot":-3.999946117401123,"fx":2}]}

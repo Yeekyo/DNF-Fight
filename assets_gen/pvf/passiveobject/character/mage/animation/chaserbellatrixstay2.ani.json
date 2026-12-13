@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/dragonspear/chaser_ldodge"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-286,-92],"delay":200,"img":[0,5],"fx":2,"interp":1},{"pos":[-286,-92],"delay":200,"img":[0,5],"rate":[0.8999999761581421,0.8999999761581421],"fx":2,"interp":1},{"pos":[-286,-92],"delay":0,"img":[0,5],"fx":2,"interp":1}]}

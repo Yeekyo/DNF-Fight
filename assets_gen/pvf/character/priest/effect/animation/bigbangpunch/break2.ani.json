@@ -1,0 +1,1 @@
+{"images":["monster/arad/grim_crazy_b03_01"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-195,-119],"delay":100,"img":[0,0]},{"pos":[-195,-119],"delay":100,"img":[0,1]},{"pos":[-195,-119],"delay":300,"img":[0,2],"interp":1},{"pos":[-195,-119],"delay":0,"img":[0,2],"rgba":[255,255,255,0]}]}

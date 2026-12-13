@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atglueyfruitthrow/explosionfruit/2_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-249,-253],"delay":600,"img":[0,0],"dt":0,"rate":[3.9000000953674316,3.9000000953674316],"fx":2,"interp":1},{"pos":[-248,-253],"delay":80,"img":[0,0],"dt":0,"rate":[4.199999809265137,4.199999809265137],"rgba":[255,255,255,0],"fx":2}]}

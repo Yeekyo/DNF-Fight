@@ -1,0 +1,152 @@
+{
+ "id": "common/mob/tower_hiddenb",
+ "name": "雷鸣之玩具士兵",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/toy/hiddenbani/stay"
+  ],
+  "move": [
+   "animation/toy/hiddenbani/move"
+  ],
+  "damage_1": [
+   "animation/toy/hiddenbani/damage"
+  ],
+  "damage_2": [
+   "animation/toy/hiddenbani/damage"
+  ],
+  "down": [
+   "animation/toy/hiddenbani/down"
+  ],
+  "overturn": [
+   "animation/toy/hiddenbani/overturn"
+  ],
+  "attack": [
+   "animation/toy/hiddenbani/attack",
+   "animation/toy/hiddenbani/attackup",
+   "animation/toy/hiddenbani/casting"
+  ]
+ },
+ "attack_info": [
+  "animation/toy/attackinfo/attackhidden",
+  "animation/toy/attackinfo/attackhiddenup",
+  "animation/toy/attackinfo/casthidden"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/toy/tower_hiddenb.mob",
+  "width": [
+   60,
+   20
+  ],
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 150,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 150,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[hybrid]",
+   "[machine]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   55,
+   55
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1200,
+   1200
+  ],
+  "weight": [
+   50000,
+   50000
+  ],
+  "sight": 2000,
+  "warlike": 70,
+  "attack_delay": 500,
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    180,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    10.0,
+    0.0,
+    0.0,
+    1,
+    200,
+    0,
+    0,
+    0,
+    75,
+    0,
+    75,
+    0
+   ]
+  ],
+  "die_effect": [
+   -1,
+   9,
+   1
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   150
+  ],
+  "attack_info": [
+   "animation/toy/attackinfo/attackhidden",
+   "animation/toy/attackinfo/attackhiddenup",
+   "animation/toy/attackinfo/casthidden"
+  ],
+  "int_data": [
+   50,
+   50,
+   5,
+   7,
+   11,
+   15
+  ],
+  "name": "雷鸣之玩具士兵",
+  "id": 50504
+ }
+}

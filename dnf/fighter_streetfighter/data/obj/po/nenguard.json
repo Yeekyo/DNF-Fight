@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/nenguard.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/nenguard"],"etc motion":["po/animation/nenguardfloor","po/animation/nenguardeffect"],"/etc motion":[]},"attack_info":["po/attackinfo/nenguard"],"name":"念气罩"}

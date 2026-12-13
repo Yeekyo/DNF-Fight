@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/gorecross/gorecross_cross","character/swordman/effect/gorecross/gorecross_obj_cross_none"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-234,-137],"delay":40,"img":[0,10]},{"pos":[-268,-136],"delay":140,"img":[1,0]},{"pos":[-268,-136],"delay":70,"img":[1,1]},{"pos":[-268,-136],"delay":70,"img":[1,2]}]}

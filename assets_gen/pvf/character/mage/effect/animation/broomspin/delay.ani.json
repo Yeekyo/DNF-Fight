@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/broomspin/spin-b"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-54,-61],"delay":200,"img":[0,0],"fx":2,"interp":1},{"pos":[-54,-61],"delay":0,"img":[0,0],"rot":-6.283185005187988,"fx":2}]}

@@ -1,0 +1,1 @@
+{"src":"monster/dog/animation_maddog/cry.ani","loop":0,"frames":[{"delay":200,"pos":[-175,-159],"dmg":[[-26,-8,0,72,16,54]],"img":["monster/dog/maddog",1]},{"delay":500,"pos":[-175,-159],"dmg":[[-26,-8,0,72,16,54]],"img":["monster/dog/maddog",2]}],"total_ms":700}

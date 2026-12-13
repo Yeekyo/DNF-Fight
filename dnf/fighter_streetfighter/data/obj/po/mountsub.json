@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/mountsub.obj","raw":{},"name":"空绞锤的间接攻击","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/mountsub"]},"attack_info":["po/attackinfo/mountsub"]}

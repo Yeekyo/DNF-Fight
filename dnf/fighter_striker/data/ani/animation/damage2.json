@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/damage2.ani","loop":0,"frames":[{"delay":10000,"pos":[-248,-380],"dmg":[[-19,-5,-1,17,10,95],[-1,-5,32,19,9,49],[16,-3,-1,20,7,37]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",85]}],"total_ms":10000}

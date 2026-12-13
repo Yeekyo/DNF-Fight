@@ -1,0 +1,1 @@
+{"attack_type":"magic","element":"water","weapon_damage_apply":1,"reaction":"none","push_aside":30,"lift_up":10,"hit_wav":"WAVE_HIT","direction":"horizon","freeze":[0,0,0],"hit_info":"blow","no_blood":[10,1.0],"src":"passiveobject/character/swordman/attackinfo/saya.atk"}

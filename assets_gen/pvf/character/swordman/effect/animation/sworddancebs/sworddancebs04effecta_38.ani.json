@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/bladespirit/001"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-217,-214],"delay":120,"img":[0,10],"dt":0,"rate":[-1.0,-1.0],"rgba":[255,255,255,0],"fx":5,"interp":1},{"pos":[-202,-206],"delay":60,"img":[0,10],"dt":0,"rate":[-1.0,-1.0],"fx":5},{"pos":[-217,-214],"delay":60,"rate":[-1.0,-1.0],"fx":2}]}

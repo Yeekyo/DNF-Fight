@@ -1,0 +1,5 @@
+# 生成器名字匹配漏掉的 pvf 文件（圣骑士）
+# 天启之珠：结束时暗之珠爆炸（apocalypse.obj 的 etc attack info）
+passiveobject/character/priest/attackinfo/apocalypsefinish.atk
+# 圣光球：飞行结束时的爆炸（flashglobe.obj 的 etc attack info）
+passiveobject/character/priest/attackinfo/flashglobeexplosion.atk

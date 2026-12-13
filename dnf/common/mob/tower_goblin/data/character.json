@@ -1,0 +1,139 @@
+{
+ "id": "common/mob/tower_goblin",
+ "name": "哥布林",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/goblin/animation_goblin/stay"
+  ],
+  "move": [
+   "animation/goblin/animation_goblin/move"
+  ],
+  "sit": [
+   "animation/goblin/animation_goblin/sit"
+  ],
+  "damage_1": [
+   "animation/goblin/animation_goblin/damage1"
+  ],
+  "damage_2": [
+   "animation/goblin/animation_goblin/damage2"
+  ],
+  "down": [
+   "animation/goblin/animation_goblin/down"
+  ],
+  "overturn": [
+   "animation/goblin/animation_goblin/overturn"
+  ],
+  "attack": [
+   "animation/goblin/animation_goblin/attack1",
+   "animation/goblin/animation_goblin/stay"
+  ]
+ },
+ "attack_info": [
+  "animation/goblin/attackinfo/attack1",
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/goblin/tower_goblin.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 80,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 90,
+   "EQUIPMENT_MAGICAL_DEFENSE": 90
+  },
+  "category": [
+   "[human]",
+   "[goblin]",
+   "[melee combat]",
+   "[close-passive]"
+  ],
+  "level": [
+   1,
+   6
+  ],
+  "move_speed": [
+   400,
+   400
+  ],
+  "attack_speed": [
+   400,
+   400
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   500,
+   500
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 300,
+  "targeting_nearest": 1,
+  "warlike": 60,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    20.0,
+    1.0,
+    1.0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    0,
+    50,
+    0,
+    50,
+    0,
+    50,
+    0,
+    50,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   1,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   0
+  ],
+  "attack_info": [
+   "animation/goblin/attackinfo/attack1",
+   null
+  ],
+  "name": "哥布林",
+  "equipment": [
+   "equipment/monster/goblin/gcc1.equ",
+   "equipment/monster/goblin/weapon01.equ"
+  ],
+  "id": 55001
+ }
+}

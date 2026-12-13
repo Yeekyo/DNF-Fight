@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/overdrive_part"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-1,-50],"delay":500,"img":[0,0],"rate":[1.0,0.5],"fx":2,"interp":1},{"pos":[-1,-50],"delay":200,"img":[0,0],"rate":[0.10000000149011612,0.800000011920929],"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/willdriver/floor1.ani","loop":1,"frames":[{"delay":500,"pos":[-468,-351],"fx":2,"img":["character/priest/effect/willdriver/floor_a",0]},{"delay":500,"pos":[-468,-351],"rgba":[255,255,255,200],"fx":2,"img":["character/priest/effect/willdriver/floor_a",0]}],"total_ms":1000}

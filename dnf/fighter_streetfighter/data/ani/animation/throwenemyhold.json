@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/throwenemyhold.ani","loop":0,"frames":[{"delay":300,"pos":[-248,-380],"dmg":[[9,-5,0,36,10,80],[-20,-2,-2,31,8,50]],"dt":1,"img":["character/fighter/equipment/avatar/skin/ft_body%04d",108]}],"total_ms":300}

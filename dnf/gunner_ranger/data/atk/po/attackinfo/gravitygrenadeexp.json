@@ -1,0 +1,1 @@
+{"damage_bonus":23564,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","lift_up":100,"push_aside":100,"ignore_weight":1,"reaction":"down","direction":"horizon","hit_direction":"auto","hit_info":"blow","no_blood":[10,5.0],"knock_back":[3,100],"src":"passiveobject/character/gunner/attackinfo/gravitygrenadeexp.atk"}

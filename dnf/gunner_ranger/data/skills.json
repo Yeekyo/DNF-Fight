@@ -1,0 +1,2180 @@
+{
+ "3": {
+  "name": "回旋踢",
+  "name2": "Windmill",
+  "type": "[active]",
+  "explain": "向周围敌人发出华丽的回旋踢攻击。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + X",
+  "level_property": [
+   1,
+   99,
+   "发动速度增加率 : <float1>%%\r\n攻击次数 : <int>次\r\n物理攻击力 : <int>%% + <int>",
+   -1,
+   2,
+   1.0,
+   -1,
+   1,
+   2.0,
+   -1,
+   3,
+   1.0,
+   -2,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   36,
+   "Character/Gunner/Effect/SkillIcon.img",
+   37
+  ],
+  "mp": 100.55,
+  "mp_raw": [
+   18,
+   196
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   100
+  ],
+  "level_row": [
+   103,
+   1,
+   22,
+   128
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 3,
+  "key": "windmill",
+  "level": 33,
+  "file": "skill/gunner/windmill.skl",
+  "awakening": false,
+  "anis": [
+   "animation/airraidexwindmill",
+   "animation/windmillroll",
+   "animation/windmillstand"
+  ],
+  "atks": [
+   "attackinfo/airraidexwindmill",
+   "attackinfo/windmill"
+  ],
+  "objs": [
+   "po/veiledcutwindmill"
+  ]
+ },
+ "4": {
+  "name": "膝撞",
+  "name2": "Jack-Spike",
+  "type": "[active]",
+  "explain": "向敌人发出强威力的膝撞并使其浮空，发动的瞬间存在霸体判定。",
+  "max_level": 50,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : Z",
+  "level_property": [
+   1,
+   99,
+   "增加膝撞速度 : <int>%%\r\n浮空力比率 : <float1>%%\r\n物理攻击力 : <int>%% + <int>",
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   0.2857,
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   6,
+   "Character/Gunner/Effect/SkillIcon.img",
+   7
+  ],
+  "mp": 12.24,
+  "mp_raw": [
+   6,
+   40
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   158,
+   20,
+   516,
+   33
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 4,
+  "key": "aerialknee",
+  "level": 10,
+  "file": "skill/gunner/aerialknee.skl",
+  "awakening": false,
+  "anis": [
+   "animation/aerialknee"
+  ],
+  "atks": [
+   "attackinfo/aerialknee"
+  ],
+  "objs": [
+   "po/veiledcutaerialknee"
+  ]
+ },
+ "5": {
+  "name": "爆头一击",
+  "name2": "Head Shot",
+  "type": "[active]",
+  "explain": "向敌人发射一颗精准的强威力子弹， 有极高的暴击率和穿刺力。",
+  "max_level": 80,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →→ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n增加暴击率 : <float1>%%\r\n增加穿刺力 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   34,
+   "Character/Gunner/Effect/SkillIcon.img",
+   35
+  ],
+  "mp": 211.9,
+  "mp_raw": [
+   60,
+   560
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   421,
+   29,
+   244,
+   47
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 5,
+  "key": "headshot",
+  "level": 25,
+  "file": "skill/gunner/headshot.skl",
+  "awakening": false,
+  "anis": [
+   "animation/multiheadshotexkick",
+   "animation/multiheadshotextract",
+   "animation/multiheadshotfinish",
+   "animation/multiheadshotready",
+   "animation/multiheadshotshoot1",
+   "animation/multiheadshotshoot2",
+   "animation/multiheadshotshoot3",
+   "animation/multiheadshotshoot4"
+  ],
+  "atks": [
+   "attackinfo/multiheadshotextract",
+   "attackinfo/multiheadshotexkick"
+  ],
+  "objs": []
+ },
+ "6": {
+  "name": "踏射",
+  "name2": "Punisher",
+  "type": "[active]",
+  "explain": "踩住前方1名敌人并射击，踩住敌人的同时可以对周围敌人造成伤害。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "发射子弹数 : <int>\r\n物理攻击力 : <int>%% + <int>\r\n冲击波物理攻击力 : <int>",
+   0,
+   0,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -2,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   10,
+   "Character/Gunner/Effect/SkillIcon.img",
+   11
+  ],
+  "mp": 44.87,
+  "mp_raw": [
+   18,
+   224
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   5,
+   500
+  ],
+  "level_row": [
+   54,
+   112,
+   4
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 6,
+  "key": "punisher",
+  "level": 10,
+  "file": "skill/gunner/punisher.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "7": {
+  "name": "瞬踢",
+  "name2": "Mach Kick",
+  "type": "[active]",
+  "explain": "向前方敌人发出肉眼无法看清的快踢攻击，可以击退敌人并有一定几率使其进入眩晕状态。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n发动速度增加率 : <float1>%%\r\n击退时间比率 : <int>%%\r\n眩晕几率 : <float1>%%\r\n眩晕持续时间 : <float2>秒\r\n眩晕Lv : Lv<int>",
+   -1,
+   6,
+   1.0,
+   -2,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   5,
+   1.1111,
+   -1,
+   2,
+   0.1,
+   -1,
+   4,
+   0.001,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   8,
+   "Character/Gunner/Effect/SkillIcon.img",
+   9
+  ],
+  "mp": 121.1,
+  "mp_raw": [
+   20,
+   238
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   186,
+   33,
+   128,
+   80,
+   2655,
+   123,
+   217
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 7,
+  "key": "fastknee",
+  "level": 33,
+  "file": "skill/gunner/fastknee.skl",
+  "awakening": false,
+  "anis": [
+   "animation/fastknee"
+  ],
+  "atks": [
+   "attackinfo/fastknee"
+  ],
+  "objs": [
+   "po/veiledcutfastknee"
+  ]
+ },
+ "8": {
+  "name": "起身回旋踢",
+  "name2": "Rising Windmill",
+  "type": "[passive]",
+  "explain": "前冲攻击或倒地后，起身的同时可以使用[回旋踢]。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "操作指令 : (前冲攻击后或倒地时) X",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   38,
+   "Character/Gunner/Effect/SkillIcon.img",
+   39
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   500
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 8,
+  "key": "risingwindmill",
+  "level": 1,
+  "file": "skill/gunner/risingwindmill.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "9": {
+  "name": "乱射",
+  "name2": "乱射",
+  "type": "[active]",
+  "explain": "对周围敌人发出强威力的乱射袭击。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : →←→ + X(X连按)",
+  "level_property": [
+   1,
+   99,
+   "每发子弹攻击力 : <int>%%武器物攻\r\n发射次数 : <int>~<int>次",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 25000,
+  "cool_time_raw": [
+   25000,
+   25000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   22,
+   "Character/Gunner/Effect/SkillIcon.img",
+   23
+  ],
+  "mp": 391.3,
+  "mp_raw": [
+   150,
+   1260
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   250,
+   10,
+   300,
+   100,
+   230,
+   115,
+   20,
+   225
+  ],
+  "level_row": [
+   64,
+   12,
+   20
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 9,
+  "key": "randomshoot",
+  "level": 16,
+  "file": "skill/gunner/randomshoot.skl",
+  "awakening": false,
+  "anis": [
+   "animation/randomshoot",
+   "animation/randomshootwait"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "10": {
+  "name": "远程格挡",
+  "name2": "Gun Guard",
+  "type": "[active]",
+  "explain": "利用枪械进行格挡， 可以减少敌人远端攻击的伤害。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物攻吸收率 : <int>%%\r\n魔攻吸收率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 250,
+  "cool_time_raw": [
+   5000,
+   250
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   44,
+   "Character/Gunner/Effect/SkillIcon.img",
+   45
+  ],
+  "mp": 124.47,
+  "mp_raw": [
+   25,
+   235
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   82,
+   67
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 10,
+  "key": "bulletguard",
+  "level": 10,
+  "file": "skill/gunner/bulletguard.skl",
+  "awakening": false,
+  "anis": [
+   "animation/bulletguard"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "11": {
+  "name": "快速拔枪",
+  "name2": "Fastest Gun",
+  "type": "[active]",
+  "explain": "快速拔枪攻击敌人， 发动时需要消耗一定量的MP， 发动后可以和普通攻击一样连续射击。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : ↑ + X",
+  "level_property": [
+   1,
+   99,
+   "拔枪速度增加率 : <float1>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   42,
+   "Character/Gunner/Effect/SkillIcon.img",
+   43
+  ],
+  "mp": 21.79,
+  "mp_raw": [
+   10,
+   42
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   800
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 11,
+  "key": "fastshoot",
+  "level": 8,
+  "file": "skill/gunner/fastshoot.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "12": {
+  "name": "M-137格林机枪",
+  "name2": "M-137 Gatling",
+  "type": "[active]",
+  "explain": "使用M-137格林机枪攻击敌人。",
+  "max_level": 80,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : ↓→ + X(X连按)",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n发射时间上限 : <float1>秒\r\n取出机枪所用时间 : <float1>秒\r\n发射子弹数量上限 : <int>发",
+   -1,
+   3,
+   1.0,
+   -2,
+   0,
+   1.0,
+   -1,
+   2,
+   0.001,
+   -1,
+   1,
+   0.001,
+   0,
+   0,
+   2.0
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   14,
+   "Character/Gunner/Effect/SkillIcon.img",
+   15
+  ],
+  "mp": 52.89,
+  "mp_raw": [
+   10,
+   252
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   10,
+   700,
+   3,
+   30
+  ],
+  "level_row": [
+   16,
+   200,
+   2000,
+   20
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 12,
+  "key": "gatling",
+  "level": 15,
+  "file": "skill/gunner/gatling.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/subweaponbulletgatlingaerial",
+   "po/subweaponbulletgatlingup",
+   "po/subweaponbulletgatlingfront",
+   "po/veiledcutaerialgatling"
+  ]
+ },
+ "13": {
+  "name": "M-3喷火器",
+  "name2": "M-3 Flame Thrower",
+  "type": "[active]",
+  "explain": "用M-3喷火器向敌人喷射火焰， 可以不受障碍物影响对敌人进行多段攻击。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : ←↓→ + X",
+  "level_property": [
+   1,
+   99,
+   "喷火持续时间 : <float1>秒\r\n多段攻击间隔 : <float1>秒\r\n物理攻击力 : <int>%% + <int>\r\n敌人僵直时间比率 : <int>%%",
+   -1,
+   1,
+   0.001,
+   -1,
+   2,
+   0.001,
+   -1,
+   4,
+   1.0,
+   -2,
+   0,
+   1.0,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 7000,
+  "cool_time_raw": [
+   7000,
+   7000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   20,
+   "Character/Gunner/Effect/SkillIcon.img",
+   21
+  ],
+  "mp": 165.7,
+  "mp_raw": [
+   45,
+   392
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   700,
+   400,
+   4
+  ],
+  "level_row": [
+   39,
+   3000,
+   300,
+   122,
+   46
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 13,
+  "key": "flamethrower",
+  "level": 25,
+  "file": "skill/gunner/flamethrower.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/subweaponbulletflamethrowerat",
+   "po/subweaponbulletflamethrowerboost",
+   "po/subweaponbulletflamethrower",
+   "po/subweaponbulletflamethrowerboostat"
+  ]
+ },
+ "14": {
+  "name": "BBQ",
+  "name2": "Barbeque",
+  "type": "[active]",
+  "explain": "向前方1名敌人发出强威力膝撞使其浮空，再用格林机枪进行猛烈追射，膝撞攻击的攻击力与当前已学的[膝撞]攻击力相同。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n发射子弹数 : <int>",
+   -1,
+   1,
+   1.0,
+   -2,
+   0,
+   1.0,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   46,
+   "Character/Gunner/Effect/SkillIcon.img",
+   47
+  ],
+  "mp": 68.09,
+  "mp_raw": [
+   30,
+   322
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   10,
+   500,
+   1
+  ],
+  "level_row": [
+   12,
+   14
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 14,
+  "key": "aerialgatling",
+  "level": 10,
+  "file": "skill/gunner/aerialgatling.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/veiledcutaerialgatling"
+  ]
+ },
+ "20": {
+  "name": "回头一击",
+  "name2": "Western Fire",
+  "type": "[active]",
+  "explain": "快速向后方敌人施放[爆头一击]， 并增加[爆头一击]的伤害。",
+  "max_level": 1,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→→ + Z",
+  "level_property": [
+   1,
+   99,
+   "[爆头一击]攻击力强化比率 : <int>%%",
+   -1,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   48,
+   "Character/Gunner/Effect/SkillIcon.img",
+   49
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   120
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 20,
+  "key": "turningshoot",
+  "level": 1,
+  "file": "skill/gunner/turningshoot.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "22": {
+  "name": "左轮精通",
+  "name2": "Revolver Panning",
+  "type": "[passive]",
+  "explain": "填装精选的左轮子弹， 使左轮枪系列武器增加连射速度和穿刺力。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "发射后的延迟时间减少率 : <int>%%\r\n穿刺力增加率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   28,
+   "Character/Gunner/Effect/SkillIcon.img",
+   29
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   30,
+   20
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 22,
+  "key": "reducerevolverdelay",
+  "level": 10,
+  "file": "skill/gunner/reducerevolverdelay.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "23": {
+  "name": "快速填装",
+  "name2": "Revolver Loading",
+  "type": "[passive]",
+  "explain": "使用左轮枪系列武器攻击敌人时， 可以减少填装弹药的时间。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   30,
+   "Character/Gunner/Effect/SkillIcon.img",
+   31
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   20
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 23,
+  "key": "reducerevolverreload",
+  "level": 1,
+  "file": "skill/gunner/reducerevolverreload.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "26": {
+  "name": "复仇反击",
+  "name2": "Revenger",
+  "type": "[active]",
+  "explain": "被敌人攻击时， 按该技能键就会进行反击， 并有一定几率使敌人进入眩晕状态。",
+  "max_level": 80,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : (被攻击中) + Z",
+  "level_property": [
+   1,
+   99,
+   "被攻击后发动时间 : <float1>秒\r\n物理攻击力 : <int>%%\r\n发动速度比率 : <float1>%%\r\n眩晕几率 : <float1>%%\r\n眩晕Lv : Lv<int>\r\n眩晕持续时间 : <float2>秒",
+   0,
+   0,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.001
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   0
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   32,
+   "Character/Gunner/Effect/SkillIcon.img",
+   33
+  ],
+  "mp": 105.87,
+  "mp_raw": [
+   30,
+   252
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   700
+  ],
+  "level_row": [
+   341,
+   134,
+   170,
+   80,
+   1420
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 26,
+  "key": "countershoot",
+  "level": 28,
+  "file": "skill/gunner/countershoot.skl",
+  "awakening": false,
+  "anis": [
+   "animation/countershootready",
+   "animation/countershootshoot"
+  ],
+  "atks": [
+   "attackinfo/countershoot"
+  ],
+  "objs": []
+ },
+ "27": {
+  "name": "RX-78追击者",
+  "name2": "Robot RX-78 LandRunner",
+  "type": "[active]",
+  "explain": "设置诱导型自爆机器人RX-78追击者， 使其跟踪敌人后自爆并对周围敌人造成火属性魔法伤害。",
+  "max_level": 80,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "RX-78追击者Lv : Lv<int>\r\n持续时间 : <float1>秒\r\n魔法攻击力 : <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   0.001,
+   -1,
+   1,
+   1.0,
+   -2,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 2500,
+  "cool_time_raw": [
+   2500,
+   2500
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   26,
+   "Character/Gunner/Effect/SkillIcon.img",
+   27
+  ],
+  "mp": 23.82,
+  "mp_raw": [
+   10,
+   88
+  ],
+  "casting_time_ms": 300.0,
+  "static_data": [
+   300,
+   105
+  ],
+  "level_row": [
+   33,
+   234,
+   7000,
+   23
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 27,
+  "key": "robotrx78",
+  "level": 15,
+  "file": "skill/gunner/robotrx78.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/rx78explosionconversion",
+   "po/rx78explosion",
+   "po/rx78explosionex"
+  ]
+ },
+ "30": {
+  "name": "银弹",
+  "name2": "Silver Bullet",
+  "type": "[active]",
+  "explain": "使一定数量子弹的属性变成光属性， 且命中敌人时附加光属性伤害。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : → + Space",
+  "level_property": [
+   1,
+   99,
+   "银弹装弹数 : <int>发\r\n附加魔法攻击力 : <int>%%\r\n不死族、 恶魔、 精灵时的附加魔法攻击力 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 10000,
+  "cool_time_raw": [
+   10000,
+   10000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   12,
+   "Character/Gunner/Effect/SkillIcon.img",
+   13
+  ],
+  "mp": 161.45,
+  "mp_raw": [
+   60,
+   560
+  ],
+  "casting_time_ms": 300.0,
+  "static_data": [
+   0,
+   900
+  ],
+  "level_row": [
+   10,
+   44,
+   23
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 30,
+  "key": "silverbullet",
+  "level": 15,
+  "file": "skill/gunner/silverbullet.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "33": {
+  "name": "空中射击",
+  "name2": "Air Shooting",
+  "type": "[active]",
+  "explain": "增加跳跃攻击的空中停留时间以及跳跃射击的攻击力和射击次数上限， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n攻击力增加比率 : <int>%%\r\n增加发射子弹数上限\r\n左轮枪 : <int>发\r\n自动手枪 : <int>发\r\n步枪 : <int>发\r\n手炮 : <int>发\r\n手弩 : <int>发",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   74,
+   "Character/Gunner/Effect/SkillIcon.img",
+   75
+  ],
+  "mp": 67.95,
+  "mp_raw": [
+   22,
+   119
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [],
+  "level_row": [
+   10000,
+   10,
+   4,
+   6,
+   3,
+   2,
+   7
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 33,
+  "key": "stayonjumpshoot",
+  "level": 10,
+  "file": "skill/gunner/stayonjumpshoot.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "35": {
+  "name": "浮空截击",
+  "name2": "Air Raid",
+  "type": "[active]",
+  "explain": "施放[回旋踢]攻击敌人时，可以按方向键进行移动，当命中敌人时再使用此技能，可对敌人击出向上的猛烈踢击。",
+  "max_level": 70,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ([回旋踢]动作中) 方向键",
+  "level_property": [
+   1,
+   99,
+   "X轴每秒移动距离 : <int>px\r\nY轴每秒移动距离 : <int>px\r\n物理攻击力 : <int>\r\n攻击次数上限 : <int>次",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 12000,
+  "cool_time_raw": [
+   12000,
+   12000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   192,
+   "Character/Gunner/Effect/SkillIcon.img",
+   193
+  ],
+  "mp": 151.88,
+  "mp_raw": [
+   50,
+   420
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   2,
+   80,
+   400,
+   30,
+   200,
+   50,
+   50
+  ],
+  "level_row": [
+   200,
+   100,
+   59,
+   180,
+   90
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 35,
+  "key": "airraid",
+  "level": 20,
+  "file": "skill/gunner/airraid.skl",
+  "awakening": false,
+  "anis": [
+   "animation/airraid",
+   "animation/airraidex",
+   "animation/airraidexwindmill"
+  ],
+  "atks": [
+   "attackinfo/airraidex",
+   "attackinfo/airraidexwindmill",
+   "attackinfo/airraid"
+  ],
+  "objs": [
+   "po/veiledcutairraid"
+  ]
+ },
+ "37": {
+  "name": "浮空铲",
+  "name2": "High Angle Sliding",
+  "type": "[active]",
+  "explain": "使滑铲(前冲攻击)命中的敌人浮空， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n浮空力比率 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.2857
+  ],
+  "cool_time_ms": 25000,
+  "cool_time_raw": [
+   25000,
+   120000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   80,
+   "Character/Gunner/Effect/SkillIcon.img",
+   81
+  ],
+  "mp": 67.95,
+  "mp_raw": [
+   22,
+   119
+  ],
+  "casting_time_ms": 300.0,
+  "static_data": [],
+  "level_row": [
+   50000,
+   516
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 37,
+  "key": "highanglesliding",
+  "level": 10,
+  "file": "skill/gunner/highanglesliding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "47": {
+  "name": "浮空弹",
+  "name2": "Rising Shot",
+  "type": "[active]",
+  "explain": "向敌人发射1发强威力的子弹并使其浮空。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令: →(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n浮空力比率 : <float1>%%",
+   -1,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   0,
+   0.2857
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   118,
+   "Character/Gunner/Effect/SkillIcon.img",
+   119
+  ],
+  "mp": 42.9,
+  "mp_raw": [
+   6,
+   140
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   250
+  ],
+  "level_row": [
+   579,
+   75,
+   275,
+   29
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 47,
+  "key": "liftshot",
+  "level": 20,
+  "file": "skill/gunner/liftshot.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "55": {
+  "name": "漫游枪手：皮甲专精",
+  "name2": "Ranger's Leather Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备皮甲系防具时， 可以增加MP最大值、 HP最大值 、 攻击速度、 物理暴击率、 MP恢复速度、 力量和精神。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   152,
+   "Character/Gunner/Effect/SkillIcon.img",
+   153
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   15,
+   0,
+   50,
+   100,
+   150,
+   0,
+   20,
+   200,
+   150,
+   0,
+   0,
+   24,
+   12
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 55,
+  "key": "armormasteryleatherrg",
+  "level": 1,
+  "file": "skill/gunner/armormasteryleatherrg.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "56": {
+  "name": "G-14 手雷",
+  "name2": "Hand Grenade",
+  "type": "[active]",
+  "explain": "向前方敌人投掷G-14手雷， 使一定范围内的所有敌人受到无属性魔法伤害， 但需要先填装手雷后才能投掷手雷。\r\n    转职成为魔弹射手时， 才可以取消中断普通攻击动作， 并立即施放该技能。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "爆炸范围 : <int>\r\n攻击力 : <int>无属性魔攻",
+   -1,
+   1,
+   1.0,
+   -2,
+   0,
+   1.0,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   140,
+   "Character/Gunner/Effect/SkillIcon.img",
+   141
+  ],
+  "mp": 178.7,
+  "mp_raw": [
+   50,
+   420
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   3,
+   90,
+   400,
+   500,
+   3000,
+   5000,
+   22219,
+   2000,
+   200,
+   1,
+   1,
+   0,
+   0,
+   200
+  ],
+  "level_row": [
+   170,
+   260
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 56,
+  "key": "grenadenone",
+  "level": 25,
+  "file": "skill/gunner/grenadenone.skl",
+  "awakening": false,
+  "anis": [
+   "animation/grenadegravity_body"
+  ],
+  "atks": [],
+  "objs": [
+   "po/gravitygrenadeattack",
+   "po/grenadenone",
+   "po/gravitygrenade3",
+   "po/gravitygrenade2",
+   "po/blackrosegrenade",
+   "po/ddaygrenadebot",
+   "po/gravitygrenadeptl",
+   "po/mecaboltbotgrenade",
+   "po/dimensionrunnergrenade3",
+   "po/dimensionrunnergrenade2",
+   "po/blackrosebulletgrenade",
+   "po/gravitygrenade",
+   "po/gravitygrenade1",
+   "po/grenadewater",
+   "po/mecaboltbotgrenade_1",
+   "po/grenadelight",
+   "po/dimensionrunnergrenade1"
+  ]
+ },
+ "64": {
+  "name": "疯狂屠戮",
+  "name2": "Scud Genocide",
+  "type": "[active]",
+  "explain": "聚集力量发出强威力一震使周围敌人浮空，自身移动著向前方敌人乱射子弹2轮后，再从空中旋转著向周围敌人乱射子弹并给予敌人极大伤害。",
+  "max_level": 80,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "移动速度增加率 : <float1>%%\r\n前方乱射物理攻击力 : <int>%%\r\n前方乱射攻击次数 : 每轮<int>~<int>次，共2轮\r\n移动速度比率 : <float1>%%\r\n空中乱射物理攻击力 : <int>%%\r\n空中乱射攻击次数 : <int>~<int>次\r\n冲击波攻击力 : <int>",
+   -1,
+   1,
+   0.1,
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   5,
+   -0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0
+  ],
+  "cool_time_ms": 145000,
+  "cool_time_raw": [
+   145000,
+   145000
+  ],
+  "start_cool_ms": 90000,
+  "required_level": 48,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   164,
+   "Character/Gunner/Effect/SkillIcon.img",
+   165
+  ],
+  "mp": 1000.0,
+  "mp_raw": [
+   1000,
+   1000
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   60,
+   60,
+   250,
+   10,
+   0,
+   100,
+   140,
+   500
+  ],
+  "level_row": [
+   14,
+   0,
+   20,
+   30,
+   28,
+   -400,
+   14,
+   21,
+   18,
+   200
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 64,
+  "key": "desperado",
+  "level": 1,
+  "file": "skill/gunner/desperado.skl",
+  "awakening": true,
+  "anis": [
+   "animation/desperadoaerial",
+   "animation/desperadofinish",
+   "animation/desperadoland",
+   "animation/desperadoready1",
+   "animation/desperadoready2",
+   "animation/desperadoready3"
+  ],
+  "atks": [
+   "attackinfo/desperadocrash"
+  ],
+  "objs": []
+ },
+ "66": {
+  "name": "死亡印记",
+  "name2": "Sudden Death",
+  "type": "[passive]",
+  "explain": "使用枪支系列武器时，有一定几率给敌人印上死亡印记; 攻击带印记的敌人，可以增加物理暴击率，效果持续一定时间。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "死亡印记生成几率 : <float1>%%\r\n攻击带印记的敌人时，物理暴击率增加 : <float1>%%\r\n死亡印记持续时间 : <float1>秒",
+   0,
+   0,
+   0.1,
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.001,
+   -2,
+   2,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 48,
+  "icon": [
+   "Character/Gunner/Effect/SkillIcon.img",
+   346,
+   "Character/Gunner/Effect/SkillIcon.img",
+   347
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   150
+  ],
+  "level_row": [
+   20,
+   10000,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 66,
+  "key": "markofdeath",
+  "level": 1,
+  "file": "skill/gunner/markofdeath.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "169": {
+  "name": "后跳",
+  "name2": "Back Step",
+  "type": "[active]",
+  "explain": "使自身向后方小跳并避开敌人的攻击。",
+  "max_level": 1,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+C",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   0,
+   "Character/Common/SkillIcon.img",
+   1
+  ],
+  "mp": 1,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 169,
+  "key": "backstep",
+  "level": 1,
+  "file": "skill/gunner/backstep.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "174": {
+  "name": "基础精通",
+  "name2": "Basic Attack Power Up",
+  "type": "[passive]",
+  "explain": "增加基本攻击、 前冲攻击、 跳跃攻击的攻击力。",
+  "max_level": 100,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "基本攻击力增加量 : <float1>%%\r\n前冲攻击力增加量 : <float1>%%\r\n跳跃攻击力增加量 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   76,
+   "Character/Common/SkillIcon.img",
+   77
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 174,
+  "key": "basicattackup",
+  "level": 80,
+  "file": "skill/gunner/basicattackup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "175": {
+  "name": "跃翔",
+  "name2": "跳跃",
+  "type": "[active]",
+  "explain": "增加自身的跳跃力， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   6,
+   "Character/Common/SkillIcon.img",
+   7
+  ],
+  "mp": 21.16,
+  "mp_raw": [
+   13,
+   44
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   9000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 175,
+  "key": "jumppowerup",
+  "level": 6,
+  "file": "skill/gunner/jumppowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "190": {
+  "name": "受身蹲伏",
+  "name2": "Quick Standing",
+  "type": "[active]",
+  "explain": "使自身在倒地状态下迅速起身并采取蹲伏姿势； 蹲伏状态下， 自身会进入无敌状态， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (倒地状态下) C",
+  "level_property": [
+   1,
+   99,
+   "蹲伏姿势无敌时间 : <float1>秒\r\n起身时霸体时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   46,
+   "Character/Common/SkillIcon.img",
+   47
+  ],
+  "mp": 1.0,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   0
+  ],
+  "level_row": [
+   1500,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 190,
+  "key": "quickstanding",
+  "level": 1,
+  "file": "skill/gunner/quickstanding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "195": {
+  "name": "生命之源",
+  "name2": "The source of life",
+  "type": "[passive]",
+  "explain": "增加HP最大值。",
+  "max_level": 30,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "HP最大值变化量 : <int>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 0,
+  "icon": [
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   112,
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   113
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   2400
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 195,
+  "key": "basichpmaxup",
+  "level": 14,
+  "file": "skill/gunner/basichpmaxup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ }
+}

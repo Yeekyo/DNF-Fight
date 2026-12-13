@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":300,"lift_up":120,"direction":"horizon","hit_wav":"R_GC_HIT","hit_info":"blow","no_blood":[30,1.5],"hit_direction":"front","src":"character/priest/attackinfo/galesmash1.atk"}

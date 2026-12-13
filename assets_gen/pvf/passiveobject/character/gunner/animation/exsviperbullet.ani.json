@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/bullet/exs/none"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-41,-15],"delay":150,"img":[0,0],"atk":[[-16,-10,-16,32,20,32]]},{"pos":[-41,-15],"delay":150,"img":[0,1],"atk":[[-16,-10,-16,32,20,32]]}]}

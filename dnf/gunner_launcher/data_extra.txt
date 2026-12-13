@@ -1,0 +1,37 @@
+# 生成器名字匹配漏掉的 pvf 文件（漫游枪手）
+# 左轮子弹：上射/下射/跳射（basic motion = bulletpistol.ani）；平射用同一个子弹对象、换 attack1/attack2 攻击信息
+passiveobject/character/gunner/upbulletrevolver.obj
+passiveobject/character/gunner/downbulletrevolver.obj
+passiveobject/character/gunner/jumpbulletrevolver.obj
+passiveobject/character/gunner/attackinfo/bulletrevolver.atk
+passiveobject/character/gunner/attackinfo/jumpbulletrevolver.atk
+# 踏射：每发子弹的冲击波（间接伤害）
+passiveobject/character/gunner/treadshootsub.obj
+# G-14 手雷爆炸的攻击信息（grenadenone.obj 的 [etc attack info]）
+passiveobject/character/gunner/attackinfo/grenadenone.atk
+# 枪炮师重火器（技能数据里没有直接引用，按原版 obj 名补）
+# 激光炮：镭射本体（[etc motion] 发射 / 光束段 / 末端，蓄气版 1~3）
+passiveobject/character/gunner/subweaponbulletlaser.obj
+passiveobject/character/gunner/animation/laserrifle/laserfire.ani
+passiveobject/character/gunner/animation/laserrifle/lasertile.ani
+passiveobject/character/gunner/animation/laserrifle/laserend.ani
+# 反坦克炮：狙击弹 + 命中火焰爆炸
+passiveobject/character/gunner/subweaponbulletsteyr.obj
+passiveobject/character/gunner/animation/subweaponbulletsteyrhit.ani
+passiveobject/character/gunner/animation/subweaponbulletsteyreffect.ani
+passiveobject/character/gunner/steyrfireexplosion.obj
+# 卫星光束：地面预警 → 光束坠落 → 追踪移动
+passiveobject/character/gunner/satelasermanager.obj
+passiveobject/character/gunner/animation/satelaser.ani
+passiveobject/character/gunner/animation/satelasercrash.ani
+passiveobject/character/gunner/animation/satelasercrashfloor.ani
+passiveobject/character/gunner/animation/satelasercrashdust.ani
+passiveobject/character/gunner/animation/satelasermove.ani
+passiveobject/character/gunner/animation/satelaserwarning.ani
+passiveobject/character/gunner/animation/satelaserwarningfloor.ani
+passiveobject/character/gunner/animation/satelaserburn.ani
+passiveobject/character/gunner/animation/satelaserdisappeardust.ani
+# 加农炮 / 量子爆弹的攻击信息（obj 里的 [etc attack info]）
+passiveobject/character/gunner/attackinfo/cannonballnormal.atk
+passiveobject/character/gunner/attackinfo/cannonballfullcharge.atk
+passiveobject/character/gunner/attackinfo/uraniumbombexp.atk

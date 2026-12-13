@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/flashmineexbomb.obj","raw":{"int data":[-15,200],"/int data":[],"create sound":["BOMB_02"]},"name":"flash mine ex bomb","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/flashmineex/start"]},"attack_info":["po/attackinfo/flashmineexbomb"]}

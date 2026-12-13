@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/roarstun"],"loop":0,"shadow":0,"coord":1,"frames":[{"pos":[-248,-243],"delay":200,"img":[0,1],"rgba":[255,255,255,0],"interp":1},{"pos":[-248,-243],"delay":300,"img":[0,1]},{"pos":[-248,-243],"delay":800,"img":[0,1],"interp":1},{"pos":[-248,-243],"delay":0,"img":[0,1],"rgba":[255,255,255,0]}]}

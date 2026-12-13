@@ -1,0 +1,179 @@
+{
+ "id": "common/mob/magelighthigherspirit",
+ "name": "极光格雷林",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/magelighthigheranimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/magelighthigheranimation/sit"
+  ],
+  "move": [
+   "animation/spirit/magelighthigheranimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/magelighthigheranimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/magelighthigheranimation/damage2"
+  ],
+  "attack": [
+   "animation/spirit/magelighthigheranimation/attack1",
+   "animation/spirit/magelighthigheranimation/attack2",
+   "animation/spirit/magelighthigheranimation/attack3"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/light1attack1",
+  "animation/spirit/attackinfo/light1attack1",
+  "animation/spirit/attackinfo/lighthigherattack3"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/magelighthigherspirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 10,
+  "ability": {
+   "HP MAX": 110,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[spirit]",
+   "[range combat]",
+   "[close-tough]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   80000,
+   80000
+  ],
+  "targeting_time_term": [
+   -1
+  ],
+  "die_effect": [
+   1,
+   29,
+   2
+  ],
+  "sight": 600,
+  "warlike": 100,
+  "face_image": [
+   "Monster/MonsterFace.img",
+   206
+  ],
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   100,
+   100
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/light1attack1",
+   "animation/spirit/attackinfo/light1attack1",
+   "animation/spirit/attackinfo/lighthigherattack3"
+  ],
+  "int_data": [
+   5,
+   25,
+   75,
+   70,
+   1,
+   5,
+   10
+  ],
+  "name": "极光格雷林",
+  "summon_skill_status_up_rate_pvp": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "id": 60022
+ }
+}

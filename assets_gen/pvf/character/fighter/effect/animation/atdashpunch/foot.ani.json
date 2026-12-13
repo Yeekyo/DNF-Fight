@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atdashpunch/foot"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[18,-40],"delay":120},{"pos":[-19,-40],"delay":70,"img":[0,0],"fx":2},{"pos":[42,-37],"delay":140,"img":[0,1],"fx":2},{"pos":[42,-36],"delay":80,"img":[0,2],"fx":2},{"pos":[35,-36],"delay":80,"img":[0,3],"fx":2},{"pos":[28,-40],"delay":80}]}

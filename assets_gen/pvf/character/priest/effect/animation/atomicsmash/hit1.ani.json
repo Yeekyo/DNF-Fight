@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/atomicsmash/hit-second-n"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-2,-278],"delay":1600},{"pos":[-48,-131],"delay":80,"img":[0,0],"rate":[2.0,2.0]},{"pos":[-48,-131],"delay":480,"img":[0,1],"rate":[2.0,2.0],"interp":1},{"pos":[-48,-131],"delay":0,"img":[0,1],"rate":[2.0999999046325684,2.0999999046325684],"rgba":[255,255,255,0]}]}

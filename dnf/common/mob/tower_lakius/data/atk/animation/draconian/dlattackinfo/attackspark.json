@@ -1,0 +1,1 @@
+{"damage_bonus":-30,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"light","reaction":"damage","push_aside":50,"lift_up":100,"direction":"horizon","hit_info":"blow","no_blood":[300,1.0],"lightning":[100,0,10000,100],"src":"monster/draconian/dlattackinfo/attackspark.atk"}

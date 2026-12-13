@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atchainlightning/2_target_dodge"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-74,-98],"delay":80,"img":[0,0],"fx":2},{"pos":[-74,-98],"delay":80,"img":[0,1],"fx":2,"loop_start":true},{"pos":[-74,-98],"delay":80,"img":[0,2],"fx":2},{"pos":[-74,-98],"delay":80,"img":[0,3],"fx":2},{"pos":[-74,-98],"delay":80,"img":[0,4],"fx":2,"loop_end":5}]}

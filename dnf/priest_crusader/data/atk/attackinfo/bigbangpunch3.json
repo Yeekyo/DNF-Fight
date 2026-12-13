@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"down","push_aside":80,"lift_up":200,"direction":"lift_up","hit_wav":"BIGPUNCH3_HIT","hit_info":"blow","no_blood":[100,6],"hit_direction":"front","bounce":1,"ignore_super_armor":1,"ignore_weight":1,"src":"character/priest/attackinfo/bigbangpunch3.atk"}

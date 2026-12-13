@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/atearthbreakout.obj","raw":{},"name":"毒雷引爆的爆炸","floating_height":1,"layer":"[bottom]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/atearthbreak/earthbreakout"]},"attack_info":["po/attackinfo/atearthbreakout"]}

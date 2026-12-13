@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/exs_ani/cannonattack.ani","loop":1,"frames":[{"delay":60,"pos":[-289,-366],"img":["monster/gunner/exs/exs_cannon",0]},{"delay":60,"pos":[-289,-366],"img":["monster/gunner/exs/exs_cannon",1]},{"delay":60,"pos":[-289,-366],"img":["monster/gunner/exs/exs_cannon",2]}],"total_ms":180}

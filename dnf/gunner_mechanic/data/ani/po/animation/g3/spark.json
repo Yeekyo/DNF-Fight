@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/g3/spark.ani","loop":1,"frames":[{"delay":60,"pos":[-131,-358],"fx":2,"img":["character/gunner/effect/g3/g3_laser_spark",0]},{"delay":60,"pos":[-131,-358],"fx":2,"img":["character/gunner/effect/g3/g3_laser_spark",1]}],"total_ms":120}

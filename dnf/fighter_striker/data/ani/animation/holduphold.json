@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/holduphold.ani","loop":0,"frames":[{"delay":100,"pos":[-248,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",0]},{"delay":100,"pos":[-248,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",155]},{"delay":100,"pos":[-248,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",156]}],"total_ms":300}

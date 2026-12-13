@@ -1,0 +1,2939 @@
+{
+ "1": {
+  "name": "格挡",
+  "name2": "The Guard",
+  "type": "[active]",
+  "explain": "吸收来自前方的攻击伤害。",
+  "max_level": 50,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + X",
+  "level_property": [
+   1,
+   99,
+   "吸收物理伤害 : <int>%%\r\n吸收魔法伤害 : <int>%%\r\n被击退的时间 : <float2>秒",
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   24,
+   "Character/Swordman/Effect/SkillIcon.img",
+   25
+  ],
+  "mp": 3.08,
+  "mp_raw": [
+   3,
+   4
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   400,
+   100,
+   400,
+   3000
+  ],
+  "level_row": [
+   400,
+   120,
+   80,
+   35,
+   50
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 1,
+  "key": "guard",
+  "level": 5,
+  "file": "skill/swordman/guard.skl",
+  "awakening": false,
+  "anis": [
+   "animation/guard"
+  ],
+  "atks": [],
+  "objs": [
+   "po/guardwave"
+  ]
+ },
+ "5": {
+  "name": "鬼斩",
+  "name2": "鬼斩",
+  "type": "[active]",
+  "explain": "把鬼神召唤到武器上，并向前方敌人击出强大威力的斩击。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "攻击力 : <int>%%暗属性武器魔攻",
+   -1,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   10,
+   "Character/Swordman/Effect/SkillIcon.img",
+   11
+  ],
+  "mp": 87.74,
+  "mp_raw": [
+   30,
+   196
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   100
+  ],
+  "level_row": [
+   554,
+   44
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 5,
+  "key": "hardattack",
+  "level": 25,
+  "file": "skill/swordman/hardattack.skl",
+  "awakening": false,
+  "anis": [
+   "animation/hardattack",
+   "animation/hardattackchargeafter"
+  ],
+  "atks": [
+   "attackinfo/hardattackchargeafter",
+   "attackinfo/hardattack",
+   "attackinfo/zrr/hardattack_hell"
+  ],
+  "objs": [
+   "po/hardattackchargeafter"
+  ]
+ },
+ "6": {
+  "name": "噬灵鬼斩",
+  "name2": "鬼斩 Drive",
+  "type": "[passive]",
+  "explain": "通过蓄气使[鬼斩]的攻击力大幅度增加； 当蓄气达最大值时， 可以向前推进斩击敌人并喷射出鬼神冲波。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "操作指令 : Z(按住稍停后松开)",
+  "level_property": [
+   1,
+   99,
+   "蓄气时间上限 : <float1>秒\r\n最大蓄气时攻击力增加比率 : <int>%%\r\n卡赞魔法攻击力 : <int>%%\r\n萨亚魔法攻击力 : <int>%%\r\n普戾蒙魔法攻击力 : <int>%%\r\n    卡赞\r\n增加力量 : <int>\r\n增加智力 : <int>\r\n效果持续时间 : <float1>秒\r\n    萨亚\r\n冰冻几率 : <int>%%\r\n冰冻Lv : Lv<int>\r\n冰冻持续时间 : <float1>秒\r\n    普戾蒙\r\n睡眠几率 : <int>%%\r\n睡眠Lv : Lv<int>\r\n睡眠持续时间 : <float1>秒",
+   1,
+   1,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   0.001,
+   -1,
+   7,
+   1.0,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   0.001,
+   -1,
+   10,
+   1.0,
+   -1,
+   11,
+   1.0,
+   -1,
+   12,
+   0.001
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   46,
+   "Character/Swordman/Effect/SkillIcon.img",
+   47
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   500,
+   750,
+   -1200,
+   0,
+   300
+  ],
+  "level_row": [
+   30,
+   266,
+   283,
+   308,
+   66,
+   66,
+   19474,
+   38,
+   81,
+   2421,
+   53,
+   81,
+   5375
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 6,
+  "key": "hardattackcharge",
+  "level": 19,
+  "file": "skill/swordman/hardattackcharge.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "8": {
+  "name": "三段斩",
+  "name2": "断空斩",
+  "type": "[active]",
+  "explain": "滑动的同时向前方敌人发出3连斩攻击。",
+  "max_level": 20,
+  "command": [
+   "(RIGHT)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令: →(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "3连斩的各物理攻击力 : <int>%% + <int>、  <int>%% + <int>、  <int>%% + <int>\r\n5连斩的各物理攻击力 : <int>%% + <int>、  <int>%% + <int>、  <int>%% + <int>、  <int>%% + <int>、  <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -2,
+   5,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   18,
+   "Character/Swordman/Effect/SkillIcon.img",
+   19
+  ],
+  "mp": 63.16,
+  "mp_raw": [
+   12,
+   120
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   600,
+   -1000
+  ],
+  "level_row": [
+   67,
+   101,
+   134,
+   7,
+   10,
+   13
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 8,
+  "key": "tripleslash",
+  "level": 10,
+  "file": "skill/swordman/tripleslash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/tripleslash1",
+   "animation/tripleslash2",
+   "animation/tripleslash3",
+   "animation/tripleslash4",
+   "animation/tripleslash5"
+  ],
+  "atks": [
+   "attackinfo/tripleslash1",
+   "attackinfo/tripleslash2",
+   "attackinfo/tripleslash3",
+   "attackinfo/tripleslash3down",
+   "attackinfo/tripleslash5",
+   "attackinfo/tripleslash4"
+  ],
+  "objs": []
+ },
+ "11": {
+  "name": "连突刺",
+  "name2": "Thrust",
+  "type": "[active]",
+  "explain": "在前冲攻击时按攻击键， 则额外追加一个突刺攻击。",
+  "max_level": 70,
+  "command": [
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : (前冲攻击中) X",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n命中率比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": 1000,
+  "cool_time_raw": [
+   1000,
+   1000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   42,
+   "Character/Swordman/Effect/SkillIcon.img",
+   43
+  ],
+  "mp": 16.09,
+  "mp_raw": [
+   8,
+   70
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   300,
+   -1000,
+   500,
+   -1000,
+   1
+  ],
+  "level_row": [
+   156,
+   45,
+   13
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 11,
+  "key": "dashattackmultihit",
+  "level": 10,
+  "file": "skill/swordman/dashattackmultihit.skl",
+  "awakening": false,
+  "anis": [
+   "animation/dashattack",
+   "animation/dashattackmultihit",
+   "animation/spiritdashattack"
+  ],
+  "atks": [
+   "attackinfo/dashattack",
+   "attackinfo/dashattackmultihit",
+   "attackinfo/spiritdashattack"
+  ],
+  "objs": [
+   "po/dashattackmultihitsub"
+  ]
+ },
+ "12": {
+  "name": "短剑精通",
+  "name2": "Short Sword Mastery",
+  "type": "[passive]",
+  "explain": "使用短剑系武器攻击敌人时，可以增加短剑的物攻、 魔攻和物理命中率。\r\n 剑魂若学[短剑精通]达到一定Lv以上，则会出现附加效果。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物攻增加比率 : <float1>%%\r\n魔攻增加比率 : <float1>%%\r\n物理命中增加比率 : <float1>%%\r\n 剑魂职业特殊附加效果\r\n[上挑]追加物理攻击力 : <int>%%\r\n[上挑]浮空力比率 : <float1>%%\r\n[里·鬼剑术]、 [上挑]、 普通攻击的剑气攻击力增加率 : <int>%%\r\n[破军升龙击]、 [流心 : 刺]、 [三段斩]的攻击力增加率 : <int>%%\r\n[格挡]冲击波物理攻击力 : <int>%%\r\n[格挡]冲击波眩晕几率 : <float1>%%\r\n眩晕Lv : Lv<int>\r\n眩晕持续时间 : <float1>秒\r\n[拔刀斩]剑气攻击力增加率 : <int>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   8,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   0.3333,
+   13,
+   13,
+   0.1,
+   14,
+   14,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   0.001,
+   -1,
+   9,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   38,
+   "Character/Swordman/Effect/SkillIcon.img",
+   39
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   7,
+   5,
+   3,
+   7,
+   100,
+   10,
+   7,
+   0,
+   10,
+   12,
+   600,
+   950,
+   3,
+   100,
+   50
+  ],
+  "level_row": [
+   150,
+   30,
+   117,
+   300,
+   82,
+   118,
+   44,
+   1484,
+   129,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 12,
+  "key": "shortswordmastery",
+  "level": 10,
+  "file": "skill/swordman/shortswordmastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "13": {
+  "name": "太刀精通",
+  "name2": "Blade Mastery",
+  "type": "[passive]",
+  "explain": "使用太刀系武器攻击敌人时，可以增加太刀的物攻、魔攻和物理命中率。\r\n剑魂若学一定等级以上的[太刀精通]，则可以出现附加效果。",
+  "max_level": 10,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物攻增加比率 : <float1>%%\r\n魔攻增加比率 : <float1>%%\r\n物理命中增加比率 : <float1>%%\r\n    剑魂职业特殊附加效果\r\n[空中连斩]附加物理攻击力 : <int>%%\r\n[拔刀斩]追击时物理攻击力 : <int>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   9,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   34,
+   "Character/Swordman/Effect/SkillIcon.img",
+   35
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   5,
+   3,
+   7,
+   3,
+   0,
+   3
+  ],
+  "level_row": [
+   130,
+   30,
+   421,
+   58,
+   146,
+   0,
+   0,
+   0,
+   0,
+   120,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 13,
+  "key": "blademastery",
+  "level": 10,
+  "file": "skill/swordman/blademastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "14": {
+  "name": "巨剑精通",
+  "name2": "The Large Sword Mastery",
+  "type": "[passive]",
+  "explain": "使用巨剑系武器攻击敌人时，可以增加巨剑的物攻、 魔攻和物理命中率。\r\n 剑魂若学[巨剑精通]达到一定Lv以上，则会出现附加效果。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物攻增加比率 : <float1>%%\r\n魔攻增加比率 : <float1>%%\r\n物理命中增加比率 : <float1>%%\r\n 剑魂职业特殊附加效果\r\n[格挡]冲击波物理攻击力 : <int>%%\r\n[格挡]冲击波眩晕几率 : <float1>%%\r\n眩晕Lv : Lv<int>\r\n眩晕持续时间 : <float1>秒\r\n[银光落刃]多段物理攻击力 : <int>%%\r\n[破军升龙击]捶击物理攻击力 : <int>~<int>%%\r\n[里·鬼剑术]达蓄气上限时攻击力增加率 : <int>%%\r\n[拔刀斩]达蓄气上限时攻击力增加率 : <int>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   10,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   0.001,
+   -1,
+   7,
+   1.0,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0,
+   6,
+   6,
+   1.0,
+   7,
+   7,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   36,
+   "Character/Swordman/Effect/SkillIcon.img",
+   37
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   5,
+   3,
+   7,
+   100,
+   2,
+   3,
+   100,
+   100,
+   1000
+  ],
+  "level_row": [
+   120,
+   30,
+   105,
+   42,
+   94,
+   44,
+   1336,
+   32,
+   26,
+   53,
+   120
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 14,
+  "key": "heavyswordmastery",
+  "level": 10,
+  "file": "skill/swordman/heavyswordmastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "15": {
+  "name": "钝器精通",
+  "name2": "Blunt Mastery",
+  "type": "[passive]",
+  "explain": "使用钝器系武器攻击敌人时，可以增加钝器的物攻、 魔攻和物理命中率。\r\n 剑魂若学[钝器精通]达到一定Lv以上，则会出现附加效果。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物攻增加比率 : <float1>%%\r\n魔攻增加比率 : <float1>%%\r\n物理命中增加比率 : <float1>%%\r\n 剑魂职业特殊附加效果\r\n[后跳斩]浮空力 : <int>\r\n[后跳斩]冲击波物理攻击力 : <int>\r\n对眩晕状态的敌人攻击力增加率 : <int>%%\r\n[银光落刃]冲击波范围增加率 : <int>%%\r\n[破军升龙击]冲击波物理攻击力 : <int>\r\n[破军升龙击]捶击物理攻击力 : <int>~<int>%%\r\n跳跃攻击时的浮空力 : <int>\r\n跳跃攻击时的冲击波物理攻击力 : <int>\r\n[幻影剑舞]冲击波物理攻击力 : <int>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   9,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0,
+   7,
+   7,
+   1.0,
+   9,
+   9,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   11,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   40,
+   "Character/Swordman/Effect/SkillIcon.img",
+   41
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   3,
+   7,
+   5,
+   100,
+   7,
+   0,
+   3,
+   133,
+   3,
+   100,
+   7
+  ],
+  "level_row": [
+   120,
+   40,
+   421,
+   29,
+   117,
+   29,
+   58,
+   100,
+   35,
+   120,
+   292,
+   267
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 15,
+  "key": "bluntmastery",
+  "level": 10,
+  "file": "skill/swordman/bluntmastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "16": {
+  "name": "银光落刃",
+  "name2": "Ashen Fork",
+  "type": "[active]",
+  "explain": "跳跃状态中向下方敌人发出强力刺击， 可以出现冲击波。",
+  "max_level": 10,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : (跳跃状态下) Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n冲击波物理攻击力 : <int>\r\n冲击波大小比率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   12,
+   "Character/Swordman/Effect/SkillIcon.img",
+   13
+  ],
+  "mp": 364.44,
+  "mp_raw": [
+   10,
+   120
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   50,
+   10,
+   50,
+   75
+  ],
+  "level_row": [
+   198,
+   198,
+   128
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 16,
+  "key": "ashenfork",
+  "level": 30,
+  "file": "skill/swordman/ashenfork.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [
+   "attackinfo/ashenfork"
+  ],
+  "objs": [
+   "po/ashenforksub",
+   "po/ashenforksub_ds"
+  ]
+ },
+ "17": {
+  "name": "空中连斩",
+  "name2": "Aerial Chain Slash",
+  "type": "[active]",
+  "explain": "在空中向敌人发出强威力的连续斩击。",
+  "max_level": 50,
+  "command": [
+   "(ATTACK)"
+  ],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%",
+   -1,
+   0,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   14,
+   "Character/Swordman/Effect/SkillIcon.img",
+   15
+  ],
+  "mp": 10.0,
+  "mp_raw": [
+   10,
+   10
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   180
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 17,
+  "key": "jumpattackmulti",
+  "level": 1,
+  "file": "skill/swordman/jumpattackmulti.skl",
+  "awakening": false,
+  "anis": [
+   "animation/jumpattackmultislash1",
+   "animation/jumpattackmultislash2"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "18": {
+  "name": "鬼影步",
+  "name2": "鬼影步",
+  "type": "[active]",
+  "explain": "借鬼神之力增加自身的移动速度， 效果持续一定时间， 且前冲的一定时间段内会进入无敌状态； 普通攻击和前冲攻击会转换成暗属性魔法攻击。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n无敌持续时间 : <float1>秒\r\n移动速度增加量 : <float1>%%\r\n第1击魔法攻击力 : <int>%%\r\n第2击魔法攻击力 : <int>%%\r\n第3击魔法攻击力 : <int>%%\r\n第4击魔法攻击力 : <int>%%\r\n前冲魔法攻击力 : <int>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   16,
+   "Character/Swordman/Effect/SkillIcon.img",
+   17
+  ],
+  "mp": 354.29,
+  "mp_raw": [
+   240,
+   800
+  ],
+  "casting_time_ms": 600.0,
+  "static_data": [
+   500,
+   300
+  ],
+  "level_row": [
+   20000,
+   1000,
+   88,
+   59,
+   68,
+   79,
+   88,
+   74
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 18,
+  "key": "ghoststep",
+  "level": 11,
+  "file": "skill/swordman/ghoststep.skl",
+  "awakening": false,
+  "anis": [
+   "animation/ghoststepslashmove",
+   "animation/ghoststepslashready"
+  ],
+  "atks": [
+   "attackinfo/ghoststepslash"
+  ],
+  "objs": [
+   "po/ghoststepslash",
+   "po/ghoststepslash_ds"
+  ]
+ },
+ "20": {
+  "name": "地裂 · 波动剑",
+  "name2": "波动剑 地裂",
+  "type": "[active]",
+  "explain": "向前方敌人快速施放无属性的波动剑，可以将敌人击退并使其倒地。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "魔法攻击力 : <int>%% + <int>\r\n大小比率 : <int>%%",
+   -1,
+   2,
+   1.0,
+   -2,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 4500,
+  "cool_time_raw": [
+   4500,
+   4500
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   6,
+   "Character/Swordman/Effect/SkillIcon.img",
+   7
+  ],
+  "mp": 69.52,
+  "mp_raw": [
+   17,
+   168
+  ],
+  "casting_time_ms": 200.0,
+  "static_data": [
+   350,
+   100,
+   -150
+  ],
+  "level_row": [
+   51,
+   121,
+   102
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 20,
+  "key": "normalwave",
+  "level": 25,
+  "file": "skill/swordman/normalwave.skl",
+  "awakening": false,
+  "anis": [
+   "animation/standalonewavebasic",
+   "animation/standalonewaveready",
+   "animation/standalonewavestrong",
+   "animation/wave",
+   "animation/waveeyeattack1",
+   "animation/waveeyeattack2",
+   "animation/waveeyeattack3",
+   "animation/waveeyecast",
+   "animation/waveeyeclaw",
+   "animation/waveeyespear",
+   "animation/waveeyestart",
+   "animation/waveeyewing",
+   "animation/wavespinareabomb"
+  ],
+  "atks": [
+   "attackinfo/standalonewave",
+   "attackinfo/waveeyeattack1",
+   "attackinfo/waveeyewing",
+   "attackinfo/waveeyeattack2",
+   "attackinfo/waveeyeattack3"
+  ],
+  "objs": [
+   "po/waveeyespear",
+   "po/wavespinarea_light",
+   "po/wavespinarea_ds",
+   "po/wavespinarea",
+   "po/waveeyeclaw",
+   "po/waveeyewheel",
+   "po/waveeye",
+   "po/standalonewave"
+  ]
+ },
+ "25": {
+  "name": "刀魂之卡赞",
+  "name2": "Summon Khazan",
+  "type": "[active]",
+  "explain": "召唤出鬼神卡赞， 使在召唤领域内的我方队员增加力量和智力， 效果持续一定时间。\r\n    鬼神卡赞存在的状态下， 再次施放此技能， 则原有的会消失， 并且重新在前方召唤出新的卡赞。",
+  "max_level": 50,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : → + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n增加力量 : <int>\r\n增加智力 : <int>",
+   -1,
+   1,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   52,
+   "Character/Swordman/Effect/SkillIcon.img",
+   53
+  ],
+  "mp": 65.71,
+  "mp_raw": [
+   10,
+   400
+  ],
+  "casting_time_ms": 300.0,
+  "static_data": [
+   250,
+   250
+  ],
+  "level_row": [
+   75,
+   20000,
+   75
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 25,
+  "key": "khazan",
+  "level": 8,
+  "file": "skill/swordman/khazan.skl",
+  "awakening": false,
+  "anis": [
+   "animation/ghost",
+   "animation/ghost_change_cast",
+   "animation/ghost_change_dark_attack1",
+   "animation/ghost_change_dark_attack2",
+   "animation/ghost_change_end",
+   "animation/ghost_change_rad_attack1",
+   "animation/ghost_change_rad_attack2",
+   "animation/ghost_dodge",
+   "animation/ghostdecollationattack_body",
+   "animation/ghostdecollationready_body",
+   "animation/ghostpierceattack_body",
+   "animation/ghostpiercecast_body",
+   "animation/ghostpierceend_body",
+   "animation/ghostsidewind",
+   "animation/ghoststepslashmove",
+   "animation/ghoststepslashready",
+   "animation/zrr/ghost75/ghost75_boby"
+  ],
+  "atks": [
+   "attackinfo/ghost_change_rad_attack1",
+   "attackinfo/ghost_change_dark_attack2",
+   "attackinfo/ghostdecollationattack",
+   "attackinfo/ghoststepslash",
+   "attackinfo/ghostdecollationready",
+   "attackinfo/ghostsidewind",
+   "attackinfo/ghostpierce",
+   "attackinfo/ghost_change_rad_attack2",
+   "attackinfo/ghost_change_dark_attack1"
+  ],
+  "objs": [
+   "po/khazan",
+   "po/ghoststepslash",
+   "po/ghoststepslash_ds"
+  ]
+ },
+ "29": {
+  "name": "暗之亲和",
+  "name2": "The Friendship of Darkness",
+  "type": "[passive]",
+  "explain": "增加自身的暗属性抗性， 并减少光属性抗性。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   60,
+   "Character/Swordman/Effect/SkillIcon.img",
+   61
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   20,
+   -10
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 29,
+  "key": "darkfriendship",
+  "level": 1,
+  "file": "skill/swordman/darkfriendship.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "35": {
+  "name": "封印解除",
+  "name2": "The Chain Cancelation",
+  "type": "[passive]",
+  "explain": "解除噬魂者左臂封印， 释放压制的鬼神力量， 使[鬼神·卡赞]、 [鬼神·冰霜萨亚]、 [鬼神·侵蚀普戾蒙]、 [鬼神·残影凯贾]、 [鬼神·瘟疫罗煞]、 [鬼神·冥炎卡洛]、 [鬼斩]技能各增加Lv1。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": null,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   80,
+   "Character/Swordman/Effect/SkillIcon.img",
+   81
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   5,
+   25,
+   36,
+   41,
+   84,
+   75,
+   82
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 35,
+  "key": "ghostpowerup",
+  "level": 1,
+  "file": "skill/swordman/ghostpowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "36": {
+  "name": "鬼神·冰霜萨亚",
+  "name2": "Summon Saya",
+  "type": "[active]",
+  "explain": "召唤出萨亚， 使其以一定的时间间隔给予召唤领域内的敌人冰属性魔法伤害， 并有一定几率使敌人进入冰冻状态， 效果持续一定时间。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : →→ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n伤害间隔 : <int>秒\r\n魔法攻击力 : <int>%%\r\n冰冻几率 : <int>%%\r\n冰冻持续时间 : <float1>秒\r\n冰冻Lv : Lv<int>",
+   -1,
+   1,
+   0.001,
+   3,
+   3,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   4,
+   0.001,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": 10000,
+  "required_level": 30,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   82,
+   "Character/Swordman/Effect/SkillIcon.img",
+   83
+  ],
+  "mp": 130.87,
+  "mp_raw": [
+   70,
+   245
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   450,
+   250,
+   70,
+   2000
+  ],
+  "level_row": [
+   104,
+   10000,
+   476,
+   79,
+   2546
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 36,
+  "key": "saya",
+  "level": 25,
+  "file": "skill/swordman/saya.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/saya",
+   "po/sayaexice",
+   "po/sayaex"
+  ]
+ },
+ "41": {
+  "name": "鬼神·侵蚀普戾蒙",
+  "name2": "The Bremen of Muzzy eyes",
+  "type": "[active]",
+  "explain": "召唤出普戾蒙， 使召唤领域内的敌人减少异常状态抗性和魔防， 效果持续一定时间。\r\n    普戾蒙存在的状态下， 再次施放此技能， 则原有的会消失， 并且重新在前方召唤出新的普戾蒙。",
+  "max_level": 50,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n减少异常状态抗性 : <int>\r\n减少魔防 : <int>",
+   -1,
+   1,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   84,
+   "Character/Swordman/Effect/SkillIcon.img",
+   85
+  ],
+  "mp": 126.29,
+  "mp_raw": [
+   40,
+   644
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   300,
+   250
+  ],
+  "level_row": [
+   27,
+   20000,
+   1403
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 41,
+  "key": "bremen",
+  "level": 8,
+  "file": "skill/swordman/bremen.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/bremen"
+  ]
+ },
+ "44": {
+  "name": "死亡墓碑",
+  "name2": "Tombstone",
+  "type": "[active]",
+  "explain": "在自身周围一定区域内落下墓碑攻击敌人，有一定几率使被击中的敌人进入诅咒状态。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "施放范围 : <int>px\r\n每秒掉落数量 : <int>个\r\n持续时间 : <float1>秒\r\n魔法攻击力 : <int>\r\n诅咒几率 : <float1>%%\r\n诅咒持续时间 : <float1>秒\r\n减少 : 力量、 体力、 智力、 精神各<int>\r\n诅咒Lv : Lv<int>",
+   -1,
+   0,
+   2.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   1,
+   0.001,
+   -2,
+   3,
+   1.0,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   0.001,
+   -1,
+   7,
+   1.0,
+   -1,
+   4,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   90,
+   "Character/Swordman/Effect/SkillIcon.img",
+   91
+  ],
+  "mp": 203.77,
+  "mp_raw": [
+   165,
+   700
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [],
+  "level_row": [
+   180,
+   3000,
+   8,
+   54,
+   46,
+   152,
+   10000,
+   30
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 44,
+  "key": "tombstonerain",
+  "level": 6,
+  "file": "skill/swordman/tombstonerain.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/tombstonerain_ds",
+   "po/tombstonerain"
+  ]
+ },
+ "46": {
+  "name": "上挑",
+  "name2": "Upper Slash",
+  "type": "[active]",
+  "explain": "向敌人发出从下段往上挑的攻击，可以使敌人浮空；攻击时有霸体判定。",
+  "max_level": 50,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n浮空力比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   1,
+   0.2857
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   94,
+   "Character/Swordman/Effect/SkillIcon.img",
+   95
+  ],
+  "mp": 12.24,
+  "mp_raw": [
+   6,
+   40
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   100,
+   -250,
+   100,
+   -50
+  ],
+  "level_row": [
+   158,
+   500,
+   100,
+   40
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 46,
+  "key": "upperslash",
+  "level": 10,
+  "file": "skill/swordman/upperslash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/upperslashafter"
+  ],
+  "atks": [
+   "attackinfo/upperslashafter",
+   "attackinfo/upperslash"
+  ],
+  "objs": []
+ },
+ "58": {
+  "name": "裂波斩",
+  "name2": "Wave breaks",
+  "type": "[active]",
+  "explain": "用威力强大的上斩攻击前方敌人并施放裂波，裂波将给予周围敌人多段攻击并击飞敌人，上斩时有抓取判定。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "上斩魔法攻击力 : <int>%%\r\n下斩魔法攻击力 : <int>%%\r\n裂波魔法攻击力 : <int>%% + <int>\r\n裂波多段攻击次数 : <int>次",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0,
+   1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   128,
+   "Character/Swordman/Effect/SkillIcon.img",
+   129
+  ],
+  "mp": 57.83,
+  "mp_raw": [
+   20,
+   310
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   500,
+   4
+  ],
+  "level_row": [
+   50,
+   71,
+   40,
+   4
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 58,
+  "key": "vaneslash",
+  "level": 10,
+  "file": "skill/swordman/vaneslash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/vaneslash",
+   "animation/vaneslashtry"
+  ],
+  "atks": [
+   "attackinfo/vaneslashsmash",
+   "attackinfo/vaneslashtry",
+   "attackinfo/vaneslashupper"
+  ],
+  "objs": [
+   "po/vaneslash",
+   "po/vaneslash_ds"
+  ]
+ },
+ "60": {
+  "name": "鬼影闪",
+  "name2": "Shadow dodge",
+  "type": "[active]",
+  "explain": "以极快的速度向前移动一段距离并斩击敌人，但只能在[凭依]的前冲并进入无敌状态时使用。\r\n 被斩击的敌人在一定时间内会进入禁锢状态，状态结束时会附加敌人暗属性伤害。",
+  "max_level": 50,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→→ + Z",
+  "level_property": [
+   1,
+   99,
+   "魔法攻击力 : <int>%%\r\n移动距离 : <int>px",
+   -1,
+   0,
+   1.0,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": 30000,
+  "required_level": 40,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   138,
+   "Character/Swordman/Effect/SkillIcon.img",
+   139
+  ],
+  "mp": 346.94,
+  "mp_raw": [
+   200,
+   800
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   300
+  ],
+  "level_row": [
+   460
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 60,
+  "key": "ghoststepslash",
+  "level": 13,
+  "file": "skill/swordman/ghoststepslash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/ghoststepslashmove",
+   "animation/ghoststepslashready"
+  ],
+  "atks": [
+   "attackinfo/ghoststepslash"
+  ],
+  "objs": [
+   "po/ghoststepslash",
+   "po/ghoststepslash_ds"
+  ]
+ },
+ "64": {
+  "name": "十字斩",
+  "name2": "Gore Cross",
+  "type": "[active]",
+  "explain": "挥动武器向敌人发出十字斩击，并召唤出能使敌人出血的血之十字攻击敌人，有一定几率使敌人进入出血状态。\r\n 狂战士或狱血魔神使用该技能时，若在召唤血之十字的瞬间按技能键，则可以发动可击退敌人的强力追击。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→ + Z",
+  "level_property": [
+   1,
+   99,
+   "斩击物理攻击力 : <int>%%\r\n血之十字物理攻击力 : <int>%% + <int>\r\n出血几率 : <float1>%%\r\n出血Lv : Lv<int>\r\n出血持续时间 : <float1>秒\r\n出血攻击力 : <int>\r\n[血气旺盛]时HP的消减量 : <int>\r\n击退追击物理攻击力 : <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   7,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -4,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   10,
+   1.0,
+   -2,
+   11,
+   1.0
+  ],
+  "cool_time_ms": 3000,
+  "cool_time_raw": [
+   3000,
+   3000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   132,
+   "Character/Swordman/Effect/SkillIcon.img",
+   133
+  ],
+  "mp": 70.22,
+  "mp_raw": [
+   17,
+   170
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   150,
+   100,
+   100
+  ],
+  "level_row": [
+   141,
+   175,
+   431,
+   65,
+   2000,
+   148,
+   141,
+   27,
+   0,
+   0,
+   131,
+   33
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 64,
+  "key": "gorecross",
+  "level": 25,
+  "file": "skill/swordman/gorecross.skl",
+  "awakening": false,
+  "anis": [
+   "animation/gorecross"
+  ],
+  "atks": [
+   "attackinfo/gorecross2",
+   "attackinfo/gorecross1"
+  ],
+  "objs": [
+   "po/gorecross_ds",
+   "po/gorecross"
+  ]
+ },
+ "65": {
+  "name": "崩山击",
+  "name2": "Hill Breaker",
+  "type": "[active]",
+  "explain": "向前低跃并用武器砸击地面，有多段攻击判定，最后一击可以使敌人倒地。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n多段攻击次数 : <int>~<int>次\r\n 已学[血气旺盛]时\r\n冲击波物理攻击力 : <int>\r\n出血几率 : <float1>%%\r\n出血Lv : Lv<int>\r\n出血持续时间 : <float1>秒\r\n出血攻击力 : <int>\r\n冲击波范围 : <int>~<int>px",
+   -1,
+   0,
+   1.0,
+   8,
+   8,
+   1.0,
+   9,
+   9,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -4,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   -1,
+   7,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   154,
+   "Character/Swordman/Effect/SkillIcon.img",
+   155
+  ],
+  "mp": 26.64,
+  "mp_raw": [
+   17,
+   150
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   30,
+   200,
+   50,
+   200,
+   50,
+   120,
+   150,
+   100,
+   2,
+   3,
+   0
+  ],
+  "level_row": [
+   40,
+   36,
+   358,
+   22,
+   10000,
+   29,
+   215,
+   322
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 65,
+  "key": "hopsmash",
+  "level": 6,
+  "file": "skill/swordman/hopsmash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/hopsmash",
+   "animation/hopsmashready"
+  ],
+  "atks": [
+   "attackinfo/hopsmash",
+   "attackinfo/hopsmashfinal"
+  ],
+  "objs": [
+   "po/hopsmashsub",
+   "po/hopsmashsub_ds"
+  ]
+ },
+ "77": {
+  "name": "月光斩",
+  "name2": "Moonlight Slash",
+  "type": "[active]",
+  "explain": "向前方敌人发出暗属性伤害的月形斩击，并追加一个单手上斩。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑→ + Z",
+  "level_property": [
+   1,
+   99,
+   "月形斩击魔法攻击力 : <int>%% +<int>\r\n单手上斩魔法攻击力 : <int>%% +<int>\r\n双手上斩魔法攻击力 : <int>%% +<int>",
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -2,
+   5,
+   1.0
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   160,
+   "Character/Swordman/Effect/SkillIcon.img",
+   161
+  ],
+  "mp": 62.43,
+  "mp_raw": [
+   17,
+   182
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200,
+   -500,
+   100,
+   -50,
+   100
+  ],
+  "level_row": [
+   145,
+   174,
+   188,
+   14,
+   17,
+   19
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 77,
+  "key": "moonlightslash",
+  "level": 20,
+  "file": "skill/swordman/moonlightslash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/moonlightslash1",
+   "animation/moonlightslash2",
+   "animation/moonlightslashfull"
+  ],
+  "atks": [
+   "attackinfo/moonlightslashfull",
+   "attackinfo/moonlightslash1",
+   "attackinfo/moonlightslash2"
+  ],
+  "objs": []
+ },
+ "80": {
+  "name": "满月斩",
+  "name2": "Fullmoon Moonlight Slash",
+  "type": "[passive]",
+  "explain": "使月光斩的单手上斩后追加一个带有暗属性伤害的双手上斩。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   174,
+   "Character/Swordman/Effect/SkillIcon.img",
+   175
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 80,
+  "key": "moonlightslashfull",
+  "level": 1,
+  "file": "skill/swordman/moonlightslashfull.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "84": {
+  "name": "鬼神·残影凯贾",
+  "name2": "Keiga",
+  "type": "[active]",
+  "explain": "召唤出凯贾环绕在自身周围， 可以减少自身受到的物理伤害和魔法伤害， 并增加回避率； 效果持续一定时间。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓→ + Space",
+  "level_property": [
+   1,
+   99,
+   "物理伤害减少比率 : <int>%%\r\n魔法伤害减少比率 : <int>%%\r\n增加回避率 : <float1>%%\r\n持续时间 : <float1>秒\r\n吸收伤害次数上限 : <int>次\r\n[鬼影闪]附加伤害 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.001,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   182,
+   "Character/Swordman/Effect/SkillIcon.img",
+   183
+  ],
+  "mp": 184.7,
+  "mp_raw": [
+   120,
+   616
+  ],
+  "casting_time_ms": 800.0,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   30,
+   15,
+   50,
+   30000,
+   22,
+   135
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 84,
+  "key": "keiga",
+  "level": 10,
+  "file": "skill/swordman/keiga.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "87": {
+  "name": "第七鬼神之怖拉修",
+  "name2": "The 7th Ghost : Furious Blache",
+  "type": "[active]",
+  "explain": "召唤出邪神之怖拉修协助自身战斗。\r\n    技能施放后， 会出现范围缓缓变大的怖拉修沼泽， 当沼泽面积达到最大时， 怖拉修会出现并攻击敌人。\r\n    若被吞噬的鬼神数量越多、 品级越高， 则怖拉修的出场速度就越快、 攻击力就越强。\r\n可以吞噬的鬼神 : 卡赞、 普戾蒙、 萨亚、 罗煞、 凯贾、 鬼影、 卡洛",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "需要鬼神数量 : <int>\r\n冲击波魔法攻击力 : <int>\r\n合上大颚时魔法攻击力 : <int>~<int>\r\n降低敌人移动速度和命中率的效果范围 : <int>px\r\n降低移动速度 : <float1>%%\r\n降低命中率 : <float1>%%\r\n智力增加效果持续时间 : <float1>秒\r\n每杀一个敌人增加的智力 : <int>",
+   0,
+   0,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   4,
+   4,
+   1.0,
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   1,
+   1,
+   0.001,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 140000,
+  "cool_time_raw": [
+   140000,
+   140000
+  ],
+  "start_cool_ms": 90000,
+  "required_level": 48,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   188,
+   "Character/Swordman/Effect/SkillIcon.img",
+   189
+  ],
+  "mp": 600.0,
+  "mp_raw": [
+   600,
+   1200
+  ],
+  "casting_time_ms": 1000.0,
+  "static_data": [
+   2,
+   30000,
+   930,
+   10,
+   930,
+   100,
+   200,
+   3,
+   6,
+   9
+  ],
+  "level_row": [
+   255,
+   88,
+   9,
+   27,
+   266,
+   1331,
+   50,
+   50,
+   30,
+   20,
+   100,
+   10,
+   15,
+   10,
+   15,
+   10,
+   10,
+   30,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 87,
+  "key": "blache",
+  "level": 1,
+  "file": "skill/swordman/blache.skl",
+  "awakening": true,
+  "anis": [
+   "animation/blachecast",
+   "animation/blachesmash"
+  ],
+  "atks": [],
+  "objs": [
+   "po/blache",
+   "po/blacheswamp"
+  ]
+ },
+ "89": {
+  "name": "恐惧光环",
+  "name2": "Fear of Darkness",
+  "type": "[passive]",
+  "explain": "散发可以使周围敌人恐惧的黑暗光环， 可以降低周围敌人的暗属性抗性和攻击速度。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "光环范围 : <int>px\r\n降低暗属性抗性 : <int>\r\n降低攻击速度 : <float1>%%",
+   0,
+   0,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 48,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   196,
+   "Character/Swordman/Effect/SkillIcon.img",
+   197
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   550
+  ],
+  "level_row": [
+   4,
+   10
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 89,
+  "key": "darkaura",
+  "level": 1,
+  "file": "skill/swordman/darkaura.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "93": {
+  "name": "鬼泣：布甲专精",
+  "name2": "SoulBringer's Cloth Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备布甲系防具时， 可以增加MP最大值、 HP最大值 、 MP恢复速度、 移动速度、 施放速度和智力。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Swordman/Effect/SkillIcon.img",
+   204,
+   "Character/Swordman/Effect/SkillIcon.img",
+   205
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   6,
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   100,
+   100,
+   100,
+   0,
+   20,
+   0,
+   500,
+   0,
+   0,
+   24,
+   12,
+   0,
+   0,
+   30
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 93,
+  "key": "armormasteryclothsb",
+  "level": 1,
+  "file": "skill/swordman/armormasteryclothsb.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "169": {
+  "name": "后跳",
+  "name2": "Back Step",
+  "type": "[active]",
+  "explain": "使自身向后方小跳并避开敌人的攻击。",
+  "max_level": 1,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+C",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   0,
+   "Character/Common/SkillIcon.img",
+   1
+  ],
+  "mp": 1,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 169,
+  "key": "backstep",
+  "level": 1,
+  "file": "skill/swordman/backstep.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "173": {
+  "name": "剑士 : 重甲精通",
+  "name2": "Heavy Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备重甲系防具时， 可以增加力量、HP·MP恢复速度和HP·MP最大值； 且施放速度和攻击速度的惩罚效果会消失。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   14,
+   "Character/Common/SkillIcon.img",
+   15
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   50,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   200,
+   0,
+   0,
+   50,
+   100,
+   30,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 173,
+  "key": "armormasteryheavy",
+  "level": 1,
+  "file": "skill/swordman/armormasteryheavy.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "174": {
+  "name": "基础精通",
+  "name2": "Basic Attack Power Up",
+  "type": "[passive]",
+  "explain": "增加基本攻击、 前冲攻击、 跳跃攻击的攻击力。",
+  "max_level": 100,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "基本攻击力增加量 : <float1>%%\r\n前冲攻击力增加量 : <float1>%%\r\n跳跃攻击力增加量 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   76,
+   "Character/Common/SkillIcon.img",
+   77
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 174,
+  "key": "basicattackup",
+  "level": 80,
+  "file": "skill/swordman/basicattackup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "175": {
+  "name": "跃翔",
+  "name2": "跳跃",
+  "type": "[active]",
+  "explain": "增加自身的跳跃力， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   6,
+   "Character/Common/SkillIcon.img",
+   7
+  ],
+  "mp": 21.16,
+  "mp_raw": [
+   13,
+   44
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   9000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 175,
+  "key": "jumppowerup",
+  "level": 6,
+  "file": "skill/swordman/jumppowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "187": {
+  "name": "剑士 : 布甲精通",
+  "name2": "Cloth Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备布甲系防具时， 可以增加HP·MP最大值和百分比MP加成、 HP·MP恢复速度、 施放速度和智力。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   36,
+   "Character/Common/SkillIcon.img",
+   37
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   0,
+   0,
+   50,
+   0,
+   0,
+   0,
+   0,
+   130,
+   0,
+   35,
+   100,
+   5,
+   5,
+   150,
+   10,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 187,
+  "key": "armormasterycloth",
+  "level": 1,
+  "file": "skill/swordman/armormasterycloth.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "190": {
+  "name": "受身蹲伏",
+  "name2": "Quick Standing",
+  "type": "[active]",
+  "explain": "使自身在倒地状态下迅速起身并采取蹲伏姿势； 蹲伏状态下， 自身会进入无敌状态， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (倒地状态下) C",
+  "level_property": [
+   1,
+   99,
+   "蹲伏姿势无敌时间 : <float1>秒\r\n起身时霸体时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   46,
+   "Character/Common/SkillIcon.img",
+   47
+  ],
+  "mp": 1.0,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   0
+  ],
+  "level_row": [
+   1500,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 190,
+  "key": "quickstanding",
+  "level": 1,
+  "file": "skill/swordman/quickstanding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "195": {
+  "name": "生命之源",
+  "name2": "The source of life",
+  "type": "[passive]",
+  "explain": "增加HP最大值。",
+  "max_level": 30,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "HP最大值变化量 : <int>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 0,
+  "icon": [
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   112,
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   113
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   2400
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 195,
+  "key": "basichpmaxup",
+  "level": 14,
+  "file": "skill/swordman/basichpmaxup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ }
+}

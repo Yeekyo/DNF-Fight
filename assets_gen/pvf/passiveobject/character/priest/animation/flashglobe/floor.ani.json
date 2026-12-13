@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/judgement/circle_glow"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-199,-199],"delay":100,"img":[0,0],"rate":[0.4000000059604645,0.11999999731779099],"rgba":[255,150,0,255],"fx":2,"interp":1},{"pos":[-199,-199],"delay":100,"img":[0,0],"rate":[0.4000000059604645,0.11999999731779099],"rgba":[255,100,0,205],"fx":2,"interp":1}]}

@@ -1,0 +1,258 @@
+{
+ "id": "common/mob/tower_hakudo",
+ "name": "犬人哈多",
+ "job": "mob",
+ "motions": {
+  "attack": [
+   "animation/thief/hakudoanimation/attack1",
+   "animation/thief/hakudoanimation/attack2",
+   "animation/thief/hakudoanimation/holdreadymotion",
+   "animation/thief/hakudoanimation/stay",
+   "animation/thief/hakudoanimation/dogstay",
+   "animation/thief/hakudoanimation/attack1"
+  ],
+  "waiting": [
+   "animation/thief/hakudoanimation/stay"
+  ],
+  "move": [
+   "animation/thief/hakudoanimation/move"
+  ],
+  "sit": [
+   "animation/thief/hakudoanimation/sit"
+  ],
+  "damage_1": [
+   "animation/thief/hakudoanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/thief/hakudoanimation/damage2"
+  ],
+  "down": [
+   "animation/thief/hakudoanimation/down"
+  ],
+  "overturn": [
+   "animation/thief/hakudoanimation/overturn"
+  ],
+  "etc": [
+   "animation/thief/hakudoanimation/holdmotion",
+   "animation/thief/hakudoanimation/hold",
+   "animation/thief/hakudoanimation/warpcloud"
+  ]
+ },
+ "attack_info": [
+  "animation/thief/attackinfo/attack1",
+  "animation/thief/attackinfo/attack2",
+  "animation/thief/attackinfo/hold",
+  "animation/thief/attackinfo/attack2",
+  "animation/thief/attackinfo/attack_on_warp"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/thief/tower_hakudo.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 300,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 150,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   47,
+   55
+  ],
+  "move_speed": [
+   900,
+   900
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "cast_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   70000,
+   70000
+  ],
+  "sight": 700,
+  "warlike": 80,
+  "attack_delay": 1000,
+  "attack_kind": [
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    110,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    20.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    150,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   21,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   168
+  ],
+  "attack_info": [
+   "animation/thief/attackinfo/attack1",
+   "animation/thief/attackinfo/attack2",
+   "animation/thief/attackinfo/hold",
+   "animation/thief/attackinfo/attack2",
+   "animation/thief/attackinfo/attack_on_warp"
+  ],
+  "int_data": [
+   50000,
+   50000,
+   0,
+   500,
+   600,
+   1073,
+   1,
+   150,
+   100,
+   200,
+   500
+  ],
+  "modules": {
+   "counter": [
+    {
+     "head": [
+      1
+     ],
+     "probability": [
+      20
+     ],
+     "attack_index": [
+      3
+     ],
+     "damage_type": [
+      "[all attack]"
+     ]
+    }
+   ],
+   "hold": [
+    {
+     "function_index": [
+      0
+     ],
+     "attack_index": [
+      2
+     ],
+     "offset": [
+      30,
+      1
+     ],
+     "animation_index": [
+      0
+     ],
+     "min_hold": [
+      15
+     ],
+     "max_hold": [
+      20
+     ]
+    }
+   ]
+  },
+  "name": "犬人哈多",
+  "id": 50505
+ }
+}

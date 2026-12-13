@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/followme"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-42,-131],"delay":100,"img":[0,8],"rgba":[255,255,255,0],"fx":2,"interp":1},{"pos":[-42,-131],"delay":100,"img":[0,8],"fx":2,"interp":1},{"pos":[-42,-131],"delay":0,"img":[0,8],"rgba":[255,255,255,0],"fx":2}]}

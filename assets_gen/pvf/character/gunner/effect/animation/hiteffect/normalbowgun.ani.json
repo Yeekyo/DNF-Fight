@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/hiteffect/bowgun1"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-63,-16],"delay":60,"img":[0,0]},{"pos":[-63,-16],"delay":60,"img":[0,1]},{"pos":[-63,-16],"delay":60,"img":[0,2]},{"pos":[-63,-16],"delay":400,"img":[0,3]},{"pos":[-63,-16],"delay":150,"img":[0,3],"interp":1},{"pos":[-63,-16],"delay":0,"img":[0,3],"rgba":[255,255,255,0]}]}

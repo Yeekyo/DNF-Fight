@@ -1,0 +1,8 @@
+{
+  "rounds_to_win": 1,
+  "round_ms": 180000,
+  "intro_ms": 3000,
+  "ko_slow_ms": 1200,
+  "round_end_ms": 2500,
+  "practice_round_ms": 0
+}

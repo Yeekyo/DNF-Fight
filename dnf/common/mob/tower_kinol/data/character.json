@@ -1,0 +1,161 @@
+{
+ "id": "common/mob/tower_kinol",
+ "name": "落雷凯诺",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/goblin/animation_lightningkinol/stay"
+  ],
+  "move": [
+   "animation/goblin/animation_lightningkinol/move"
+  ],
+  "sit": [
+   "animation/goblin/animation_lightningkinol/sit"
+  ],
+  "damage_1": [
+   "animation/goblin/animation_lightningkinol/damage1"
+  ],
+  "damage_2": [
+   "animation/goblin/animation_lightningkinol/damage2"
+  ],
+  "down": [
+   "animation/goblin/animation_lightningkinol/down"
+  ],
+  "overturn": [
+   "animation/goblin/animation_lightningkinol/overturn"
+  ],
+  "attack": [
+   "animation/goblin/animation_lightningkinol/attack1",
+   "animation/goblin/animation_lightningkinol/seriallightning",
+   "animation/goblin/animation_lightningkinol/aroundlightning"
+  ]
+ },
+ "attack_info": [
+  "animation/goblin/attackinfo/lightningkinol",
+  null,
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/goblin/tower_kinol.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 200,
+   "EQUIPMENT_PHYSICAL_ATTACK": 110,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 110,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[human]",
+   "[goblin]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   11,
+   15
+  ],
+  "move_speed": [
+   800,
+   800
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   940,
+   1030
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 450,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   4,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   3
+  ],
+  "attack_info": [
+   "animation/goblin/attackinfo/lightningkinol",
+   null,
+   null
+  ],
+  "int_data": [
+   50,
+   50,
+   5,
+   7,
+   11,
+   15,
+   50
+  ],
+  "name": "落雷凯诺",
+  "id": 55022
+ }
+}

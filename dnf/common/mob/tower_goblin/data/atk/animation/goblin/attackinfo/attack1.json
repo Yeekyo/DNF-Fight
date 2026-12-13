@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":300,"hit_wav":"STAFF_HIT","direction":"down","hit_info":"blow","no_blood":[200,1.0],"src":"monster/goblin/attackinfo/attack1.atk"}

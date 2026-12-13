@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"light","reaction":"down","push_aside":0,"lift_up":300,"hit_wav":"LASER_HIT_02","hit_info":"blow","no_blood":[20,1.0],"src":"passiveobject/character/gunner/attackinfo/grenadelight.atk"}

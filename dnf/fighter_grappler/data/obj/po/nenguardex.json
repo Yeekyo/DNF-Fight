@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/nenguardex.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/nenguard"],"etc motion":["po/animation/nenguardex/nenguardfloorex","po/animation/nenguardeffect"],"/etc motion":[]},"attack_info":["po/attackinfo/nenguard"],"name":"nen guard ex"}

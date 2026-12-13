@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/buff"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-30,-30],"delay":100,"img":[0,1],"rate":[0.699999988079071,0.699999988079071],"fx":2,"interp":1},{"pos":[-30,-30],"delay":80,"img":[0,1],"fx":2,"interp":1}]}

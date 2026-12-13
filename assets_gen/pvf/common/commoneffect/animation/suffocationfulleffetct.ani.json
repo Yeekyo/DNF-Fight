@@ -1,0 +1,1 @@
+{"images":["common/etc/suffocate_gage"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":300,"img":[0,16],"rgba":[255,255,255,200],"interp":1},{"pos":[0,0],"delay":600,"img":[0,16],"rgba":[255,255,255,50],"interp":1},{"pos":[0,0],"delay":50,"img":[0,16],"rgba":[255,255,255,0],"interp":1},{"pos":[0,0],"delay":50,"img":[0,16],"rgba":[255,255,255,0]}]}

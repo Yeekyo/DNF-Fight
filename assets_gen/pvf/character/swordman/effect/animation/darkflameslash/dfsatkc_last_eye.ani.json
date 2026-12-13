@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/kalla/dfs_02"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-145,-159],"delay":60,"img":[0,0],"dt":0,"fx":2},{"pos":[-139,-159],"delay":60,"img":[0,1],"dt":0,"rot":0.09000000357627869,"fx":2},{"pos":[-138,-159],"delay":60,"img":[0,2],"dt":0,"rot":0.10000000149011612,"fx":2},{"pos":[0,0],"delay":60}]}

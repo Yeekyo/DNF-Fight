@@ -1,0 +1,1 @@
+{"unknown":{"[damage]":[0]},"ignore_defense":true,"attack_enemy":1,"attack_friend":1,"element":"none","reaction":"none","direction":"horizon","hit_wav":"FLICK_HIT","hit_info":"etc","no_blood":[0,1.0],"critical_hit":-1000,"src":"character/mage/attackinfo/whiptocharacter.atk"}

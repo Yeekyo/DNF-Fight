@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/judgement/circle_inner"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-199,-199],"delay":360,"img":[0,1],"rate":[1.7999999523162842,1.7999999523162842],"rgba":[0,0,0,255],"interp":1},{"pos":[-199,-199],"delay":0,"img":[0,1],"rate":[2.0,2.0],"rgba":[0,0,0,0]}]}

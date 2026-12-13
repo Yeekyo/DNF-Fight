@@ -1,0 +1,1 @@
+{"src":"monster/bantu/bfanimation/damage.ani","loop":0,"frames":[{"delay":80,"pos":[-239,-301],"dmg":[[-21,-10,-5,44,20,106]],"img":["monster/bantu/bantufighter",21]},{"delay":10000,"pos":[-239,-301],"dmg":[[-21,-10,-5,44,20,106]],"img":["monster/bantu/bantufighter",22]}],"total_ms":10080}

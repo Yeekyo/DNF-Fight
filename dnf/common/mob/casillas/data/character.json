@@ -1,0 +1,179 @@
+{
+ "id": "common/mob/casillas",
+ "name": "征服者凯西利亚斯",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/casillas/animation/stay"
+  ],
+  "move": [
+   "animation/casillas/animation/move"
+  ],
+  "damage_1": [],
+  "damage_2": [],
+  "down": [],
+  "overturn": [
+   "animation/casillas/animation/overturn"
+  ],
+  "attack": [
+   "animation/casillas/animation/attack1",
+   "animation/casillas/animation/attack2",
+   "animation/casillas/animation/attack3"
+  ],
+  "etc": [
+   "animation/casillas/animation/quake",
+   "animation/casillas/animation/disappearfront",
+   "animation/casillas/animation/disappearback",
+   "animation/casillas/animation/appearfront",
+   "animation/casillas/animation/appearback",
+   "animation/casillas/animation/moveslashready",
+   "animation/casillas/animation/moveslashmove",
+   "animation/casillas/animation/moveslashafter"
+  ]
+ },
+ "attack_info": [
+  "animation/casillas/attackinfo/attack1",
+  "animation/casillas/attackinfo/attack2",
+  "animation/casillas/attackinfo/attack3"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/casillas/casillas.mob",
+  "name": "征服者凯西利亚斯",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 400,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 200,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-tough]",
+   "[fixture]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "level": [
+   19,
+   29
+  ],
+  "move_speed": [
+   1200,
+   1200
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "cast_speed": [
+   700,
+   700
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   90000,
+   90000
+  ],
+  "targeting_time_term": [
+   -1
+  ],
+  "sight": 1500,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_kind": [
+   [
+    100.0,
+    1.0,
+    100.0,
+    1,
+    260,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    100.0,
+    1.0,
+    100.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    40,
+    0,
+    40,
+    0
+   ],
+   [
+    100.0,
+    1.0,
+    100.0,
+    1,
+    350,
+    100,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   100,
+   100
+  ],
+  "die_effect": [
+   1,
+   0,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   202
+  ],
+  "attack_info": [
+   "animation/casillas/attackinfo/attack1",
+   "animation/casillas/attackinfo/attack2",
+   "animation/casillas/attackinfo/attack3"
+  ],
+  "etc_attack_info": [
+   "animation/casillas/attackinfo/quake",
+   "animation/casillas/attackinfo/moveslash",
+   "animation/casillas/attackinfo/moveslashafter"
+  ],
+  "int_data": [
+   400,
+   5
+  ],
+  "id": 60024
+ }
+}

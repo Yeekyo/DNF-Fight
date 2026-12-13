@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/new_superarmor/new_superarmor_barrier_small"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-168,-225],"delay":200,"img":[0,0],"fx":2},{"pos":[-168,-225],"delay":200,"img":[0,1],"rgba":[255,255,255,150],"fx":2},{"pos":[-168,-225],"delay":200,"img":[0,2],"rgba":[255,255,255,100],"fx":2}]}

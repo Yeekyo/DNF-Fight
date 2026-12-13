@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/deflectwall/wall3.ani","loop":1,"frames":[{"delay":270,"pos":[-238,-353],"fx":2,"img":["character/priest/effect/deflectwall/wall-dodge",0]},{"delay":270,"pos":[-238,-353],"rgba":[255,255,255,180],"fx":2,"img":["character/priest/effect/deflectwall/wall-dodge",0]}],"total_ms":540}

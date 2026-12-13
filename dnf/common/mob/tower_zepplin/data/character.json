@@ -1,0 +1,121 @@
+{
+ "id": "common/mob/tower_zepplin",
+ "name": "多尼尔",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/zepplin/zepplinani/stay"
+  ],
+  "move": [
+   "animation/zepplin/zepplinani/move"
+  ],
+  "sit": [
+   "animation/zepplin/zepplinani/stay"
+  ],
+  "damage_1": [
+   "animation/zepplin/zepplinani/damage1"
+  ],
+  "damage_2": [
+   "animation/zepplin/zepplinani/damage2"
+  ],
+  "attack": [
+   null
+  ],
+  "etc": [
+   null,
+   null,
+   null,
+   null,
+   "animation/zepplin/zepplinani/readytopress",
+   "animation/zepplin/zepplinani/press",
+   "animation/zepplin/commonani/crashunder",
+   "animation/zepplin/commonani/crashover"
+  ]
+ },
+ "attack_info": [
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/zepplin/tower_zepplin.mob",
+  "width": [
+   40,
+   10
+  ],
+  "floating_height": 170,
+  "ability": {
+   "HP MAX": 150,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 80,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 80
+  },
+  "category": [
+   "[machine]",
+   "[fort armor]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   33,
+   36
+  ],
+  "move_speed": [
+   400,
+   400
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "cast_speed": [
+   910,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   200000,
+   200000
+  ],
+  "warlike": 80,
+  "attack_delay": 2000,
+  "sight": 400,
+  "attack_kind": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    200,
+    0,
+    30,
+    0,
+    40,
+    0,
+    40,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   71
+  ],
+  "attack_info": [
+   null
+  ],
+  "etc_attack_info": [
+   "animation/zepplin/attackinfo/zeppress"
+  ],
+  "int_data": 2000,
+  "name": "多尼尔",
+  "id": 55007
+ }
+}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/halloweenbuster.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/halloweenbuster1"],"etc motion":["po/animation/halloweenbuster2","po/animation/halloweenbuster3"],"/etc motion":[]},"attack_info":["po/attackinfo/halloweenbuster"],"name":"杰克降临"}

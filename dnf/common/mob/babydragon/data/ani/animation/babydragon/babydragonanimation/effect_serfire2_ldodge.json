@@ -1,0 +1,1 @@
+{"src":"monster/babydragon/babydragonanimation/effect_serfire2_ldodge.ani","loop":0,"frames":[{"delay":80,"pos":[-206,-252],"sound":"FREET_FIREBALL_02","fx":2,"img":["monster/babydragon/serfire2_d",0]},{"delay":80,"pos":[-206,-252],"fx":2,"img":["monster/babydragon/serfire2_d",1]},{"delay":80,"pos":[-206,-252],"fx":2,"img":["monster/babydragon/serfire2_d",2]}],"total_ms":240}

@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/fusioncraft/tool1"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-248,-378],"delay":120,"img":[0,0]},{"pos":[-248,-378],"delay":120,"img":[0,1],"sound":"R_FCRAFT_HAMMER"},{"pos":[-248,-378],"delay":120,"img":[0,2]}]}

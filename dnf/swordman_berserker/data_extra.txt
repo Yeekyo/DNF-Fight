@@ -1,0 +1,9 @@
+# 生成器名字匹配漏掉的 pvf 文件（剑魂）
+# 地裂·波动剑 的剑气（普通波动）
+passiveobject/character/swordman/normalwave.obj
+# 裂波斩 最后一击（obj 的 etc attack info）
+passiveobject/character/swordman/attackinfo/vaneslashfinal.atk
+# 钝器精通冲击波（钝器跳攻 / 后跳斩 / 破军升龙击，swordman_weaponmaster.gd blunt_wave）
+passiveobject/character/swordman/bluntmasterysub.obj
+# 魔狱血刹：最后爆炸（hellbenterfinish.obj 的 etc attack info）
+passiveobject/character/swordman/attackinfo/hellbenterfinishfinal.atk

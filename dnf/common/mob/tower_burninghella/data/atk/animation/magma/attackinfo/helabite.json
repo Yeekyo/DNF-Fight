@@ -1,0 +1,1 @@
+{"damage_bonus":-50,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"fire","reaction":"damage","push_aside":0,"lift_up":0,"direction":"down","hit_info":"blow","blood":[50,1.0],"bleeding":[20,0,5000,260],"src":"monster/magma/attackinfo/helabite.atk"}

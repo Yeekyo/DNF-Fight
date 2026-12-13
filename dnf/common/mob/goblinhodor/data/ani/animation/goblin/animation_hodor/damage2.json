@@ -1,0 +1,1 @@
+{"src":"monster/goblin/animation_hodor/damage2.ani","loop":0,"frames":[{"delay":10000,"pos":[-91,-152],"dmg":[[-30,-5,17,31,10,51],[-12,-3,0,23,6,20]],"img":["monster/goblin/body9",6]}],"total_ms":10000}

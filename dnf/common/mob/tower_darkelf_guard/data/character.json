@@ -1,0 +1,189 @@
+{
+ "id": "common/mob/tower_darkelf_guard",
+ "name": "暗精灵护卫",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/darkelf/animation_darkelf_guard/stay"
+  ],
+  "move": [
+   "animation/darkelf/animation_darkelf_guard/move"
+  ],
+  "damage_1": [
+   "animation/darkelf/animation_darkelf_guard/damage1"
+  ],
+  "damage_2": [
+   "animation/darkelf/animation_darkelf_guard/damage2"
+  ],
+  "down": [
+   "animation/darkelf/animation_darkelf_guard/down"
+  ],
+  "overturn": [
+   "animation/darkelf/animation_darkelf_guard/overturn"
+  ],
+  "attack": [
+   "animation/darkelf/animation_darkelf_guard/attack_throw",
+   "animation/darkelf/animation_darkelf_guard/attack1"
+  ]
+ },
+ "attack_info": [
+  "animation/darkelf/attackinfo/darkelf_throw",
+  "animation/darkelf/attackinfo/attack"
+ ],
+ "base": {
+  "width": [
+   100,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/darkelf/tower_darkelf_guard.mob",
+  "width": [
+   100,
+   20
+  ],
+  "ability": {
+   "HP MAX": 130,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   50,
+   56
+  ],
+  "move_speed": [
+   800,
+   800
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "cast_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   75000,
+   75000
+  ],
+  "sight": 500,
+  "attack_delay": 1500,
+  "warlike": 70,
+  "attack_kind": [
+   [
+    20.0,
+    0.0,
+    1.0,
+    1,
+    250,
+    120,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    1.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   5,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   192
+  ],
+  "attack_info": [
+   "animation/darkelf/attackinfo/darkelf_throw",
+   "animation/darkelf/attackinfo/attack"
+  ],
+  "int_data": [
+   30539,
+   6,
+   80
+  ],
+  "modules": {
+   "throw": [
+    {
+     "attack_index": [
+      0
+     ],
+     "passive_object_number": [
+      1
+     ],
+     "passive_object_filename": [
+      "../DarkElf/Particle/Arrow.ptl"
+     ],
+     "object_type": [
+      1
+     ],
+     "passive_object_index": [
+      30539
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      6
+     ],
+     "passive_object_start_x_cood": [
+      0
+     ],
+     "passive_object_start_y_cood": [
+      0
+     ],
+     "passive_object_start_z_cood": [
+      80
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      "R_JACO_BOW"
+     ],
+     "obj": "ext/passiveobject/monster/darkelf/arrow",
+     "move": [
+      {
+       "src": "monster/darkelf/particle/arrow.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 500.0
+       },
+       "life_ms": 1000.0,
+       "landing": "vanish"
+      }
+     ]
+    }
+   ]
+  },
+  "name": "暗精灵护卫",
+  "id": 55013
+ }
+}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/trap/animation/motorfangemdestroy03.ani","loop":1,"frames":[{"delay":660,"pos":[-14,-14],"img":["map/breakableobject/skycastle/motorfandestroy",2]},{"delay":0,"pos":[-14,-14],"rot":6.248279094696045,"img":["map/breakableobject/skycastle/motorfandestroy",2]}],"total_ms":660}

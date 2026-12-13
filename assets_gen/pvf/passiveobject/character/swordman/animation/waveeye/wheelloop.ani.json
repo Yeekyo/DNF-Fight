@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/waveeye/chakra"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-112,-112],"delay":500,"img":[0,5],"atk":[[-75,-30,-75,150,60,150]],"fx":2,"interp":1},{"pos":[-112,-112],"delay":0,"img":[0,5],"rot":-6.280044078826904,"fx":2}]}

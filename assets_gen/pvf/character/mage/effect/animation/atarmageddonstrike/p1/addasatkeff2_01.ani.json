@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atarmagaddonstrike/armagaddonstrike_attackd"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-119,-136],"delay":800,"img":[0,0],"rate":[-4.5,4.5],"fx":2,"interp":1},{"pos":[-119,-115],"delay":80,"img":[0,0],"dt":0,"rate":[-4.5,4.5],"fx":2}]}

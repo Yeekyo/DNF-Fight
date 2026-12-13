@@ -1,0 +1,3 @@
+# 生成器名字匹配漏掉的 pvf 文件（柔道家）
+# 末日风暴最后一击冲击波（typhoonsub.obj 的 [etc attack info]）
+passiveobject/character/fighter/attackinfo/typhoonsubfinish.atk

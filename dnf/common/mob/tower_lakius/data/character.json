@@ -1,0 +1,195 @@
+{
+ "id": "common/mob/tower_lakius",
+ "name": "鲁卡斯",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/draconian/dlani/stay"
+  ],
+  "move": [
+   "animation/draconian/dlani/movefoward"
+  ],
+  "sit": [
+   "animation/draconian/dlani/sit"
+  ],
+  "damage_1": [
+   "animation/draconian/dlani/damage1"
+  ],
+  "damage_2": [
+   "animation/draconian/dlani/damage2"
+  ],
+  "down": [
+   "animation/draconian/dlani/down"
+  ],
+  "overturn": [
+   "animation/draconian/dlani/overturn"
+  ],
+  "attack": [
+   "animation/draconian/dlani/attack",
+   "animation/draconian/dlani/attackheart",
+   "animation/draconian/dlani/attacklong",
+   "animation/draconian/dlani/attackspark",
+   "animation/draconian/dlani/summoncage"
+  ],
+  "etc": [
+   "animation/draconian/dlani/moveback",
+   "animation/draconian/dlani/guard",
+   "animation/draconian/passiveobject/shield",
+   "animation/draconian/passiveobject/spark",
+   "animation/draconian/dlani/ef_attackheart1",
+   "animation/draconian/dlani/ef_attackheart2"
+  ]
+ },
+ "attack_info": [
+  "animation/draconian/dlattackinfo/attack",
+  "animation/draconian/dlattackinfo/attackheart",
+  "animation/draconian/dlattackinfo/attacklong",
+  "animation/draconian/dlattackinfo/attackspark",
+  "animation/draconian/dlattackinfo/summoncage"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/draconian/tower_lakius.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 230,
+   "EQUIPMENT_PHYSICAL_ATTACK": 120,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 120,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   24,
+   25
+  ],
+  "move_speed": [
+   1100,
+   1100
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   910,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   60000,
+   60000
+  ],
+  "sight": 500,
+  "targeting_time_term": [
+   500
+  ],
+  "warlike": 90,
+  "attack_delay": 2000,
+  "attack_kind": [
+   [
+    70.0,
+    0.0,
+    1.0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    15.0,
+    0.0,
+    0.0,
+    1,
+    110,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    70.0,
+    0.0,
+    1.0,
+    1,
+    110,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    200,
+    0,
+    200,
+    0,
+    100,
+    0,
+    100,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   23,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   45
+  ],
+  "attack_info": [
+   "animation/draconian/dlattackinfo/attack",
+   "animation/draconian/dlattackinfo/attackheart",
+   "animation/draconian/dlattackinfo/attacklong",
+   "animation/draconian/dlattackinfo/attackspark",
+   "animation/draconian/dlattackinfo/summoncage"
+  ],
+  "name": "鲁卡斯",
+  "id": 55023
+ }
+}

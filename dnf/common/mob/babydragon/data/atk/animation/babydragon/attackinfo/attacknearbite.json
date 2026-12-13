@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"fire","reaction":"damage","push_aside":200,"lift_up":200,"hit_wav":"R_CLAWC_HIT","direction":"horizon","hit_info":"blow","no_blood":[50,1.0],"src":"monster/babydragon/attackinfo/attacknearbite.atk"}

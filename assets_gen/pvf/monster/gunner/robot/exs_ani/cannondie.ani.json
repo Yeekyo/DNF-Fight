@@ -1,0 +1,1 @@
+{"images":["monster/gunner/exs/exs_cannon"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-289,-366],"delay":400,"img":[0,0],"rot":0.785398006439209,"fx":5,"interp":1},{"pos":[-289,-366],"delay":0,"img":[0,0],"rot":0.785398006439209,"rgba":[255,255,255,0],"fx":5}]}

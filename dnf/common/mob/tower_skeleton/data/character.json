@@ -1,0 +1,173 @@
+{
+ "id": "common/mob/tower_skeleton",
+ "name": "墓地骷髅",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/skeleton/animation_skeleton/stay"
+  ],
+  "move": [
+   "animation/skeleton/animation_skeleton/move"
+  ],
+  "sit": [
+   "animation/skeleton/animation_skeleton/sit"
+  ],
+  "damage_1": [
+   "animation/skeleton/animation_skeleton/damage1"
+  ],
+  "damage_2": [
+   "animation/skeleton/animation_skeleton/damage2"
+  ],
+  "down": [
+   "animation/skeleton/animation_skeleton/down"
+  ],
+  "overturn": [
+   "animation/skeleton/animation_skeleton/overturn"
+  ],
+  "jump": [
+   "animation/skeleton/animation_skeleton/jump"
+  ],
+  "jumpattack": [
+   "animation/skeleton/animation_skeleton/jumpattack"
+  ],
+  "attack": [
+   "animation/skeleton/animation_skeleton/attackup",
+   "animation/skeleton/animation_skeleton/pierce",
+   "animation/skeleton/animation_skeleton/jumpattack"
+  ]
+ },
+ "attack_info": [
+  "animation/skeleton/attackinfo/attackup",
+  "animation/skeleton/attackinfo/pierce",
+  "animation/skeleton/attackinfo/jumpattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/skeleton/tower_skeleton.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 130,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[undead]",
+   "[melee combat]",
+   "[close-passive]"
+  ],
+  "level": [
+   1,
+   6
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   800,
+   800
+  ],
+  "jump_power": [
+   350,
+   350
+  ],
+  "jump_speed": [
+   80,
+   80
+  ],
+  "weight": [
+   50000,
+   50000
+  ],
+  "sight": 350,
+  "targeting_nearest": 1,
+  "warlike": 70,
+  "attack_delay": 2000,
+  "attack_kind": [
+   [
+    80,
+    5.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    70,
+    5.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    60,
+    5.0,
+    0.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   28,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   123
+  ],
+  "attack_info": [
+   "animation/skeleton/attackinfo/attackup",
+   "animation/skeleton/attackinfo/pierce",
+   "animation/skeleton/attackinfo/jumpattack"
+  ],
+  "jumpattack_info": [
+   "animation/skeleton/attackinfo/jumpattack"
+  ],
+  "int_data": [
+   1500,
+   1800,
+   400
+  ],
+  "name": "墓地骷髅",
+  "id": 55004
+ }
+}

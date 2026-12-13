@@ -1,0 +1,1 @@
+{"images":["character/priest/equipment/avatar/skin/pr_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-221,-312],"delay":270,"img":[0,42],"dmg":[[-43,-7,-11,43,14,118]],"dt":1},{"pos":[-221,-312],"delay":70,"img":[0,42],"dmg":[[-43,-7,-11,43,14,118]],"dt":1},{"pos":[-221,-312],"delay":70,"img":[0,43],"dmg":[[-43,-7,-11,58,14,100]],"dt":1,"flag":1}]}

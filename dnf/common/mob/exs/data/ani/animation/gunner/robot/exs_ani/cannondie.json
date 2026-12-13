@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/exs_ani/cannondie.ani","loop":0,"frames":[{"delay":400,"pos":[-289,-366],"rot":0.785398006439209,"fx":5,"img":["monster/gunner/exs/exs_cannon",0]},{"delay":0,"pos":[-289,-366],"rot":0.785398006439209,"rgba":[255,255,255,0],"fx":5,"img":["monster/gunner/exs/exs_cannon",0]}],"total_ms":400}

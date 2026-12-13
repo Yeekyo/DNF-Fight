@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/tombstoneex/stoneendupnormal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":100},{"pos":[-26,-127],"delay":50,"img":[0,0]},{"pos":[-26,-127],"delay":150,"img":[0,1],"flag":2},{"pos":[-26,-127],"delay":50,"img":[0,2]},{"pos":[-26,-141],"delay":150,"img":[0,3],"flag":4}]}

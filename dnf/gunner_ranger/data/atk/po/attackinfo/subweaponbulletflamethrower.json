@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"element":"fire","reaction":"damage","direction":"horizon","burn":null,"no_blood":[10,0.1],"hit_wav":"SIZZLE_HIT","src":"passiveobject/character/gunner/attackinfo/subweaponbulletflamethrower.atk"}

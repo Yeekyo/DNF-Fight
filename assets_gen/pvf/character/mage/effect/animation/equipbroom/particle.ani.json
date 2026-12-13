@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/equipbroom/skill_magician_bloom"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-15,-15],"delay":400,"img":[0,0],"fx":2,"interp":1},{"pos":[-15,-15],"delay":0,"img":[0,0],"rate":[0.20000000298023224,0.20000000298023224],"rot":3.141590118408203,"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/strongestlowkick/inbig"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-126,-120],"delay":80,"img":[0,0],"rate":[-1.0,1.0],"fx":2},{"pos":[-126,-120],"delay":80,"img":[0,1],"rate":[-1.0,1.0],"fx":2},{"pos":[-126,-120],"delay":80,"img":[0,2],"rate":[-1.0,1.0],"fx":2},{"pos":[-126,-120],"delay":0,"rate":[-1.0,1.0],"fx":2}]}

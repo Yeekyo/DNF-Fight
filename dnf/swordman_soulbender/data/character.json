@@ -1,0 +1,748 @@
+{
+ "id": "swordman_soulbender",
+ "name": "鬼泣",
+ "job": "swordman",
+ "grow": 2,
+ "growtype_names": [
+  "鬼剑士",
+  "剑魂",
+  "鬼泣",
+  "狂战士",
+  "阿修罗",
+  "征服者"
+ ],
+ "chr": "character/swordman/swordman.chr",
+ "base": {
+  "width": [
+   40,
+   10
+  ],
+  "HP MAX": 20.0,
+  "MP MAX": 25.0,
+  "physical attack": 1.5,
+  "physical defense": 1.5,
+  "magical attack": 1.5,
+  "magical defense": 1.5,
+  "dark resistance": 5.0,
+  "light resistance": -10.0,
+  "inventory limit": 48000.0,
+  "move speed": 850.0,
+  "attack speed": 850.0,
+  "cast speed": 700.0,
+  "hit recovery": 600.0,
+  "jump power": 430.0,
+  "weight": 68000.0,
+  "jump speed": 95
+ },
+ "fair_pvp_stats": {
+  "job": 0,
+  "grow": 2,
+  "HP MAX": 39740,
+  "MP MAX": 28750,
+  "physical attack": 3071,
+  "physical defense": 2971,
+  "magical attack": 3966,
+  "magical defense": 3916,
+  "dark resistance": 230,
+  "light resistance": -170,
+  "water resistance": 30,
+  "fire resistance": 30,
+  "inventory limit": 700000,
+  "MP regen speed": 3525,
+  "move speed": 8700,
+  "attack speed": 8500,
+  "cast speed": 7000,
+  "hit recovery": 6775,
+  "jump power": 4300,
+  "weight": 680000,
+  "jump speed": 950
+ },
+ "motions": {
+  "waiting": [
+   "animation/stay"
+  ],
+  "move": [
+   "animation/move"
+  ],
+  "sit": [
+   "animation/sit"
+  ],
+  "damage_1": [
+   "animation/damage1"
+  ],
+  "damage_2": [
+   "animation/damage2"
+  ],
+  "down": [
+   "animation/down"
+  ],
+  "overturn": [
+   "animation/overturn"
+  ],
+  "jump": [
+   "animation/jump"
+  ],
+  "jumpattack": [
+   "animation/jumpattack"
+  ],
+  "rest": [
+   "animation/rest"
+  ],
+  "throw_1-1": [
+   "animation/throw1"
+  ],
+  "throw_1-2": [
+   "animation/throw2"
+  ],
+  "throw_2-1": [
+   "animation/summon1"
+  ],
+  "throw_2-2": [
+   "animation/summon2"
+  ],
+  "dash": [
+   "animation/dash"
+  ],
+  "dashattack": [
+   "animation/dashattack"
+  ],
+  "getitem": [
+   "animation/getitem"
+  ],
+  "buff": [
+   "animation/summon2"
+  ],
+  "simple_rest": [
+   "animation/simple_rest"
+  ],
+  "simple_move": [
+   "animation/simple_move"
+  ],
+  "back": [
+   "animation/attack3"
+  ],
+  "attack": [
+   "animation/attack1",
+   "animation/attack2",
+   "animation/attack3"
+  ],
+  "ghost": [
+   "animation/ghost",
+   "animation/ghost_dodge"
+  ]
+ },
+ "attack_info": {
+  "jumpattack": [
+   "attackinfo/jumpattack"
+  ],
+  "dashattack": [
+   "attackinfo/dashattack"
+  ],
+  "attack": [
+   "attackinfo/attack1",
+   "attackinfo/attack2",
+   "attackinfo/attack3"
+  ]
+ },
+ "etc_motion": [
+  "animation/guard",
+  "animation/hardattack",
+  "animation/hitback",
+  "animation/tripleslash1",
+  "animation/tripleslash2",
+  "animation/tripleslash3",
+  "animation/tripleslash4",
+  "animation/tripleslash5",
+  "animation/momentaryslash",
+  "animation/wave",
+  "animation/grab",
+  "animation/dashattackmultihit",
+  "animation/shockwaveareacast",
+  "animation/shockwaveareasmash",
+  "animation/vaneslashtry",
+  "animation/vaneslash",
+  "animation/upperslashafter",
+  "animation/hardattackchargeafter",
+  "animation/ghoststepslashready",
+  "animation/ghoststepslashmove",
+  "animation/standalonewaveready",
+  "animation/standalonewavebasic",
+  "animation/standalonewavestrong",
+  "animation/jumpattackmultislash1",
+  "animation/jumpattackmultislash2",
+  "animation/gorecross",
+  "animation/hopsmashready",
+  "animation/hopsmash",
+  "animation/weaponcomboshort1",
+  "animation/weaponcomboshort2",
+  "animation/weaponcomboshort3",
+  "animation/weaponcomboblade1",
+  "animation/weaponcomboblade2",
+  "animation/weaponcomboblade3",
+  "animation/weaponcomboblade4",
+  "animation/weaponcomboblunt1",
+  "animation/weaponcomboblunt2",
+  "animation/weaponcomboblunt3",
+  "animation/weaponcomboheavy1",
+  "animation/weaponcomboheavy2",
+  "animation/weaponcombolight1",
+  "animation/weaponcombolight2",
+  "animation/weaponcombolight3",
+  "animation/chargecrashdash",
+  "animation/chargecrashupper",
+  "animation/chargecrashfinish",
+  "animation/reflectguard",
+  "animation/rapidmoveslashready1",
+  "animation/rapidmoveslashready2",
+  "animation/rapidmoveslashmove1",
+  "animation/rapidmoveslashmove2",
+  "animation/illusionslash1",
+  "animation/illusionslash2",
+  "animation/illusionslash3",
+  "animation/illusionslash4",
+  "animation/illusionslashfinal",
+  "animation/wavespinareabomb",
+  "animation/frenzy1",
+  "animation/frenzy2",
+  "animation/frenzy3",
+  "animation/frenzy4",
+  "animation/moonlightslash1",
+  "animation/moonlightslash2",
+  "animation/bloodyraveinhale",
+  "animation/bloodyraveslash",
+  "animation/moonlightslashfull",
+  "animation/outragebreakready",
+  "animation/outragebreakslash",
+  "animation/kallaland",
+  "animation/kallaair",
+  "animation/kallafinishready",
+  "animation/kallafinish1",
+  "animation/kallafinish2",
+  "animation/kallafinish3",
+  "animation/hellbenterfinish",
+  "animation/hundredswordready",
+  "animation/hundredswordmoveready1",
+  "animation/hundredswordmoveready2",
+  "animation/hundredswordmoveready3",
+  "animation/hundredswordmoveready4",
+  "animation/hundredswordmoveready5",
+  "animation/hundredswordmoveslash1",
+  "animation/hundredswordmoveslash2",
+  "animation/hundredswordmoveslash3",
+  "animation/hundredswordmoveslash4",
+  "animation/hundredswordmoveslash5",
+  "animation/hundredswordfinish",
+  "animation/blachecast",
+  "animation/blachesmash",
+  "animation/waveeyecast",
+  "animation/waveeyestart",
+  "animation/waveeyeattack1",
+  "animation/waveeyeattack2",
+  "animation/waveeyeattack3",
+  "animation/waveeyeclaw",
+  "animation/waveeyewing",
+  "animation/waveeyespear",
+  "animation/tombstoneex",
+  "animation/momentaryslashex",
+  "animation/chargecrashexshoulder",
+  "animation/chargecrashexpick",
+  "animation/chargecrashexupper",
+  "animation/bloodswordmake",
+  "animation/bloodswordcharge",
+  "animation/flowmindstart",
+  "animation/flowmindstay",
+  "animation/flowmindone",
+  "animation/flowmindoneadd",
+  "animation/flowmindtwojump",
+  "animation/flowmindtwolanding",
+  "animation/flowmindtwoattack1",
+  "animation/flowmindtwoattack2",
+  "animation/flowmindthreeready",
+  "animation/flowmindthreeattack",
+  "animation/staysacrifice",
+  "animation/spiritattack1",
+  "animation/spiritattack2",
+  "animation/spiritattack3",
+  "animation/spiritattack4",
+  "animation/spiritdashattack",
+  "animation/ghostsidewind",
+  "animation/triplestab"
+ ],
+ "etc_attack_info": [
+  "attackinfo/hardattack",
+  "attackinfo/hitback",
+  "attackinfo/tripleslash1",
+  "attackinfo/tripleslash2",
+  "attackinfo/tripleslash3",
+  "attackinfo/tripleslash4",
+  "attackinfo/tripleslash5",
+  "attackinfo/tripleslash3down",
+  "attackinfo/momentaryslash",
+  "attackinfo/giveblood",
+  "attackinfo/ashenfork",
+  "attackinfo/upperslash",
+  "attackinfo/grab",
+  "attackinfo/grabblastblood",
+  "attackinfo/dashattackmultihit",
+  "attackinfo/shockwavearea",
+  "attackinfo/vaneslashtry",
+  "attackinfo/vaneslashupper",
+  "attackinfo/vaneslashsmash",
+  "attackinfo/upperslashafter",
+  "attackinfo/hardattackchargeafter",
+  "attackinfo/ghoststepslash",
+  "attackinfo/standalonewave",
+  "attackinfo/gorecross1",
+  "attackinfo/gorecross2",
+  "attackinfo/hopsmash",
+  "attackinfo/hopsmashfinal",
+  "attackinfo/weaponcomboshort1",
+  "attackinfo/weaponcomboshort2",
+  "attackinfo/weaponcomboshort3",
+  "attackinfo/weaponcomboblade1",
+  "attackinfo/weaponcomboblade2",
+  "attackinfo/weaponcomboblade3",
+  "attackinfo/weaponcomboblade4",
+  "attackinfo/weaponcomboblunt1",
+  "attackinfo/weaponcomboblunt2",
+  "attackinfo/weaponcomboblunt3",
+  "attackinfo/weaponcomboheavy1",
+  "attackinfo/weaponcomboheavy2",
+  "attackinfo/weaponcombolight1",
+  "attackinfo/weaponcombolight2",
+  "attackinfo/weaponcombolight3",
+  "attackinfo/chargecrashdash",
+  "attackinfo/chargecrashupper",
+  "attackinfo/chargecrashfinish",
+  "attackinfo/rapidmoveslash1",
+  "attackinfo/rapidmoveslash2",
+  "attackinfo/illusionslashupper",
+  "attackinfo/illusionslashsmash",
+  "attackinfo/frenzy1",
+  "attackinfo/frenzy2",
+  "attackinfo/frenzy3",
+  "attackinfo/frenzy4",
+  "attackinfo/bloodyrave",
+  "attackinfo/moonlightslash1",
+  "attackinfo/moonlightslash2",
+  "attackinfo/moonlightslashfull",
+  "attackinfo/outragebreak",
+  "attackinfo/kallafinish1",
+  "attackinfo/kallafinish2",
+  "attackinfo/kallafinish3",
+  "attackinfo/hellbenterfinish",
+  "attackinfo/hundredswordfinish",
+  "attackinfo/waveeyeattack1",
+  "attackinfo/waveeyeattack2",
+  "attackinfo/waveeyeattack3",
+  "attackinfo/waveeyewing",
+  "attackinfo/momentaryslashex",
+  "attackinfo/chargecrashexshoulder",
+  "attackinfo/chargecrashexpick",
+  "attackinfo/chargecrashexupper",
+  "attackinfo/grabblastbloodex",
+  "attackinfo/bloodsword",
+  "attackinfo/flowmindone",
+  "attackinfo/flowmindoneadd",
+  "attackinfo/flowmindtwoattack1",
+  "attackinfo/flowmindtwoattack2",
+  "attackinfo/flowmindtwoattack3",
+  "attackinfo/flowmindthreeattack",
+  "attackinfo/spiritattack1",
+  "attackinfo/spiritattack2",
+  "attackinfo/spiritattack3",
+  "attackinfo/spiritattack4",
+  "attackinfo/spiritdashattack",
+  "attackinfo/ghostsidewind",
+  "attackinfo/triplestab",
+  "attackinfo/triplestabfinish"
+ ],
+ "skills": [
+  {
+   "id": 1,
+   "key": "guard",
+   "level": 5,
+   "name": "格挡"
+  },
+  {
+   "id": 5,
+   "key": "hardattack",
+   "level": 25,
+   "name": "鬼斩"
+  },
+  {
+   "id": 6,
+   "key": "hardattackcharge",
+   "level": 19,
+   "name": "噬灵鬼斩"
+  },
+  {
+   "id": 8,
+   "key": "tripleslash",
+   "level": 10,
+   "name": "三段斩"
+  },
+  {
+   "id": 11,
+   "key": "dashattackmultihit",
+   "level": 10,
+   "name": "连突刺"
+  },
+  {
+   "id": 12,
+   "key": "shortswordmastery",
+   "level": 10,
+   "name": "短剑精通"
+  },
+  {
+   "id": 13,
+   "key": "blademastery",
+   "level": 10,
+   "name": "太刀精通"
+  },
+  {
+   "id": 14,
+   "key": "heavyswordmastery",
+   "level": 10,
+   "name": "巨剑精通"
+  },
+  {
+   "id": 15,
+   "key": "bluntmastery",
+   "level": 10,
+   "name": "钝器精通"
+  },
+  {
+   "id": 16,
+   "key": "ashenfork",
+   "level": 30,
+   "name": "银光落刃"
+  },
+  {
+   "id": 17,
+   "key": "jumpattackmulti",
+   "level": 1,
+   "name": "空中连斩"
+  },
+  {
+   "id": 18,
+   "key": "ghoststep",
+   "level": 11,
+   "name": "鬼影步"
+  },
+  {
+   "id": 20,
+   "key": "normalwave",
+   "level": 25,
+   "name": "地裂 · 波动剑"
+  },
+  {
+   "id": 25,
+   "key": "khazan",
+   "level": 8,
+   "name": "刀魂之卡赞"
+  },
+  {
+   "id": 29,
+   "key": "darkfriendship",
+   "level": 1,
+   "name": "暗之亲和"
+  },
+  {
+   "id": 35,
+   "key": "ghostpowerup",
+   "level": 1,
+   "name": "封印解除"
+  },
+  {
+   "id": 36,
+   "key": "saya",
+   "level": 25,
+   "name": "鬼神·冰霜萨亚"
+  },
+  {
+   "id": 41,
+   "key": "bremen",
+   "level": 8,
+   "name": "鬼神·侵蚀普戾蒙"
+  },
+  {
+   "id": 44,
+   "key": "tombstonerain",
+   "level": 6,
+   "name": "死亡墓碑"
+  },
+  {
+   "id": 46,
+   "key": "upperslash",
+   "level": 10,
+   "name": "上挑"
+  },
+  {
+   "id": 58,
+   "key": "vaneslash",
+   "level": 10,
+   "name": "裂波斩"
+  },
+  {
+   "id": 60,
+   "key": "ghoststepslash",
+   "level": 13,
+   "name": "鬼影闪"
+  },
+  {
+   "id": 64,
+   "key": "gorecross",
+   "level": 25,
+   "name": "十字斩"
+  },
+  {
+   "id": 65,
+   "key": "hopsmash",
+   "level": 6,
+   "name": "崩山击"
+  },
+  {
+   "id": 77,
+   "key": "moonlightslash",
+   "level": 20,
+   "name": "月光斩"
+  },
+  {
+   "id": 80,
+   "key": "moonlightslashfull",
+   "level": 1,
+   "name": "满月斩"
+  },
+  {
+   "id": 84,
+   "key": "keiga",
+   "level": 10,
+   "name": "鬼神·残影凯贾"
+  },
+  {
+   "id": 87,
+   "key": "blache",
+   "level": 1,
+   "name": "第七鬼神之怖拉修"
+  },
+  {
+   "id": 89,
+   "key": "darkaura",
+   "level": 1,
+   "name": "恐惧光环"
+  },
+  {
+   "id": 93,
+   "key": "armormasteryclothsb",
+   "level": 1,
+   "name": "鬼泣：布甲专精"
+  },
+  {
+   "id": 169,
+   "key": "backstep",
+   "level": 1,
+   "name": "后跳"
+  },
+  {
+   "id": 173,
+   "key": "armormasteryheavy",
+   "level": 1,
+   "name": "剑士 : 重甲精通"
+  },
+  {
+   "id": 174,
+   "key": "basicattackup",
+   "level": 80,
+   "name": "基础精通"
+  },
+  {
+   "id": 175,
+   "key": "jumppowerup",
+   "level": 6,
+   "name": "跃翔"
+  },
+  {
+   "id": 187,
+   "key": "armormasterycloth",
+   "level": 1,
+   "name": "剑士 : 布甲精通"
+  },
+  {
+   "id": 190,
+   "key": "quickstanding",
+   "level": 1,
+   "name": "受身蹲伏"
+  },
+  {
+   "id": 195,
+   "key": "basichpmaxup",
+   "level": 14,
+   "name": "生命之源"
+  }
+ ],
+ "static_skills": [
+  195,
+  14
+ ],
+ "appearance": [
+  {
+   "img": "character/swordman/equipment/weapon/katana/katana0000b",
+   "z": 650,
+   "part": "weapon"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/skin/sm_body0000",
+   "z": 1000,
+   "part": "skin"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/shoes/sm_shoes0000b",
+   "z": 1200,
+   "part": "shoes"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/pants/sm_pants0000b",
+   "z": 1300,
+   "part": "pants"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/shoes/sm_shoes0000a",
+   "z": 1400,
+   "part": "shoes"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/pants/sm_pants0000a",
+   "z": 1500,
+   "part": "pants"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/coat/sm_coat0000a",
+   "z": 1800,
+   "part": "coat"
+  },
+  {
+   "img": "character/swordman/equipment/avatar/hair/sm_hair0000a",
+   "z": 2000,
+   "part": "hair"
+  },
+  {
+   "img": "character/swordman/equipment/weapon/katana/katana0000c",
+   "z": 2790,
+   "part": "weapon"
+  }
+ ],
+ "weapons": {
+  "sswd": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 90.0,
+    "push": 1.0,
+    "unknown": [
+     0.0,
+     0.0
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    1.15,
+    1.05
+   ],
+   "speed": [
+    0,
+    20
+   ]
+  },
+  "katana": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 70.0,
+    "push": 0.86,
+    "unknown": [
+     -0.1,
+     0.0
+    ]
+   },
+   "skill": [
+    0.95,
+    0.95,
+    1.05,
+    1.0
+   ],
+   "speed": [
+    80,
+    40
+   ]
+  },
+  "club": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 100.0,
+    "push": 1.2,
+    "unknown": [
+     0.1,
+     -0.95
+    ]
+   },
+   "skill": [
+    1.1,
+    1.05,
+    0.95,
+    1.0
+   ],
+   "speed": [
+    -30,
+    0
+   ]
+  },
+  "lswd": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 120.0,
+    "push": 1.4,
+    "unknown": [
+     0.2,
+     0.0
+    ]
+   },
+   "skill": [
+    1.2,
+    1.1,
+    0.9,
+    1.0
+   ],
+   "speed": [
+    -90,
+    -20
+   ]
+  },
+  "beamswd": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 60.0,
+    "push": 0.85,
+    "unknown": [
+     -0.15,
+     0.0
+    ]
+   },
+   "skill": [
+    0.9,
+    0.9,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    100,
+    0
+   ]
+  }
+ },
+ "default_weapon": "katana"
+}

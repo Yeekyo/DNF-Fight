@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"light","reaction":"damage","push_aside":50,"lift_up":0,"hit_wav":"THUNDER_STRIKE","direction":"horizon","hit_info":"blow","no_blood":[100,1.0],"src":"passiveobject/character/mage/attackinfo/thunderstrike.atk"}

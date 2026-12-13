@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/swordofmind/sword"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-251,-346],"delay":60,"img":[0,0],"fx":2},{"pos":[-251,-346],"delay":60,"img":[0,1],"fx":2},{"pos":[-251,-346],"delay":60,"img":[0,1],"dt":0,"rgba":[255,255,255,76],"fx":2},{"pos":[171,51],"delay":60}]}

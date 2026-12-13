@@ -1,0 +1,1 @@
+{"src":"monster/casillas/animation/disappearback.ani","loop":0,"frames":[{"delay":120,"pos":[-220,-294],"img":["monster/casillas/body/casillas",21]},{"delay":40,"pos":[-270,-294],"img":["monster/casillas/body/nanmu_body_none",2]},{"delay":40,"pos":[-295,-294],"img":["monster/casillas/body/nanmu_body_none",3]}],"total_ms":200}

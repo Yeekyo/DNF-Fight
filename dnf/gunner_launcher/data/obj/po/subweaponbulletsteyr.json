@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/subweaponbulletsteyr.obj","raw":{},"name":"狙击枪的子弹","width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/subweaponbulletsteyr"],"etc motion":["po/animation/subweaponbulletsteyrhit"],"/etc motion":[]},"attack_info":["po/attackinfo/subweaponbulletsteyr"]}

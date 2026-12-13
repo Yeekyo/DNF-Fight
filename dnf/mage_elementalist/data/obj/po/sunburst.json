@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/sunburst.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/sunburst"]},"attack_info":["po/attackinfo/sunburst"],"name":"雷旋"}

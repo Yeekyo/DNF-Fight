@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/ghost.ani","loop":1,"frames":[{"delay":160,"pos":[-248,-380],"img":["character/fighter/effect/ghost",0]},{"delay":160,"pos":[-248,-380],"img":["character/fighter/effect/ghost",2]},{"delay":160,"pos":[-248,-380],"img":["character/fighter/effect/ghost",4]},{"delay":160,"pos":[-248,-380],"img":["character/fighter/effect/ghost",6]}],"total_ms":640}

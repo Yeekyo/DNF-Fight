@@ -1,0 +1,744 @@
+{
+ "id": "priest_infighter",
+ "name": "蓝拳圣使",
+ "job": "priest",
+ "grow": 2,
+ "growtype_names": [
+  "圣职者",
+  "圣骑士",
+  "蓝拳圣使",
+  "驱魔师",
+  "复仇者",
+  "金刚力士"
+ ],
+ "chr": "character/priest/priest.chr",
+ "base": {
+  "width": [
+   40,
+   10
+  ],
+  "HP MAX": 20.0,
+  "MP MAX": 30.0,
+  "physical attack": 1.5,
+  "physical defense": 1.5,
+  "magical attack": 1.5,
+  "magical defense": 1.5,
+  "inventory limit": 48000.0,
+  "move speed": 780.0,
+  "attack speed": 950.0,
+  "cast speed": 1000.0,
+  "hit recovery": 500.0,
+  "jump power": 500.0,
+  "weight": 78000.0,
+  "jump speed": 100
+ },
+ "fair_pvp_stats": {
+  "job": 4,
+  "grow": 2,
+  "HP MAX": 46271,
+  "MP MAX": 22300,
+  "physical attack": 3928,
+  "physical defense": 3741,
+  "magical attack": 3113,
+  "magical defense": 3168,
+  "dark resistance": 30,
+  "light resistance": 30,
+  "water resistance": 30,
+  "fire resistance": 30,
+  "inventory limit": 800000,
+  "MP regen speed": 2225,
+  "move speed": 8000,
+  "attack speed": 9500,
+  "cast speed": 10000,
+  "hit recovery": 6210,
+  "jump power": 5000,
+  "weight": 780000,
+  "jump speed": 1000
+ },
+ "motions": {
+  "waiting": [
+   "animation/stay"
+  ],
+  "move": [
+   "animation/move"
+  ],
+  "sit": [
+   "animation/sit"
+  ],
+  "damage_1": [
+   "animation/damage1"
+  ],
+  "damage_2": [
+   "animation/damage2"
+  ],
+  "down": [
+   "animation/down"
+  ],
+  "overturn": [
+   "animation/overturn"
+  ],
+  "jump": [
+   "animation/jump"
+  ],
+  "jumpattack": [
+   "animation/jumpattack"
+  ],
+  "rest": [
+   "animation/rest"
+  ],
+  "throw_1-1": [
+   "animation/throw1"
+  ],
+  "throw_1-2": [
+   "animation/throw2"
+  ],
+  "throw_2-1": [
+   "animation/pray1"
+  ],
+  "throw_2-2": [
+   "animation/pray2"
+  ],
+  "throw_3-1": [
+   "animation/deliver1"
+  ],
+  "throw_3-2": [
+   "animation/deliver2"
+  ],
+  "throw_4-1": [
+   "animation/blast1"
+  ],
+  "throw_4-2": [
+   "animation/blast2"
+  ],
+  "dash": [
+   "animation/dash"
+  ],
+  "dashattack": [
+   "animation/dashattack"
+  ],
+  "getitem": [
+   "animation/getitem"
+  ],
+  "buff": [
+   "animation/buff"
+  ],
+  "simple_rest": [
+   "animation/simple_rest"
+  ],
+  "simple_move": [
+   "animation/simple_move"
+  ],
+  "back": [
+   "animation/duckingstraight"
+  ],
+  "attack": [
+   "animation/attack1",
+   "animation/attack2",
+   "animation/attack3",
+   "animation/attack4"
+  ],
+  "ghost": [
+   "animation/ghost",
+   "animation/ghost_dodge"
+  ]
+ },
+ "attack_info": {
+  "jumpattack": [
+   "attackinfo/jumpattack"
+  ],
+  "dashattack": [
+   "attackinfo/dashattack"
+  ],
+  "attack": [
+   "attackinfo/attack1",
+   "attackinfo/attack2",
+   "attackinfo/attack3",
+   "attackinfo/attack4"
+  ]
+ },
+ "etc_motion": [
+  "animation/jumppunch",
+  "animation/antiairupper",
+  "animation/ducking",
+  "animation/sway",
+  "animation/giantswingready",
+  "animation/giantswing",
+  "animation/giantswingfinal",
+  "animation/smashertrygrab",
+  "animation/smashersuccessgrab",
+  "animation/smasherdash",
+  "animation/duckingbodyblow",
+  "animation/quakearea",
+  "animation/willdriver",
+  "animation/willdriversecond",
+  "animation/luckystraight",
+  "animation/duckingstraight",
+  "animation/secondupper",
+  "animation/duckingupper",
+  "animation/holycounterpray",
+  "animation/holycounterbodyblow",
+  "animation/gorgeouscombination",
+  "animation/choppinghammer",
+  "animation/hurricaneofjudgement",
+  "animation/hurricaneofjudgement2",
+  "animation/homerungrab",
+  "animation/homeruncharge",
+  "animation/homerunsmash",
+  "animation/bladeofpurewhite",
+  "animation/hurricanerollhook",
+  "animation/hurricanerollupper",
+  "animation/repeatedsmashstart",
+  "animation/repeatedsmash",
+  "animation/repeatedsmashfinal",
+  "animation/throwweaponready",
+  "animation/throwweaponswing",
+  "animation/throwweaponthrow",
+  "animation/deflectwall",
+  "animation/spearofvictoryready",
+  "animation/spearofvictorythrow",
+  "animation/hammerofcontrition",
+  "animation/heavenlycombination",
+  "animation/divinecrush",
+  "animation/infighterattack12",
+  "animation/infighterattack3",
+  "animation/infighterattack4",
+  "animation/infighterattack5",
+  "animation/exorcistattack1",
+  "animation/exorcistattack2",
+  "animation/exorcistattack3",
+  "animation/sidewind",
+  "animation/sidewindsecond",
+  "animation/machinegunjab",
+  "animation/machinegunjabfinish",
+  "animation/machinegunjabappend",
+  "animation/throwtalisman1",
+  "animation/throwtalisman2",
+  "animation/apocalypse",
+  "animation/galesmash1",
+  "animation/galesmash2",
+  "animation/atomicsmash",
+  "animation/bigbangpunchready",
+  "animation/bigbangpunch1",
+  "animation/bigbangpunch2",
+  "animation/bigbangpunch3",
+  "animation/bigbangpunch4",
+  "animation/healwindcast",
+  "animation/healwindblast",
+  "animation/bluedragon1",
+  "animation/bluedragon2",
+  "animation/bluedragon3",
+  "animation/cuttingdarknesscharge",
+  "animation/cuttingdarknesssmash",
+  "animation/cuttingdarknessfullsmash",
+  "animation/machinegunjabexleft",
+  "animation/machinegunjabexright",
+  "animation/machinegunjabexfinish",
+  "animation/heavenlycombinationex",
+  "animation/repeatedsmashexfinish",
+  "animation/groundcrash",
+  "animation/spincutter1",
+  "animation/spincutter2",
+  "animation/spincutter3",
+  "animation/fastmove1",
+  "animation/fastmove2",
+  "animation/fastmove3",
+  "animation/fastmove4",
+  "animation/awakening1",
+  "animation/awakening2",
+  "animation/awakening3",
+  "animation/hedgehog",
+  "animation/ripper",
+  "animation/earthquake",
+  "animation/highspeedslashready",
+  "animation/highspeedslashattack1",
+  "animation/highspeedslashattack2",
+  "animation/highspeedslashattack3",
+  "animation/highspeedslashattack4",
+  "animation/highspeedslashlast",
+  "animation/avengerattack1",
+  "animation/avengerattack2",
+  "animation/avengerattack3",
+  "animation/avengerattack4_scythe",
+  "animation/avengerattack4_rosary",
+  "animation/powerofdarknessstart",
+  "animation/powerofdarknessstay",
+  "animation/powerofdarknessend",
+  "animation/awakeningturnoff2",
+  "animation/pandemoniumstart",
+  "animation/pandemoniumend",
+  "animation/disaster1",
+  "animation/disaster2",
+  "animation/disaster3",
+  "animation/disaster4",
+  "animation/disaster5"
+ ],
+ "etc_attack_info": [
+  "attackinfo/jumppunch",
+  "attackinfo/dashattacksmash",
+  "attackinfo/antiairupper",
+  "attackinfo/giantswing",
+  "attackinfo/giantswingfinal",
+  "attackinfo/smashertry",
+  "attackinfo/smasherdash",
+  "attackinfo/smasherthrow",
+  "attackinfo/quakearea",
+  "attackinfo/luckystraight",
+  "attackinfo/secondupper",
+  "attackinfo/duckingstraight",
+  "attackinfo/duckingbodyblow",
+  "attackinfo/duckingupper",
+  "attackinfo/holycounter",
+  "attackinfo/gorgeouscombination1",
+  "attackinfo/gorgeouscombination2",
+  "attackinfo/gorgeouscombination3",
+  "attackinfo/choppinghammer",
+  "attackinfo/hurricaneofjudgement",
+  "attackinfo/homerungrab",
+  "attackinfo/homerunhit",
+  "attackinfo/homerunsmash",
+  "attackinfo/bladeofpurewhite",
+  "attackinfo/hurricanerollhook",
+  "attackinfo/hurricanerollupper",
+  "attackinfo/repeatedsmash",
+  "attackinfo/repeatedsmashfinal",
+  "attackinfo/throwweapon",
+  "attackinfo/hammerofcontrition",
+  "attackinfo/heavenlycombination1",
+  "attackinfo/heavenlycombination2",
+  "attackinfo/heavenlycombination3",
+  "attackinfo/divinecrush",
+  "attackinfo/infighterattack1",
+  "attackinfo/infighterattack2",
+  "attackinfo/infighterattack3",
+  "attackinfo/infighterattack4",
+  "attackinfo/infighterattack5",
+  "attackinfo/exorcistattack1",
+  "attackinfo/exorcistattack2",
+  "attackinfo/exorcistattack3",
+  "attackinfo/sidewind",
+  "attackinfo/sidewindsecond",
+  "attackinfo/machinegunjab",
+  "attackinfo/machinegunjabfinish",
+  "attackinfo/machinegunjabappend",
+  "attackinfo/throwtalisman1",
+  "attackinfo/throwtalisman2",
+  "attackinfo/galesmash1",
+  "attackinfo/galesmash2",
+  "attackinfo/atomicsmashswing",
+  "attackinfo/atomicsmashsmash",
+  "attackinfo/bigbangpunchready",
+  "attackinfo/bigbangpunch1",
+  "attackinfo/bigbangpunch2",
+  "attackinfo/bigbangpunch3",
+  "attackinfo/bigbangpunch4",
+  "attackinfo/bluedragon",
+  "attackinfo/cuttingdarkness",
+  "attackinfo/machinegunjabex",
+  "attackinfo/machinegunjabexfinish",
+  "attackinfo/heavenlycombination2ex",
+  "attackinfo/heavenlycombination3ex",
+  "attackinfo/heavenlycombination4ex",
+  "attackinfo/heavenlycombination5ex",
+  "attackinfo/repeatedsmashexlift",
+  "attackinfo/repeatedsmashexfinal",
+  "attackinfo/groundcrash1",
+  "attackinfo/groundcrash2",
+  "attackinfo/spincutter",
+  "attackinfo/fastmove",
+  "attackinfo/hedgehog",
+  "attackinfo/ripper",
+  "attackinfo/excution1",
+  "attackinfo/excution2",
+  "attackinfo/excution3",
+  "attackinfo/excution4",
+  "attackinfo/excution5",
+  "attackinfo/excution6",
+  "attackinfo/awakeningattack1",
+  "attackinfo/awakeningattack2",
+  "attackinfo/awakeningattack3",
+  "attackinfo/awakeningattack4",
+  "attackinfo/awakeningdashattack",
+  "attackinfo/ripperexplosion",
+  "attackinfo/highspeedslash",
+  "attackinfo/avengerattack1",
+  "attackinfo/avengerattack2",
+  "attackinfo/avengerattack3",
+  "attackinfo/avengerattack4",
+  "attackinfo/highspeedslashlast",
+  "attackinfo/powerofdarkness",
+  "attackinfo/avengerattack3_2",
+  "attackinfo/avengerattack4_2",
+  "attackinfo/disasterex",
+  "attackinfo/pandemoniumex",
+  "attackinfo/pandemoniumexawakening"
+ ],
+ "skills": [
+  {
+   "id": 1,
+   "key": "antiairupper",
+   "level": 1,
+   "name": "空斩打"
+  },
+  {
+   "id": 2,
+   "key": "ducking",
+   "level": 1,
+   "name": "俯冲"
+  },
+  {
+   "id": 3,
+   "key": "sway",
+   "level": 1,
+   "name": "摆动"
+  },
+  {
+   "id": 7,
+   "key": "striking",
+   "level": 10,
+   "name": "武器祝福"
+  },
+  {
+   "id": 8,
+   "key": "smasher",
+   "level": 10,
+   "name": "虎袭"
+  },
+  {
+   "id": 11,
+   "key": "quakearea",
+   "level": 1,
+   "name": "落凤锤"
+  },
+  {
+   "id": 13,
+   "key": "willdriver",
+   "level": 4,
+   "name": "意念驱动"
+  },
+  {
+   "id": 14,
+   "key": "technicalmastery",
+   "level": 10,
+   "name": "技巧精通"
+  },
+  {
+   "id": 16,
+   "key": "corkscrewmastery",
+   "level": 10,
+   "name": "拳技精通"
+  },
+  {
+   "id": 29,
+   "key": "extendedpunch",
+   "level": 1,
+   "name": "拳气"
+  },
+  {
+   "id": 30,
+   "key": "holycounter",
+   "level": 8,
+   "name": "神圣反击"
+  },
+  {
+   "id": 31,
+   "key": "gorgeouscombination",
+   "level": 25,
+   "name": "圣拳连击"
+  },
+  {
+   "id": 33,
+   "key": "choppinghammer",
+   "level": 20,
+   "name": "破碎之捶"
+  },
+  {
+   "id": 35,
+   "key": "shadowboxer",
+   "level": 15,
+   "name": "幻影化身"
+  },
+  {
+   "id": 36,
+   "key": "doubleshadowboxer",
+   "level": 1,
+   "name": "双重幻影"
+  },
+  {
+   "id": 42,
+   "key": "quickparry",
+   "level": 10,
+   "name": "急速闪避"
+  },
+  {
+   "id": 56,
+   "key": "duckingstraight",
+   "level": 25,
+   "name": "俯冲直拳"
+  },
+  {
+   "id": 57,
+   "key": "duckingbodyblow",
+   "level": 31,
+   "name": "俯冲腹拳"
+  },
+  {
+   "id": 58,
+   "key": "duckingupper",
+   "level": 25,
+   "name": "俯冲翔拳"
+  },
+  {
+   "id": 61,
+   "key": "luckystraight",
+   "level": 20,
+   "name": "直拳冲击"
+  },
+  {
+   "id": 63,
+   "key": "secondupper",
+   "level": 20,
+   "name": "勾拳追击"
+  },
+  {
+   "id": 64,
+   "key": "grasphandofanger",
+   "level": 1,
+   "name": "恶魔之手"
+  },
+  {
+   "id": 76,
+   "key": "divinecrush",
+   "level": 10,
+   "name": "圣拳捶击"
+  },
+  {
+   "id": 77,
+   "key": "sidewind",
+   "level": 15,
+   "name": "瞬拳"
+  },
+  {
+   "id": 78,
+   "key": "machinegunjab",
+   "level": 15,
+   "name": "刺拳猛击"
+  },
+  {
+   "id": 87,
+   "key": "dryout",
+   "level": 1,
+   "name": "极限燃烧"
+  },
+  {
+   "id": 90,
+   "key": "bigbangpunch",
+   "level": 1,
+   "name": "泯灭神击"
+  },
+  {
+   "id": 91,
+   "key": "armormasterylightif",
+   "level": 1,
+   "name": "蓝拳圣使的轻甲精通"
+  },
+  {
+   "id": 169,
+   "key": "backstep",
+   "level": 1,
+   "name": "后跳"
+  },
+  {
+   "id": 174,
+   "key": "basicattackup",
+   "level": 80,
+   "name": "基础精通"
+  },
+  {
+   "id": 175,
+   "key": "jumppowerup",
+   "level": 6,
+   "name": "跃翔"
+  },
+  {
+   "id": 190,
+   "key": "quickstanding",
+   "level": 1,
+   "name": "受身蹲伏"
+  },
+  {
+   "id": 195,
+   "key": "basichpmaxup",
+   "level": 14,
+   "name": "生命之源"
+  }
+ ],
+ "static_skills": [
+  195,
+  14
+ ],
+ "appearance": [
+  {
+   "img": "character/priest/equipment/weapon/cross/pr_cross0000d",
+   "z": 200,
+   "part": "weapon"
+  },
+  {
+   "img": "character/priest/equipment/avatar/skin/pr_body0000",
+   "z": 1000,
+   "part": "skin"
+  },
+  {
+   "img": "character/priest/equipment/avatar/shoes/pr_shoes0000b",
+   "z": 1200,
+   "part": "shoes"
+  },
+  {
+   "img": "character/priest/equipment/avatar/pants/pr_pants0000b",
+   "z": 1300,
+   "part": "pants"
+  },
+  {
+   "img": "character/priest/equipment/avatar/shoes/pr_shoes0000a",
+   "z": 1400,
+   "part": "shoes"
+  },
+  {
+   "img": "character/priest/equipment/avatar/pants/pr_pants0000a",
+   "z": 1500,
+   "part": "pants"
+  },
+  {
+   "img": "character/priest/equipment/avatar/coat/pr_coat0000a",
+   "z": 1800,
+   "part": "coat"
+  },
+  {
+   "img": "character/priest/equipment/avatar/hair/pr_hair0000a",
+   "z": 2000,
+   "part": "hair"
+  },
+  {
+   "img": "character/priest/equipment/avatar/coat/pr_coat0000c",
+   "z": 2300,
+   "part": "coat"
+  },
+  {
+   "img": "character/priest/equipment/weapon/cross/pr_cross0000c",
+   "z": 2790,
+   "part": "weapon"
+  }
+ ],
+ "weapons": {
+  "cross": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 90.0,
+    "push": 1.0,
+    "unknown": [
+     0.0,
+     -0.05
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    0.95,
+    0.95
+   ],
+   "speed": [
+    0,
+    20
+   ]
+  },
+  "rosary": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 90.0,
+    "push": 0.95,
+    "unknown": [
+     -0.1,
+     0.15
+    ]
+   },
+   "skill": [
+    0.9,
+    0.95,
+    1.15,
+    1.05
+   ],
+   "speed": [
+    -50,
+    50
+   ]
+  },
+  "totem": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 100.0,
+    "push": 1.1,
+    "unknown": [
+     0.5,
+     -0.1
+    ]
+   },
+   "skill": [
+    1.05,
+    1.0,
+    0.9,
+    0.95
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "scythe": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 60.0,
+    "push": 0.9,
+    "unknown": [
+     -0.05,
+     0.0
+    ]
+   },
+   "skill": [
+    0.95,
+    0.95,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    80,
+    0
+   ]
+  },
+  "axe": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 120.0,
+    "push": 1.4,
+    "unknown": [
+     0.2,
+     -0.15
+    ]
+   },
+   "skill": [
+    1.2,
+    1.1,
+    0.85,
+    0.9
+   ],
+   "speed": [
+    -80,
+    0
+   ]
+  }
+ },
+ "default_weapon": "cross"
+}

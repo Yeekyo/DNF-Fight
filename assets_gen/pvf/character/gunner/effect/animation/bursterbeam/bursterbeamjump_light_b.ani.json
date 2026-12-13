@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/bursterbeam/bursterbeam_04_atk"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-954,-405],"delay":80,"img":[0,11],"rate":[3.0,3.0],"fx":2,"interp":1},{"pos":[-957,-405],"delay":80,"img":[0,11],"dt":0,"rate":[4.0,4.0],"fx":2},{"pos":[-957,-405],"delay":80,"img":[0,11],"dt":0,"rate":[4.0,4.0],"fx":2}]}

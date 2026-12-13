@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","lift_up":70,"knock_back":-1,"ignore_weight":1,"direction":"up","hit_info":"blow","no_blood":[0,1.0],"hit_wav":"JACKSPIKE_HIT","src":"character/gunner/attackinfo/multiheadshotexkick.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/flashmineex/waitlight2.ani","loop":1,"frames":[{"delay":125,"pos":[-130,-147],"fx":2,"img":["character/gunner/effect/flashmine/led",0]},{"delay":125,"pos":[-130,-147],"fx":2}],"total_ms":250,"als":[["[use animation]",["MineDodge.ani","up"]],["[add]",[0,10,"up"]]]}

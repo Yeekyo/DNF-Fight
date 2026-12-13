@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/throwsand"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-70,-50],"delay":500,"img":[0,3],"rate":[0.30000001192092896,0.30000001192092896],"interp":1},{"pos":[-70,-50],"delay":200,"img":[0,3],"rate":[1.5,1.2999999523162842],"rot":0.5,"interp":1}]}

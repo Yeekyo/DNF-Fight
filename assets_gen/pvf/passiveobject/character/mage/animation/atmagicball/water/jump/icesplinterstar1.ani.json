@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atelementalchange/water/icesplinterstar"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-5,-5],"delay":500,"img":[0,1],"fx":2,"interp":1},{"pos":[-5,-5],"delay":500,"img":[0,1],"rot":6.0,"rgba":[255,255,255,200],"fx":2,"interp":1}]}

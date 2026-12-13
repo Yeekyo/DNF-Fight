@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/icewave2"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-58,-196],"delay":80,"img":[0,3],"atk":[[-9,-6,0,18,12,41]],"rate":[0.5,0.5]},{"pos":[-58,-196],"delay":50,"img":[0,4],"atk":[[-9,-6,0,18,12,41]],"rate":[0.5,0.5]},{"pos":[-58,-196],"delay":50,"img":[0,5],"rate":[0.5,0.5]},{"pos":[-58,-196],"delay":100,"rate":[0.5,0.5]}]}

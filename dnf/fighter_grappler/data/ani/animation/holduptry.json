@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/holduptry.ani","loop":0,"frames":[{"delay":400,"pos":[-248,-380],"atk":[[-40,-15,1,100,30,52]],"dmg":[[-18,-5,0,44,10,53]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",36]}],"total_ms":400}

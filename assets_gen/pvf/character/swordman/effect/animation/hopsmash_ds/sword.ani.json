@@ -1,0 +1,1 @@
+{"images":["","character/demonicswordsman/effect/hopsmash/b-start","character/demonicswordsman/effect/hopsmash/b-middle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-122,-161],"delay":360,"img":[0,0],"fx":2},{"pos":[-122,-161],"delay":60,"img":[1,1]},{"pos":[67,-159],"delay":60,"img":[2,0]},{"pos":[67,-159],"delay":60,"img":[2,1]}]}

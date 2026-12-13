@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"light","reaction":"down","push_aside":200,"lift_up":200,"hit_wav":"FLAMES_HIT","direction":"horizon","hit_info":"blow","no_blood":[10,1.0],"src":"passiveobject/character/fighter/attackinfo/nenflowerblast.atk"}

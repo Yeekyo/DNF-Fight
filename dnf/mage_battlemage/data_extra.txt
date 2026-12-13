@@ -1,0 +1,43 @@
+# 生成器名字匹配漏掉的 pvf 文件（元素师）
+passiveobject/character/mage/launchjol.obj
+passiveobject/character/mage/launchjolfireexplosion.obj
+passiveobject/character/mage/decoy.obj
+passiveobject/character/mage/provocationdollcreater.obj
+passiveobject/character/mage/shururunoneexplosion.obj
+passiveobject/character/mage/attackinfo/elementalshowerfireexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerwaterexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerlightexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerdarkexp.atk
+passiveobject/character/mage/attackinfo/handstrikehitwall.atk
+passiveobject/character/mage/attackinfo/handstrikehitfloor.atk
+# ---- 战斗法师（细化）：变身贝亚娜的身体动作（单图精灵 supergirl / supergirl_glow），原版由程序在变身期间替换动作
+character/mage/animation/bellatrix/attack1dodge.ani
+character/mage/animation/bellatrix/attack1none.ani
+character/mage/animation/bellatrix/attack2dodge.ani
+character/mage/animation/bellatrix/attack2none.ani
+character/mage/animation/bellatrix/attack3dodge.ani
+character/mage/animation/bellatrix/attack3none.ani
+character/mage/animation/bellatrix/buffdodge.ani
+character/mage/animation/bellatrix/buffnone.ani
+character/mage/animation/bellatrix/changedodge.ani
+character/mage/animation/bellatrix/changenone.ani
+character/mage/animation/bellatrix/dashattackdodge.ani
+character/mage/animation/bellatrix/dashattacknone.ani
+character/mage/animation/bellatrix/jumpattackdodge.ani
+character/mage/animation/bellatrix/jumpattacknone.ani
+character/mage/animation/bellatrix/jumpdodge.ani
+character/mage/animation/bellatrix/jumpnone.ani
+character/mage/animation/bellatrix/movedodge.ani
+character/mage/animation/bellatrix/movenone.ani
+character/mage/animation/bellatrix/sitdodge.ani
+character/mage/animation/bellatrix/sitnone.ani
+character/mage/animation/bellatrix/staydodge.ani
+character/mage/animation/bellatrix/staynone.ani
+character/mage/animation/bellatrix/upperdodge.ani
+character/mage/animation/bellatrix/uppernone.ani
+# 炫纹：5 种属性的炫纹物件（出现 / 环绕 / 消失 / 攻击 / 爆炸动作与攻击信息）
+passiveobject/character/mage/chaserdefault.obj
+passiveobject/character/mage/chaserfire.obj
+passiveobject/character/mage/chaserwater.obj
+passiveobject/character/mage/chaserdark.obj
+passiveobject/character/mage/chaserlight.obj

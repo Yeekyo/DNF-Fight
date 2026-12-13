@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/multiheadshot/multi_headshot_floor"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-159,-159],"delay":300,"img":[0,0],"rate":[1.0,0.30000001192092896],"fx":2,"interp":1},{"pos":[-159,-159],"delay":0,"img":[0,0],"rate":[1.0,0.30000001192092896],"rgba":[255,255,255,0],"fx":2}]}

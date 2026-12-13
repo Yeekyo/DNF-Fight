@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"damage","push_aside":200,"lift_up":100,"hit_wav":"AVG_HIT_2","direction":"horizon","hit_info":"blow","no_blood":[100,3.0],"pvp":{"hit_info":"blow","no_blood":[100,2.0]},"src":"passiveobject/character/priest/attackinfo/devilstrike1.atk"}

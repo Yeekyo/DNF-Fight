@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/launchfrosthead.obj","raw":{},"width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","motions":{"basic motion":["po/animation/launchfrosthead"],"etc motion":["po/animation/launchfrostheadjump"],"/etc motion":[]},"attack_info":["po/attackinfo/launchfrosthead"],"name":"发射型冰霜雪人"}

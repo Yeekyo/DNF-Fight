@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/hurricanesp/boom7"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-200,-299],"delay":600,"img":[0,1],"dt":0,"rate":[1.0,1.2999999523162842],"rot":-0.699999988079071,"fx":2,"interp":1},{"pos":[-200,-299],"delay":80,"img":[0,1],"dt":0,"rate":[1.0,1.2999999523162842],"rot":-0.699999988079071,"rgba":[255,255,255,0],"fx":2}]}

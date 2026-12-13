@@ -1,0 +1,1 @@
+{"damage_bonus":10,"weapon_damage_apply":1,"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","direction":"horizon","hit_wav":"R_CLAWC_HIT","hit_info":"etc","blood":[50,1.0],"src":"monster/darkelf/attackinfo/darkelf_throw.atk"}

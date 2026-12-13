@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"none","reaction":"down","push_aside":0,"lift_up":400,"hit_wav":"FIRE_PILLAR_HIT","hit_info":"blow","no_blood":[20,1.0],"pvp":{"lift_up":350},"src":"passiveobject/character/gunner/attackinfo/grenadenone.atk"}

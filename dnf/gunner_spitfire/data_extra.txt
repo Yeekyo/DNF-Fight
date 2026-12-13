@@ -1,0 +1,24 @@
+# 生成器名字匹配漏掉的 pvf 文件（漫游枪手）
+# 左轮子弹：上射/下射/跳射（basic motion = bulletpistol.ani）；平射用同一个子弹对象、换 attack1/attack2 攻击信息
+passiveobject/character/gunner/upbulletrevolver.obj
+passiveobject/character/gunner/downbulletrevolver.obj
+passiveobject/character/gunner/jumpbulletrevolver.obj
+passiveobject/character/gunner/attackinfo/bulletrevolver.atk
+passiveobject/character/gunner/attackinfo/jumpbulletrevolver.atk
+# 踏射：每发子弹的冲击波（间接伤害）
+passiveobject/character/gunner/treadshootsub.obj
+# G-14 手雷爆炸的攻击信息（grenadenone.obj 的 [etc attack info]）
+passiveobject/character/gunner/attackinfo/grenadenone.atk
+# ---- 弹药专家（细化）：手雷爆炸 / 地雷眩晕的 [etc attack info]、黑玫瑰队员开火光效（[string data]）
+passiveobject/character/gunner/attackinfo/grenadelight.atk
+passiveobject/character/gunner/attackinfo/grenadewater.atk
+passiveobject/character/gunner/attackinfo/flashminestun.atk
+passiveobject/character/gunner/animation/blackroserifleeffect1.ani
+passiveobject/character/gunner/animation/blackroserifleeffect2.ani
+passiveobject/character/gunner/animation/blackroserifleeffect3.ani
+passiveobject/character/gunner/animation/blackroserifleeffect4.ani
+passiveobject/character/gunner/animation/blackroseshotguneffect1.ani
+passiveobject/character/gunner/animation/blackroseshotguneffect2.ani
+passiveobject/character/gunner/animation/blackrosegrenadeeffect1.ani
+passiveobject/character/gunner/animation/blackrosegrenadeeffect2.ani
+passiveobject/character/gunner/animation/blackrosegrenadeeffect3.ani

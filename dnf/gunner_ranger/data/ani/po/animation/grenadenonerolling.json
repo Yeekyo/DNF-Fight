@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/grenadenonerolling.ani","loop":1,"frames":[{"delay":70,"pos":[-8,-10],"img":["character/gunner/effect/grenade/none",1]},{"delay":70,"pos":[-8,-10],"img":["character/gunner/effect/grenade/none",2]},{"delay":70,"pos":[-8,-10],"img":["character/gunner/effect/grenade/none",3]}],"total_ms":210}

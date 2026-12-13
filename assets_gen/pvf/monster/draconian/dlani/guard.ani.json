@@ -1,0 +1,1 @@
+{"images":["monster/draconian/draco_lakius"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-243,-380],"delay":800,"img":[0,23],"dmg":[[-4,-19,-5,94,36,115]]},{"pos":[-243,-380],"delay":200,"img":[0,24],"dmg":[[-12,-19,-2,78,37,108]]}]}

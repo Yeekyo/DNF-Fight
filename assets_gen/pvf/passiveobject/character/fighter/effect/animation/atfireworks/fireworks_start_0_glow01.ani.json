@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/atblackmirror/glow"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-212,-250],"delay":320,"img":[0,0],"dt":0,"rgba":[255,255,255,153],"fx":2,"interp":1},{"pos":[-212,-250],"delay":40,"img":[0,0],"dt":0,"rgba":[70,211,255,0],"fx":2},{"pos":[-36,-158],"delay":80,"rate":[0.5,0.5]},{"pos":[-36,-158],"delay":80,"rate":[0.5,0.5]}]}

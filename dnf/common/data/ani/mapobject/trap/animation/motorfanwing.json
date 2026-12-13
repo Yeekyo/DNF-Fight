@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/trap/animation/motorfanwing.ani","loop":1,"frames":[{"delay":50,"pos":[-99,-329],"fx":2,"img":["map/breakableobject/skycastle/motorfanwing",0]},{"delay":50,"pos":[-99,-329],"fx":2,"img":["map/breakableobject/skycastle/motorfanwing",1]},{"delay":50,"pos":[-99,-329],"fx":2,"img":["map/breakableobject/skycastle/motorfanwing",2]}],"total_ms":150}

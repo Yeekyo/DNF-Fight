@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atdestroyearthskydrop/particle_stone_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-38,-52],"delay":3200,"img":[0,3],"interp":1},{"pos":[-38,-52],"delay":80,"img":[0,3],"rot":6.283185005187988,"interp":1}]}

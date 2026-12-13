@@ -1,0 +1,1 @@
+{"images":["monster/common/monsterdieflash"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-50,-50],"delay":100,"img":[0,0],"rate":[0.5,0.5],"fx":2,"interp":1},{"pos":[-50,-50],"delay":100,"img":[0,0],"rate":[2.0,2.0],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

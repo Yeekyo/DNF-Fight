@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","direction":"lift_up","hit_info":"blow","no_blood":[40,1.0],"hit_wav":"R_GOURD_HIT","hit_direction":"front","src":"character/gunner/attackinfo/airraidex.atk"}

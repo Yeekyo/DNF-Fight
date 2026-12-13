@@ -1,0 +1,12 @@
+# 生成器名字匹配漏掉的 pvf 文件（元素师）
+passiveobject/character/mage/launchjol.obj
+passiveobject/character/mage/launchjolfireexplosion.obj
+passiveobject/character/mage/decoy.obj
+passiveobject/character/mage/provocationdollcreater.obj
+passiveobject/character/mage/shururunoneexplosion.obj
+passiveobject/character/mage/attackinfo/elementalshowerfireexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerwaterexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerlightexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerdarkexp.atk
+passiveobject/character/mage/attackinfo/handstrikehitwall.atk
+passiveobject/character/mage/attackinfo/handstrikehitfloor.atk

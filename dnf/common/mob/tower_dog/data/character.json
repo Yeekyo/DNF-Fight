@@ -1,0 +1,148 @@
+{
+ "id": "common/mob/tower_dog",
+ "name": "摩震的猎犬",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/dog/animation_maddog/stay"
+  ],
+  "move": [
+   "animation/dog/animation_maddog/move"
+  ],
+  "sit": [
+   "animation/dog/animation_maddog/sit"
+  ],
+  "damage_1": [
+   "animation/dog/animation_maddog/damage1"
+  ],
+  "damage_2": [
+   "animation/dog/animation_maddog/damage2"
+  ],
+  "down": [
+   "animation/dog/animation_maddog/down"
+  ],
+  "overturn": [
+   "animation/dog/animation_maddog/overturn"
+  ],
+  "attack": [
+   "animation/dog/animation_maddog/attack",
+   "animation/dog/animation_maddog/bite"
+  ],
+  "etc": [
+   "animation/dog/animation_common/dogslasheffect",
+   "animation/dog/animation_maddog/cry",
+   "animation/dog/animation_maddog/wait",
+   "animation/dog/animation_maddog/jump"
+  ]
+ },
+ "attack_info": [
+  "animation/dog/attackinfo/attack",
+  "animation/dog/attackinfo/bite"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/dog/tower_dog.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 90,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 80,
+   "EQUIPMENT_MAGICAL_ATTACK": 90,
+   "EQUIPMENT_MAGICAL_DEFENSE": 80
+  },
+  "category": [
+   "[beast]",
+   "[melee combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   20,
+   25
+  ],
+  "move_speed": [
+   800,
+   800
+  ],
+  "attack_speed": [
+   800,
+   800
+  ],
+  "cast_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "sight": 500,
+  "targeting_time_term": [
+   0
+  ],
+  "warlike": 100,
+  "attack_delay": 1100,
+  "attack_kind": [
+   [
+    80.0,
+    1.0,
+    1.0,
+    1,
+    90,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ],
+   [
+    0.0,
+    1.0,
+    1.0,
+    1,
+    50,
+    0,
+    100,
+    0,
+    7,
+    0,
+    7,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   9,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   166
+  ],
+  "attack_info": [
+   "animation/dog/attackinfo/attack",
+   "animation/dog/attackinfo/bite"
+  ],
+  "int_data": [
+   80,
+   0,
+   1074,
+   10000
+  ],
+  "name": "摩震的猎犬",
+  "id": 55006
+ }
+}

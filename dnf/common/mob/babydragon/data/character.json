@@ -1,0 +1,194 @@
+{
+ "id": "common/mob/babydragon",
+ "name": "弗利特",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/babydragon/babydragonanimation/stay"
+  ],
+  "move": [
+   "animation/babydragon/babydragonanimation/move"
+  ],
+  "damage_1": [
+   "animation/babydragon/babydragonanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/babydragon/babydragonanimation/damage2"
+  ],
+  "down": [
+   "animation/babydragon/babydragonanimation/down"
+  ],
+  "overturn": [
+   "animation/babydragon/babydragonanimation/overturn"
+  ],
+  "attack": [
+   "animation/babydragon/babydragonanimation/attackbite",
+   "animation/babydragon/babydragonanimation/attacknearbite",
+   "animation/babydragon/babydragonanimation/attackfireball",
+   "animation/babydragon/babydragonanimation/attackfirebreath"
+  ],
+  "etc": [
+   "animation/babydragon/babydragonanimation/effect_serfire1_normal",
+   "animation/babydragon/babydragonanimation/effect_serfire1_ldodge",
+   "animation/babydragon/babydragonanimation/effect_serfire2_ldodge"
+  ]
+ },
+ "attack_info": [
+  "animation/babydragon/attackinfo/attackbite",
+  "animation/babydragon/attackinfo/attacknearbite",
+  null,
+  "animation/babydragon/attackinfo/attackfirebreath"
+ ],
+ "base": {
+  "width": [
+   20,
+   5
+  ]
+ },
+ "mob": {
+  "src": "monster/babydragon/babydragon.mob",
+  "width": [
+   20,
+   5
+  ],
+  "floating_height": 15,
+  "ability": {
+   "HP MAX": 90,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[dragon]",
+   "[range combat]",
+   "[close-tough]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   2.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "level": [
+   15,
+   28
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "cast_speed": [
+   400,
+   450
+  ],
+  "hit_recovery": [
+   650,
+   650
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "targeting_time_term": [
+   -1
+  ],
+  "sight": 400,
+  "warlike": 60,
+  "attack_kind": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    60,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    55,
+    400,
+    100,
+    0,
+    0,
+    25,
+    0,
+    25,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    55,
+    400,
+    100,
+    0,
+    0,
+    40,
+    0,
+    40,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   0,
+   100,
+   100,
+   100
+  ],
+  "die_effect": [
+   0,
+   14,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   203
+  ],
+  "attack_info": [
+   "animation/babydragon/attackinfo/attackbite",
+   "animation/babydragon/attackinfo/attacknearbite",
+   null,
+   "animation/babydragon/attackinfo/attackfirebreath"
+  ],
+  "int_data": [
+   1,
+   1,
+   5,
+   10
+  ],
+  "name": "弗利特",
+  "id": 60030
+ }
+}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"reaction":"damage","push_aside":10,"lift_up":0,"knock_back":1,"direction":"down","hit_info":"blow","no_blood":[100,1.0],"hit_wav":"KICK_AX_HIT","src":"character/gunner/attackinfo/hitonsubweapon.atk"}

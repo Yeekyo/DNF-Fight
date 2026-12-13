@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/pray1.ani","loop":0,"frames":[{"delay":80,"pos":[-222,-314],"dmg":[[-24,-7,0,45,14,116]],"img":["character/priest/equipment/avatar/skin/pr_body%04d",138]},{"delay":80,"pos":[-222,-314],"dmg":[[-24,-7,0,45,14,116]],"img":["character/priest/equipment/avatar/skin/pr_body%04d",139]}],"total_ms":160}

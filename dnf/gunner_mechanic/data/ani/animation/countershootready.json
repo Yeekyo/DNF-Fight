@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/countershootready.ani","loop":0,"frames":[{"delay":500,"pos":[-248,-375],"sound":"GN_REVENGER","img":["character/gunner/equipment/avatar/skin/gn_body%04d",186]}],"total_ms":500}

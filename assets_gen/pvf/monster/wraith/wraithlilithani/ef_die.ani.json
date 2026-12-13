@@ -1,0 +1,1 @@
+{"images":["monster/wraith/ef_wraithdie"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-63,-80],"delay":50,"img":[0,0],"rgba":[255,255,255,180]},{"pos":[-83,-81],"delay":50,"img":[0,1],"rgba":[255,255,255,180]},{"pos":[-95,-85],"delay":200,"img":[0,2],"rgba":[255,255,255,180],"interp":1},{"pos":[-95,-85],"delay":0,"img":[0,2],"rgba":[255,255,255,0]}]}

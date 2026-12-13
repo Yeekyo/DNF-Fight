@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/overturn.ani","loop":0,"frames":[{"delay":10000,"pos":[-252,-298],"dmg":[[-17,-5,0,30,10,78]],"rot":3.140022039413452,"img":["character/fighter/equipment/avatar/skin/ft_body%04d",84]}],"total_ms":10000}

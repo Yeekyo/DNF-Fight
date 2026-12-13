@@ -1,0 +1,1 @@
+{"images":["character/mage/equipment/avatar/skin/mg_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-248,-378],"delay":100,"img":[0,144],"dmg":[[-7,-5,0,20,10,84]]},{"pos":[-248,-378],"delay":800,"img":[0,145],"dmg":[[-9,-5,0,21,10,82]]},{"pos":[-248,-378],"delay":500,"img":[0,146],"dmg":[[-9,-5,0,23,10,84]]}]}

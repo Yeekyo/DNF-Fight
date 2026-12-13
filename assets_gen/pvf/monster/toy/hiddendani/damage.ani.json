@@ -1,0 +1,1 @@
+{"images":["monster/toy/hiddentoy/hiddend"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-80,-143],"delay":100,"img":[0,22],"dmg":[[-24,-20,-3,75,40,85]]},{"pos":[-80,-143],"delay":10000,"img":[0,23],"dmg":[[-26,-20,-3,63,40,99]]}]}

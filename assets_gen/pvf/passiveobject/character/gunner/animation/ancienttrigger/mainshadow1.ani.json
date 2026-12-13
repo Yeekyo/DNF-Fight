@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/ancienttrigger/main_shadow_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-130,-86],"delay":60000,"img":[0,0]},{"pos":[-130,-86],"delay":320,"img":[0,0],"interp":1},{"pos":[-130,-86],"delay":0,"img":[0,0],"rgba":[255,255,255,0]}]}

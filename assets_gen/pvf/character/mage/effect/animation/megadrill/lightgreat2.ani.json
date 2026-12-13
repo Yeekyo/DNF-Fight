@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/megadrill/body_light_great"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-192,-265],"delay":400,"img":[0,1],"fx":2,"interp":1},{"pos":[-192,-265],"delay":100,"img":[0,1],"rate":[0.8500000238418579,1.0],"fx":2},{"pos":[-192,-265],"delay":400,"img":[0,1],"rate":[0.8500000238418579,1.0],"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/avatardance/cast05"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-95,-292],"delay":60,"img":[0,0],"sound":"AVATAR_DANCE_SUMMONSPEAR"},{"pos":[-95,-292],"delay":60,"img":[0,1]},{"pos":[-95,-292],"delay":60,"img":[0,2]},{"pos":[-95,-292],"delay":60,"img":[0,3]},{"pos":[-95,-292],"delay":60,"img":[0,4]},{"pos":[1,0],"delay":60}]}

@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atfireworks/01_light"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":640},{"pos":[0,0],"delay":80},{"pos":[0,0],"delay":80},{"pos":[-136,-203],"delay":880,"img":[0,11],"dt":0,"rgba":[255,255,255,0],"fx":2,"interp":1},{"pos":[-136,-203],"delay":80,"img":[0,11],"dt":0,"fx":2}]}

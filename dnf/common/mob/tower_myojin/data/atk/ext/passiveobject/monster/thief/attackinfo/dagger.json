@@ -1,0 +1,1 @@
+{"damage_bonus":-10,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","hit_info":"cut","blood":[30,0.4],"hit_wav":"R_THIEF_THROW_HIT","src":"passiveobject/monster/thief/attackinfo/dagger.atk"}

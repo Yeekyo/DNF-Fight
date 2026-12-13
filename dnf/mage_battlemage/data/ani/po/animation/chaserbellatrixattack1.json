@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/animation/chaserbellatrixattack1.ani","loop":0,"frames":[{"delay":100,"pos":[-286,-92],"rate":[2.0,2.0],"img":["character/mage/effect/dragonspear/chaser_none",5]},{"delay":100,"pos":[-286,-92],"atk":[[-20,-15,-20,40,30,40]],"img":["character/mage/effect/dragonspear/chaser_none",5]}],"total_ms":200}

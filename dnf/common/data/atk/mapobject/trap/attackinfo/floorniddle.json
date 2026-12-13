@@ -1,0 +1,1 @@
+{"unknown":{"[damage]":[200]},"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":50,"lift_up":200,"hit_wav":"THRON_HIT","hit_info":"blow","blood":[0,1.0],"src":"passiveobject/mapobject/trap/attackinfo/floorniddle.atk"}

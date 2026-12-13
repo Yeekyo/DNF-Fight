@@ -1,0 +1,155 @@
+{
+ "id": "common/mob/tower_expensivetoy",
+ "name": "精巧型玩具士兵",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/toy/expensivetoyanimation/stay"
+  ],
+  "move": [
+   "animation/toy/expensivetoyanimation/move"
+  ],
+  "damage_1": [
+   "animation/toy/expensivetoyanimation/damage"
+  ],
+  "damage_2": [
+   "animation/toy/expensivetoyanimation/damage"
+  ],
+  "down": [
+   "animation/toy/expensivetoyanimation/down"
+  ],
+  "overturn": [
+   "animation/toy/expensivetoyanimation/overturn"
+  ],
+  "attack": [
+   "animation/toy/expensivetoyanimation/attack",
+   "animation/toy/expensivetoyanimation/attackup",
+   "animation/toy/expensivetoyanimation/casting"
+  ],
+  "etc": [
+   "animation/toy/expensivetoyanimation/casting"
+  ]
+ },
+ "attack_info": [
+  "animation/toy/attackinfo/punch",
+  "animation/toy/attackinfo/attackup",
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/toy/tower_expensivetoy.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 140
+  },
+  "category": [
+   "[hybrid]",
+   "[machine]",
+   "[melee combat]"
+  ],
+  "level": [
+   55,
+   55
+  ],
+  "move_speed": [
+   800,
+   800
+  ],
+  "attack_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1200,
+   1200
+  ],
+  "weight": [
+   50000,
+   50000
+  ],
+  "targeting_nearest": 1,
+  "sight": 300,
+  "warlike": 100,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    150,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    15.0,
+    0.0,
+    0.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    40,
+    0,
+    40,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   9,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   154
+  ],
+  "attack_info": [
+   "animation/toy/attackinfo/punch",
+   "animation/toy/attackinfo/attackup",
+   null
+  ],
+  "int_data": [
+   500,
+   3,
+   100,
+   300,
+   5000,
+   15,
+   15,
+   15,
+   15,
+   10
+  ],
+  "name": "精巧型玩具士兵",
+  "id": 55005
+ }
+}

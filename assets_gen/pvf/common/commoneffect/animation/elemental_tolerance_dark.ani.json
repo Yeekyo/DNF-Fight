@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/elemental_tolerance"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-50,-40],"delay":300,"img":[0,3],"interp":1},{"pos":[-50,-40],"delay":600,"img":[0,3],"interp":1},{"pos":[-50,-40],"delay":200,"img":[0,3],"rate":[0.20000000298023224,4.0],"interp":1},{"pos":[-50,-40],"delay":0,"img":[0,3],"rate":[0.0,5.0],"interp":1}]}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":300,"lift_up":500,"direction":"lift_up","hit_wav":"DUPPER_HIT","hit_info":"blow","no_blood":[100,1.5],"hit_direction":"front","pvp":{"lift_up":650},"src":"character/priest/attackinfo/hurricanerollupper.atk"}

@@ -1,0 +1,1 @@
+{"images":["common/activestatus/poison1"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-19,-8],"delay":500,"img":[0,4],"rate":[0.699999988079071,0.699999988079071],"interp":1},{"pos":[-19,-8],"delay":1000,"img":[0,4],"interp":1},{"pos":[-19,-8],"delay":1000,"img":[0,4],"interp":1},{"pos":[-19,-8],"delay":0,"img":[0,4],"rgba":[255,255,255,0]}]}

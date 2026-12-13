@@ -1,0 +1,1 @@
+{"images":["character/swordman/equipment/avatar/skin/sm_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-232,-333],"delay":27,"img":[0,113],"dmg":[[-14,-5,-5,43,10,92]],"dt":1,"sound":"GHOSTPIERCE_ATK_02"},{"pos":[-232,-333],"delay":41,"img":[0,239],"dmg":[[-41,-5,-8,57,10,87]],"dt":1},{"pos":[-232,-333],"delay":100,"img":[0,239],"dmg":[[-41,-5,-8,58,10,87]],"dt":1}]}

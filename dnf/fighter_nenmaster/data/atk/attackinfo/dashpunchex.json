@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"down","push_aside":600,"lift_up":250,"direction":"down","knock_back":0,"hit_wav":"DSTRAIGHT_HIT","src":"character/fighter/attackinfo/dashpunchex.atk"}

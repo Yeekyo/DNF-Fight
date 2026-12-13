@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/trysuplex.[pvp].ani","loop":0,"frames":[{"delay":300,"pos":[-248,-380],"atk":[[10,-15,25,56,30,62]],"dmg":[[7,-5,0,22,10,80],[-13,-2,-2,19,8,43]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",108]}],"total_ms":300}

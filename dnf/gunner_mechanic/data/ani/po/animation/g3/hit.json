@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/g3/hit.ani","loop":1,"frames":[{"delay":60,"pos":[-38,-31],"fx":2,"img":["character/gunner/effect/g3/01",0]},{"delay":60,"pos":[-38,-31],"fx":2}],"total_ms":120}

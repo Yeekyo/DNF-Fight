@@ -1,0 +1,179 @@
+{
+ "id": "common/mob/tower_mouseheadsue",
+ "name": "鼠头人西乌",
+ "job": "mob",
+ "motions": {
+  "attack": [
+   "animation/thief/mouseheadsueanimation/attack1",
+   "animation/thief/mouseheadsueanimation/attack2",
+   "animation/thief/mouseheadsueanimation/holdreadymotion",
+   "animation/thief/mouseheadsueanimation/poisonspit"
+  ],
+  "waiting": [
+   "animation/thief/mouseheadsueanimation/stay"
+  ],
+  "move": [
+   "animation/thief/mouseheadsueanimation/move"
+  ],
+  "sit": [
+   "animation/thief/mouseheadsueanimation/sit"
+  ],
+  "damage_1": [
+   "animation/thief/mouseheadsueanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/thief/mouseheadsueanimation/damage2"
+  ],
+  "down": [
+   "animation/thief/mouseheadsueanimation/down"
+  ],
+  "overturn": [
+   "animation/thief/mouseheadsueanimation/overturn"
+  ],
+  "etc": [
+   "animation/thief/mouseheadsueanimation/holdmotion",
+   "animation/thief/mouseheadsueanimation/hold",
+   "animation/thief/mouseheadsueanimation/spitouteffect"
+  ]
+ },
+ "attack_info": [
+  "animation/thief/attackinfo/attack1",
+  "animation/thief/attackinfo/attack2",
+  "animation/thief/attackinfo/hold",
+  "animation/thief/attackinfo/mouseheadpoisonattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/thief/tower_mouseheadsue.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 300,
+   "EQUIPMENT_PHYSICAL_ATTACK": 110,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 120,
+   "EQUIPMENT_MAGICAL_ATTACK": 110,
+   "EQUIPMENT_MAGICAL_DEFENSE": 120
+  },
+  "category": [
+   "[human]",
+   "[range combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   47,
+   55
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   800,
+   800
+  ],
+  "cast_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   600,
+   600
+  ],
+  "weight": [
+   80000,
+   80000
+  ],
+  "sight": 500,
+  "targeting_nearest": 1,
+  "warlike": 90,
+  "attack_delay": 2000,
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    20,
+    0,
+    10,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    10,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    50,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    90.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    0,
+    0,
+    0,
+    15,
+    0,
+    15,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   21,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   186
+  ],
+  "attack_info": [
+   "animation/thief/attackinfo/attack1",
+   "animation/thief/attackinfo/attack2",
+   "animation/thief/attackinfo/hold",
+   "animation/thief/attackinfo/mouseheadpoisonattack"
+  ],
+  "int_data": [
+   5000,
+   5000,
+   10,
+   500
+  ],
+  "name": "鼠头人西乌",
+  "id": 50506
+ }
+}

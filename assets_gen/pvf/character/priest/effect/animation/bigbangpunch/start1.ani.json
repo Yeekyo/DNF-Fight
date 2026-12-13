@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/bigbangpunch/light"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-153,-418],"delay":600,"fx":2},{"pos":[-153,-418],"delay":100,"img":[0,0],"sound":"BIGPUNCH_READY","fx":2},{"pos":[-153,-418],"delay":100,"img":[0,0],"rgba":[255,255,255,128],"fx":2},{"pos":[-153,-418],"delay":100,"img":[0,0],"rgba":[255,255,255,51],"fx":2}]}

@@ -1,0 +1,1 @@
+{"damage_bonus":20,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":200,"bounce":1,"lift_up":200,"hit_wav":"KICK_AX_HIT","direction":"horizon","hit_info":"blow","no_blood":[100,1.5],"unknown":{"[confuse]":[10,0,1000,0]},"src":"monster/crimebuffalo/attackinfo/bodyattack.atk"}

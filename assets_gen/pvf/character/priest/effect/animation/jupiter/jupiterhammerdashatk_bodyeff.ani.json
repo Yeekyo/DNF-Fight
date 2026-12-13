@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/spearofvictory/throw"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-237,-320],"delay":80,"img":[0,0],"fx":2},{"pos":[-237,-320],"delay":160,"img":[0,1],"fx":2,"interp":1},{"pos":[-237,-320],"delay":80,"img":[0,1],"dt":0,"rgba":[255,255,255,0],"fx":2},{"pos":[0,0],"delay":80}]}

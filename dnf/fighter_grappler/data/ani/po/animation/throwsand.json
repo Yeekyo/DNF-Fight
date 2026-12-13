@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/throwsand.ani","loop":0,"frames":[{"delay":90,"pos":[0,0],"atk":[[0,-5,0,30,10,15]]},{"delay":90,"pos":[0,0],"atk":[[30,-15,-9,30,30,39]]},{"delay":90,"pos":[0,0],"atk":[[60,-30,-14,38,60,58]]},{"delay":90,"pos":[0,0],"atk":[[108,-50,-24,83,100,67]]}],"total_ms":360}

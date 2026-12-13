@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/thunderstrike/magic"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-306,-94],"delay":320,"img":[0,0],"rate":[0.5,0.5],"rgba":[0,250,150,255],"fx":2,"interp":1},{"pos":[-306,-94],"delay":0,"img":[0,0],"rgba":[0,100,200,0],"fx":2}]}

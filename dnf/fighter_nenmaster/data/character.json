@@ -1,0 +1,688 @@
+{
+ "id": "fighter_nenmaster",
+ "name": "气功师",
+ "job": "fighter",
+ "grow": 1,
+ "growtype_names": [
+  "格斗家",
+  "气功师",
+  "散打",
+  "街霸",
+  "柔道家",
+  "格斗家"
+ ],
+ "chr": "character/fighter/fighter.chr",
+ "base": {
+  "width": [
+   40,
+   10
+  ],
+  "HP MAX": 20.0,
+  "MP MAX": 25.0,
+  "physical attack": 1.5,
+  "physical defense": 1.5,
+  "magical attack": 1.5,
+  "magical defense": 1.5,
+  "dark resistance": -20.0,
+  "light resistance": 20.0,
+  "inventory limit": 43000.0,
+  "move speed": 910.0,
+  "attack speed": 950.0,
+  "cast speed": 1000.0,
+  "hit recovery": 600.0,
+  "jump power": 470.0,
+  "weight": 50000.0,
+  "jump speed": 110,
+  "module damage rate": [
+   0.85,
+   1.0,
+   1.0,
+   0.85
+  ]
+ },
+ "fair_pvp_stats": {
+  "job": 1,
+  "grow": 1,
+  "HP MAX": 40803,
+  "MP MAX": 27700,
+  "physical attack": 3105,
+  "physical defense": 3005,
+  "magical attack": 3945,
+  "magical defense": 3895,
+  "dark resistance": -170,
+  "light resistance": 230,
+  "water resistance": 30,
+  "fire resistance": 30,
+  "inventory limit": 700000,
+  "MP regen speed": 3525,
+  "move speed": 9300,
+  "attack speed": 9500,
+  "cast speed": 10000,
+  "hit recovery": 6775,
+  "jump power": 4700,
+  "weight": 500000,
+  "jump speed": 1100
+ },
+ "motions": {
+  "waiting": [
+   "animation/stay"
+  ],
+  "move": [
+   "animation/move"
+  ],
+  "sit": [
+   "animation/sit"
+  ],
+  "damage_1": [
+   "animation/damage1"
+  ],
+  "damage_2": [
+   "animation/damage2"
+  ],
+  "down": [
+   "animation/down"
+  ],
+  "overturn": [
+   "animation/overturn"
+  ],
+  "jump": [
+   "animation/jump"
+  ],
+  "jumpattack": [
+   "animation/jumpattack"
+  ],
+  "rest": [
+   "animation/rest"
+  ],
+  "throw_1-1": [
+   "animation/throw1"
+  ],
+  "throw_1-2": [
+   "animation/throw2"
+  ],
+  "throw_2-1": [
+   "animation/throw1"
+  ],
+  "throw_2-2": [
+   "animation/shoot"
+  ],
+  "throw_3-1": [
+   "animation/charge"
+  ],
+  "throw_3-2": [
+   "animation/charge"
+  ],
+  "dash": [
+   "animation/dash"
+  ],
+  "dashattack": [
+   "animation/dashattack"
+  ],
+  "getitem": [
+   "animation/getitem"
+  ],
+  "buff": [
+   "animation/buff"
+  ],
+  "simple_rest": [
+   "animation/simple_rest"
+  ],
+  "simple_move": [
+   "animation/simple_move"
+  ],
+  "back": [
+   "animation/liftupper"
+  ],
+  "attack": [
+   "animation/attack1",
+   "animation/attack2",
+   "animation/attack3",
+   "animation/attack4"
+  ],
+  "ghost": [
+   "animation/ghost",
+   "animation/ghost_dodge"
+  ]
+ },
+ "attack_info": {
+  "jumpattack": [
+   "attackinfo/jumpattack"
+  ],
+  "dashattack": [
+   "attackinfo/dashattack"
+  ],
+  "attack": [
+   "attackinfo/attack1",
+   "attackinfo/attack2",
+   "attackinfo/attack3",
+   "attackinfo/attack4"
+  ]
+ },
+ "etc_motion": [
+  "animation/crouch",
+  "animation/crashlowkick",
+  "animation/liftupper",
+  "animation/damagelowkick",
+  "animation/trysuplex",
+  "animation/suplex",
+  "animation/backsuplex",
+  "animation/mounttry",
+  "animation/mount",
+  "animation/mountleft",
+  "animation/mountright",
+  "animation/stomp",
+  "animation/tryjumpsuplex",
+  "animation/jumpsuplex",
+  "animation/jumpsuplexlariat",
+  "animation/closepunch",
+  "animation/grabexplosion",
+  "animation/shouldertackle",
+  "animation/whirlwindkick",
+  "animation/blockbuster",
+  "animation/trylegsuplex",
+  "animation/legsuplexthrow",
+  "animation/legsuplexkick",
+  "animation/trytyphoon",
+  "animation/typhoonspin",
+  "animation/typhoonfinish",
+  "animation/poisonmist",
+  "animation/poisonmistexplosion",
+  "animation/strongestlowkickstamp",
+  "animation/strongestlowkickready",
+  "animation/strongestlowkick",
+  "animation/crazymountstart",
+  "animation/crazymountleft",
+  "animation/crazymountright",
+  "animation/crazymountend",
+  "animation/throwweb",
+  "animation/hiddensting",
+  "animation/venomminethrow",
+  "animation/venomminepound",
+  "animation/junkspin",
+  "animation/mountend",
+  "animation/shouldercharge",
+  "animation/singlekick",
+  "animation/nenflower",
+  "animation/trythrowenemy",
+  "animation/throwenemyhold",
+  "animation/throwenemythrow",
+  "animation/whitetigerattack1",
+  "animation/whitetigerattack2",
+  "animation/whitetigerattack3",
+  "animation/whitetigerattack4",
+  "animation/whitetigerattack5",
+  "animation/whitetigerdashattack",
+  "animation/whitetigerjumpattack",
+  "animation/dashpunch",
+  "animation/punchafterreturn",
+  "animation/randomkickready",
+  "animation/randomkickstart",
+  "animation/randomkickend",
+  "animation/randomkickendpunch",
+  "animation/risingupperdash",
+  "animation/risingupper",
+  "animation/dashafterdashcombo1",
+  "animation/dashafterdashcombo2",
+  "animation/dashafterdashcombo3",
+  "animation/dashafterdashcombo4",
+  "animation/earthbreak",
+  "animation/holduptry",
+  "animation/holduphold",
+  "animation/holduphit",
+  "animation/wildcannonspikejump",
+  "animation/wildcannonspikehit",
+  "animation/wildcannonspikeslide",
+  "animation/wildcannonspikeexp",
+  "animation/trysuplexcyclone",
+  "animation/suplexcycloneturn",
+  "animation/suplexcyclonecrash",
+  "animation/suplexcyclonefinish",
+  "animation/lightningdragon",
+  "animation/grabexplosionex",
+  "animation/legsuplexexspin",
+  "animation/legsuplexexthrow1",
+  "animation/trylegsuplexexsecond",
+  "animation/legsuplexexthrow2",
+  "animation/risingupperexstart",
+  "animation/risingupperex",
+  "animation/risingupperexfinish",
+  "animation/blockbusterextry",
+  "animation/blockbusterexjump",
+  "animation/blockbusterexfinish",
+  "animation/suplexcycloneexjump",
+  "animation/suplexcycloneexspin",
+  "animation/dashpunchex",
+  "animation/stompfinish",
+  "animation/groundkickcharge",
+  "animation/groundkickkick",
+  "animation/ccatka_body",
+  "animation/ccatkb02_body",
+  "animation/ccatkb03_body"
+ ],
+ "etc_attack_info": [
+  "attackinfo/crashlowkick",
+  "attackinfo/liftupper",
+  "attackinfo/damagelowkick",
+  "attackinfo/trygrab",
+  "attackinfo/suplex",
+  "attackinfo/mount",
+  "attackinfo/stomp",
+  "attackinfo/jumpsuplex",
+  "attackinfo/jumpsuplexheading",
+  "attackinfo/jumpsuplexlariat",
+  "attackinfo/closepunch",
+  "attackinfo/shouldercharge",
+  "attackinfo/singlekick",
+  "attackinfo/grabexplosion",
+  "attackinfo/shouldertackle",
+  "attackinfo/grabcannon",
+  "attackinfo/whirlwindkick",
+  "attackinfo/blockbuster",
+  "attackinfo/legsuplexkick",
+  "attackinfo/lightningdance",
+  "attackinfo/strongestlowkick",
+  "attackinfo/crazymount",
+  "attackinfo/throwweb",
+  "attackinfo/hiddensting",
+  "attackinfo/dashpunch",
+  "attackinfo/punchafterreturn",
+  "attackinfo/randomkickstart",
+  "attackinfo/randomkickend",
+  "attackinfo/risingupperdash",
+  "attackinfo/risingupper",
+  "attackinfo/dashafterdashcombo1",
+  "attackinfo/dashafterdashcombo2",
+  "attackinfo/dashafterdashcombo3",
+  "attackinfo/dashafterdashcombo4",
+  "attackinfo/holduptry",
+  "attackinfo/holduphit",
+  "attackinfo/wildcannonspiketry",
+  "attackinfo/wildcannonspikehit",
+  "attackinfo/whitetigercombo1",
+  "attackinfo/whitetigercombo2",
+  "attackinfo/whitetigercombo3",
+  "attackinfo/whitetigercombo4",
+  "attackinfo/whitetigercombo5",
+  "attackinfo/whitetigerdashattack",
+  "attackinfo/whitetigerjumpattack",
+  "attackinfo/suplexcyclonecrash",
+  "attackinfo/suplexcyclonefinish",
+  "attackinfo/legsuplexexspin",
+  "attackinfo/dashpunchex",
+  "attackinfo/blockbusterfinishex",
+  "attackinfo/risingupperexstart",
+  "attackinfo/risingupperex",
+  "attackinfo/risingupperfinishex",
+  "attackinfo/suplexcycloneex",
+  "attackinfo/suplexcycloneexspin",
+  "attackinfo/stompfinish",
+  "attackinfo/groundkick",
+  "attackinfo/risingupperfinish",
+  "attackinfo/chainconnectionpowerknuckle",
+  "attackinfo/chainconnectionpowertackle",
+  "attackinfo/chainconnectionsomersault"
+ ],
+ "skills": [
+  {
+   "id": 2,
+   "key": "crouch",
+   "level": 1,
+   "name": "蹲伏"
+  },
+  {
+   "id": 5,
+   "key": "liftupper",
+   "level": 10,
+   "name": "上勾拳"
+  },
+  {
+   "id": 6,
+   "key": "damagelowkick",
+   "level": 10,
+   "name": "下段踢"
+  },
+  {
+   "id": 7,
+   "key": "ironskin",
+   "level": 23,
+   "name": "钢筋铁骨"
+  },
+  {
+   "id": 8,
+   "key": "kensin",
+   "level": 10,
+   "name": "分身"
+  },
+  {
+   "id": 9,
+   "key": "suplex",
+   "level": 10,
+   "name": "背摔"
+  },
+  {
+   "id": 11,
+   "key": "thundersuplex",
+   "level": 31,
+   "name": "雷霆背摔"
+  },
+  {
+   "id": 12,
+   "key": "energyball",
+   "level": 35,
+   "name": "念气波"
+  },
+  {
+   "id": 13,
+   "key": "throwsand",
+   "level": 6,
+   "name": "抛沙"
+  },
+  {
+   "id": 15,
+   "key": "sajahu",
+   "level": 21,
+   "name": "狮子吼"
+  },
+  {
+   "id": 16,
+   "key": "kikouken",
+   "level": 13,
+   "name": "螺旋念气场"
+  },
+  {
+   "id": 17,
+   "key": "stomp",
+   "level": 13,
+   "name": "鹰踏"
+  },
+  {
+   "id": 29,
+   "key": "lightfriendship",
+   "level": 1,
+   "name": "光之亲和"
+  },
+  {
+   "id": 31,
+   "key": "attackspeedup",
+   "level": 18,
+   "name": "风之气息"
+  },
+  {
+   "id": 35,
+   "key": "blindtoleranceup",
+   "level": 1,
+   "name": "念气感知"
+  },
+  {
+   "id": 40,
+   "key": "spiralnen",
+   "level": 20,
+   "name": "念气环绕"
+  },
+  {
+   "id": 42,
+   "key": "nenguard",
+   "level": 13,
+   "name": "念气罩"
+  },
+  {
+   "id": 46,
+   "key": "singlekick",
+   "level": 15,
+   "name": "前踢"
+  },
+  {
+   "id": 58,
+   "key": "whirlwindkick",
+   "level": 6,
+   "name": "旋风腿"
+  },
+  {
+   "id": 67,
+   "key": "nenflower",
+   "level": 1,
+   "name": "千莲怒放"
+  },
+  {
+   "id": 69,
+   "key": "illusionbomb",
+   "level": 6,
+   "name": "幻影爆碎"
+  },
+  {
+   "id": 72,
+   "key": "nenshield",
+   "level": 1,
+   "name": "乱舞 · 千叶花"
+  },
+  {
+   "id": 78,
+   "key": "energyballcharge",
+   "level": 1,
+   "name": "蓄念炮"
+  },
+  {
+   "id": 84,
+   "key": "dashafterdash",
+   "level": 6,
+   "name": "疾风追击"
+  },
+  {
+   "id": 86,
+   "key": "earthbreak",
+   "level": 30,
+   "name": "金刚碎"
+  },
+  {
+   "id": 97,
+   "key": "armormasteryclothnm",
+   "level": 1,
+   "name": "气功师:布甲专精"
+  },
+  {
+   "id": 169,
+   "key": "backstep",
+   "level": 1,
+   "name": "后跳"
+  },
+  {
+   "id": 174,
+   "key": "basicattackup",
+   "level": 80,
+   "name": "基础精通"
+  },
+  {
+   "id": 175,
+   "key": "jumppowerup",
+   "level": 6,
+   "name": "跃翔"
+  },
+  {
+   "id": 187,
+   "key": "armormasterycloth",
+   "level": 1,
+   "name": "战士 : 布甲精通"
+  },
+  {
+   "id": 190,
+   "key": "quickstanding",
+   "level": 1,
+   "name": "受身蹲伏"
+  },
+  {
+   "id": 195,
+   "key": "basichpmaxup",
+   "level": 14,
+   "name": "生命之源"
+  }
+ ],
+ "static_skills": [
+  195,
+  14
+ ],
+ "appearance": [
+  {
+   "img": "character/fighter/equipment/avatar/coat/ft_coat0000d",
+   "z": 500,
+   "part": "coat"
+  },
+  {
+   "img": "character/fighter/equipment/weapon/boxglove/bglove0000b",
+   "z": 650,
+   "part": "weapon"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/hair/ft_hair0000b",
+   "z": 800,
+   "part": "hair"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/skin/ft_body0000",
+   "z": 1000,
+   "part": "skin"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/pants/ft_pants0000d",
+   "z": 1150,
+   "part": "pants"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/shoes/ft_shoes0000b",
+   "z": 1200,
+   "part": "shoes"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/shoes/ft_shoes0000a",
+   "z": 1400,
+   "part": "shoes"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/coat/ft_coat0000a",
+   "z": 1800,
+   "part": "coat"
+  },
+  {
+   "img": "character/fighter/equipment/avatar/hair/ft_hair0000a",
+   "z": 2000,
+   "part": "hair"
+  },
+  {
+   "img": "character/fighter/equipment/weapon/boxglove/bglove0000c",
+   "z": 2790,
+   "part": "weapon"
+  }
+ ],
+ "weapons": {
+  "knuckle": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 85.0,
+    "push": 1.0,
+    "unknown": [
+     -0.05,
+     0.15
+    ]
+   },
+   "skill": [
+    0.95,
+    0.9,
+    1.15,
+    1.05
+   ],
+   "speed": [
+    100,
+    20
+   ]
+  },
+  "gauntlet": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 120.0,
+    "push": 1.4,
+    "unknown": [
+     0.2,
+     -0.1
+    ]
+   },
+   "skill": [
+    1.2,
+    1.1,
+    0.9,
+    1.0
+   ],
+   "speed": [
+    -80,
+    0
+   ]
+  },
+  "claw": {
+   "hit": {
+    "type": "cut",
+    "blood": true,
+    "hitstop_ms": 70.0,
+    "push": 1.0,
+    "unknown": [
+     0.0,
+     0.0
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "boxglove": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 80.0,
+    "push": 1.0,
+    "unknown": [
+     0.05,
+     -0.05
+    ]
+   },
+   "skill": [
+    1.05,
+    0.9,
+    0.95,
+    1.0
+   ],
+   "speed": [
+    100,
+    0
+   ]
+  },
+  "tonfa": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 90.0,
+    "push": 1.07,
+    "unknown": [
+     -0.5,
+     0.0
+    ]
+   },
+   "skill": [
+    0.95,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    50,
+    0
+   ]
+  }
+ },
+ "default_weapon": "boxglove"
+}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/atblockbuster/stone_exp_line_dodge.ani","loop":0,"frames":[{"delay":80,"pos":[-259,-219],"fx":2,"img":["character/fighter/effect/atblockbuster/exp_line_dodge",0]},{"delay":80,"pos":[-259,-219],"fx":2,"img":["character/fighter/effect/atblockbuster/exp_line_dodge",1]},{"delay":80,"pos":[-259,-219],"fx":2}],"total_ms":240}

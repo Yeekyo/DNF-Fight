@@ -1,0 +1,1 @@
+{"src":"monster/crimebuffalo/crimebuffalonormalani/damage2.ani","loop":1,"frames":[{"delay":1000,"pos":[-255,-374],"dmg":[[-25,-10,3,47,20,83]],"img":["monster/crimebuffalo/crimebuffalonormal/crimebuffalonormal",41]}],"total_ms":1000,"als":[["[use animation]",["../../../equipment/monster/crimebuffalo/buffalonormal/damage2.ani","EQ0"]],["[add]",[0,700,"EQ0"]]]}

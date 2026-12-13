@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":0,"lift_up":400,"direction":"lift_up","hit_info":"blow","no_blood":[50,1.5],"hit_wav":"R_GC_HIT","src":"character/priest/attackinfo/holycounter.atk"}

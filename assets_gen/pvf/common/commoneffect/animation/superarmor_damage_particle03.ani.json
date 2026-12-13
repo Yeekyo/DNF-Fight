@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/superarmor_damage_particle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-30,-30],"delay":350,"img":[0,2],"rate":[0.8999999761581421,0.8999999761581421],"fx":5,"interp":1},{"pos":[-30,-30],"delay":0,"img":[0,2],"rate":[0.949999988079071,0.25],"rot":2.9000000953674316,"fx":5,"interp":1}]}

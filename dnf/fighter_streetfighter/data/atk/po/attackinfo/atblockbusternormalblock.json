@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"reaction":"damage","push_aside":100,"lift_up":200,"hit_wav":"DUPPER_HIT","hit_info":"blow","no_blood":[300,1.5],"stun":[0,0,0],"src":"passiveobject/character/fighter/attackinfo/atblockbusternormalblock.atk"}

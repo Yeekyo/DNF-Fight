@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"damage","knock_back":-1,"hit_wav":"DSTRAIGHT_HIT","direction":"lift_up","hit_info":"blow","no_blood":[3.0,5.0],"src":"character/fighter/attackinfo/risingupperexstart.atk"}

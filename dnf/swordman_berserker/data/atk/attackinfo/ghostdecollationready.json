@@ -1,0 +1,1 @@
+{"damage_bonus":20000,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","direction":"down","hit_direction":"front","hit_info":"etc","no_blood":[0,1.0],"push_aside":150,"lift_up":100,"knock_back":[3,100],"src":"character/swordman/attackinfo/ghostdecollationready.atk"}

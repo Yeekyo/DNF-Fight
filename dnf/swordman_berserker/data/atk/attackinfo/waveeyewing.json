@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":100,"direction":"down","hit_info":"cut","blood":[50,1.5],"knock_back":1,"hit_wav":"R_GORECROSS_HIT","src":"character/swordman/attackinfo/waveeyewing.atk"}

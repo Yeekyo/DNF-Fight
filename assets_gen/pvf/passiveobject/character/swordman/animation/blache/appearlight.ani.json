@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/blache/b_02_down_d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-129,-338],"delay":450,"rate":[1.5,1.5],"fx":2},{"pos":[-129,-338],"delay":80,"img":[0,5],"sound":"S_BLASHU_ENTER","rate":[1.5,1.5],"fx":2},{"pos":[-129,-338],"delay":80,"img":[0,6],"rate":[1.5,1.5],"fx":2},{"pos":[-129,-338],"delay":80,"img":[0,7],"rate":[1.5,1.5],"fx":2}]}

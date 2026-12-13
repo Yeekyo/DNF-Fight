@@ -1,0 +1,1 @@
+{"attack_type":"magic","element":"none","reaction":"damage","push_aside":200,"lift_up":100,"hit_wav":"CHASER_HIT","hit_info":"blow","no_blood":[50,1.0],"src":"passiveobject/character/mage/attackinfo/chaserdefault.atk"}

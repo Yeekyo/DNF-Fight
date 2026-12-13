@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/animation/grandwavefullcharge1.ani","loop":0,"frames":[{"delay":40,"pos":[-257,-242],"atk":[[-63,-35,1,62,70,31],[-74,-35,84,84,70,49],[-7,-35,31,55,70,69]],"rate":[0.800000011920929,0.800000011920929],"img":["character/swordman/effect/surajin",1]}],"total_ms":40}

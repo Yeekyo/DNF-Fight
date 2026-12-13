@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"element":"water","reaction":"damage","push_aside":200,"lift_up":100,"hit_wav":"BLUNT_HIT","hit_info":"blow","no_blood":[50,2.0],"knock_back":1,"src":"passiveobject/character/mage/attackinfo/wallofice.atk"}

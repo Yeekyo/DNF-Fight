@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/flowmindstay.ani","loop":1,"frames":[{"delay":80,"pos":[-232,-333],"dmg":[[-29,-5,-5,50,10,86]],"flag":65534,"img":["character/swordman/equipment/avatar/skin/sm_body%04d",193]}],"total_ms":80}

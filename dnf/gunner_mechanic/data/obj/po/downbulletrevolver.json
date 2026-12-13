@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/downbulletrevolver.obj","raw":{},"width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","motions":{"basic motion":["po/animation/bulletpistol"]},"attack_info":["po/attackinfo/bulletrevolver"],"name":"左轮枪子弹"}

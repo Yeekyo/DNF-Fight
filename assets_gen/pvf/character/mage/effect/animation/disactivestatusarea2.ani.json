@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/provocation"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-237,-58],"delay":0,"rgba":[255,0,0,100],"fx":2,"interp":1},{"pos":[-237,-58],"delay":500,"img":[0,0],"rgba":[0,218,205,200],"fx":2,"interp":1},{"pos":[-237,-108],"delay":0,"img":[0,0],"rate":[1.600000023841858,1.600000023841858],"rgba":[0,113,218,200],"fx":2}]}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/animation/elementalshower/waterexplayer.ani","loop":0,"frames":[{"delay":90,"pos":[-122,-263],"img":["character/mage/effect/elementalshower/ice-b-normal",0]},{"delay":90,"pos":[-122,-263],"img":["character/mage/effect/elementalshower/ice-b-normal",1]},{"delay":90,"pos":[-122,-263]}],"total_ms":270}

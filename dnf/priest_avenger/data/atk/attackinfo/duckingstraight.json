@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":500,"lift_up":200,"direction":"horizon","hit_wav":"DSTRAIGHT_HIT","hit_info":"blow","no_blood":[20,1.0],"pvp":{"push_aside":600},"src":"character/priest/attackinfo/duckingstraight.atk"}

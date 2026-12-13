@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"element":"none","reaction":"damage","direction":"horizon","hit_info":"etc","blood":[10,0.5],"lift_up":100,"push_aside":100,"hit_wav":"R_GUN_SOFTHIT","src":"passiveobject/character/gunner/attackinfo/tempestergunbullet.atk"}

@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/plasmaboost/h4","character/gunner/effect/plasmaboost/wdodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-174,-352],"delay":50,"img":[0,9],"dt":0,"rate":[0.6000000238418579,0.6000000238418579],"rot":0.17000000178813934,"fx":2},{"pos":[117,-43],"delay":50,"img":[1,4],"dt":0,"rate":[0.47999998927116394,-0.44999998807907104],"fx":2}]}

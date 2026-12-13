@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":20,"lift_up":-200,"unknown":{"[hit vertical]":[]},"hit_wav":"AUPPER_HIT","src":"character/priest/attackinfo/groundcrash2.atk"}

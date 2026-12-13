@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/flashmineex/bulletdodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-11,-10],"delay":200,"img":[0,0],"rgba":[255,255,255,0],"fx":2,"interp":1},{"pos":[-11,-10],"delay":10000,"img":[0,0],"fx":2}]}

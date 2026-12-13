@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/jackfrosticewater/floor02"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-334,-122],"delay":480,"img":[0,2],"dt":0,"fx":2,"interp":1},{"pos":[-334,-122],"delay":400,"img":[0,2],"dt":0,"rgba":[255,255,255,153],"fx":2,"interp":1},{"pos":[-334,-122],"delay":80,"img":[0,2],"dt":0,"fx":2}]}

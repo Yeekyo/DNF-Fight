@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/crystalattack/3_ice1_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-36,-276],"delay":880,"img":[0,9],"rgba":[255,255,255,0],"fx":2},{"pos":[-36,-238],"delay":80,"img":[0,10],"fx":2,"interp":1},{"pos":[-36,-142],"delay":80,"img":[0,10],"fx":2},{"pos":[-36,-142],"delay":80,"img":[0,10],"rgba":[255,255,255,0],"fx":2}]}

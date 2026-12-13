@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/exs_ani/robot1.ani","loop":1,"frames":[{"delay":150,"pos":[-286,-417],"img":["monster/gunner/exs/robot",0]},{"delay":150,"pos":[-286,-417],"img":["monster/gunner/exs/robot",1]},{"delay":150,"pos":[-286,-417],"img":["monster/gunner/exs/robot",2]},{"delay":150,"pos":[-286,-417],"img":["monster/gunner/exs/robot",3]}],"total_ms":600}

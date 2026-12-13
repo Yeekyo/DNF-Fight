@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/blockbusterexblock/block3glow.ani","loop":1,"frames":[{"delay":1000,"pos":[-454,-279],"fx":2,"img":["character/fighter/effect/blockbusterex/block3glow",0]},{"delay":0,"pos":[-454,-279],"rot":6.283185005187988,"rgba":[255,255,255,150],"fx":2,"img":["character/fighter/effect/blockbusterex/block3glow",0]}],"total_ms":1000}

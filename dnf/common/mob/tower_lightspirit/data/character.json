@@ -1,0 +1,128 @@
+{
+ "id": "common/mob/tower_lightspirit",
+ "name": "雷沃斯",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/lightanimation/stay"
+  ],
+  "move": [
+   "animation/spirit/lightanimation/move"
+  ],
+  "sit": [
+   "animation/spirit/lightanimation/sit"
+  ],
+  "damage_1": [
+   "animation/spirit/lightanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/lightanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/lightanimation/attack1",
+   "animation/spirit/lightanimation/attack2"
+  ],
+  "etc": [
+   "animation/spirit/lightanimation/eatdecoy",
+   "animation/spirit/lightanimation/caststart",
+   "animation/spirit/lightanimation/castloop",
+   "animation/spirit/lightanimation/attack2effect"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/light1attack1",
+  "animation/spirit/attackinfo/light1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_lightspirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "hit_recovery": [
+   850,
+   850
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "sight": 300,
+  "warlike": 60,
+  "attack_delay": 1500,
+  "forced_knockback": [
+   20
+  ],
+  "attack_kind": [
+   [
+    60.0,
+    0.0,
+    1.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   69
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/light1attack1",
+   "animation/spirit/attackinfo/light1attack2"
+  ],
+  "name": "雷沃斯",
+  "id": 55017
+ }
+}

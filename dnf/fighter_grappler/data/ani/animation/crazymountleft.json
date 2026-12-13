@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/crazymountleft.ani","loop":0,"frames":[{"delay":150,"pos":[-248,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",87]},{"delay":50,"pos":[-248,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",88]}],"total_ms":200}

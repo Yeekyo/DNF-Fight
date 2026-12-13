@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"knock_back":-1,"element":"none","reaction":"damage","hit_wav":"DBBLOW_HIT","hit_info":"blow","no_blood":[50,1.0],"src":"passiveobject/character/fighter/attackinfo/blockbusterexblock.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/suplexcyclonefinishsub.obj","raw":{},"name":"背摔的间接攻击","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/suplexcyclone/03_down_d"],"etc motion":["po/animation/suplexcyclone/03_up_d"],"/etc motion":[]},"attack_info":["po/attackinfo/suplexcyclonefinishsub"]}

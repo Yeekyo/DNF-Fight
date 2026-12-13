@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/galesmash1.ani","loop":0,"frames":[{"delay":250,"pos":[-220,-316],"atk":[[-14,-25,10,75,50,101]],"dmg":[[-14,-7,-1,47,14,97]],"rot":-0.26179900765419006,"img":["character/priest/equipment/avatar/skin/pr_body%04d",127]}],"total_ms":250}

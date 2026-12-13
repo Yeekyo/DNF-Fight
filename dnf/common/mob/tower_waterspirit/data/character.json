@@ -1,0 +1,152 @@
+{
+ "id": "common/mob/tower_waterspirit",
+ "name": "冰奈斯",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/wateranimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/wateranimation/sit"
+  ],
+  "move": [
+   "animation/spirit/wateranimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/wateranimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/wateranimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/wateranimation/attack1",
+   "animation/spirit/wateranimation/casting",
+   "animation/spirit/wateranimation/casting2"
+  ],
+  "etc": [
+   "animation/spirit/wateranimation/eatdecoy",
+   "animation/spirit/waterpassivedefence/passivedefenceblack",
+   "animation/spirit/waterpassivedefence/passivedefencered"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/water1attack1",
+  "animation/spirit/attackinfo/water1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_waterspirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 110,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   600,
+   600
+  ],
+  "attack_speed": [
+   400,
+   400
+  ],
+  "hit_recovery": [
+   850,
+   850
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "die_effect": [
+   1,
+   29,
+   2
+  ],
+  "sight": 300,
+  "warlike": 50,
+  "attack_delay": 2000,
+  "forced_knockback": [
+   20
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   68
+  ],
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    1.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    320,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/water1attack1",
+   "animation/spirit/attackinfo/water1attack2"
+  ],
+  "int_data": [
+   5,
+   80,
+   10000
+  ],
+  "name": "冰奈斯",
+  "id": 55018
+ }
+}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/grenadelightrolling.ani","loop":1,"frames":[{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/light",1]},{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/light",2]},{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/light",3]}],"total_ms":210}

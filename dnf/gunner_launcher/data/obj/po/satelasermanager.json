@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/satelasermanager.obj","raw":{},"name":"卫星射线","layer":"[bottom]","piercing_power":1000,"motions":{"basic motion":["po/animation/satelaserwarningfloor"],"etc motion":["po/animation/satelasercrashfloor","po/animation/satelasermove"],"/etc motion":[]},"attack_info":["po/attackinfo/satelaser"]}

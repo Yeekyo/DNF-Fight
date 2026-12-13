@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/hedgehog/1_glow_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":480},{"pos":[-273,-161],"delay":80,"img":[0,0],"rate":[1.0,-1.0],"fx":2},{"pos":[-273,-161],"delay":80,"img":[0,0],"rate":[1.0,-1.0],"rgba":[255,255,255,128],"fx":2},{"pos":[0,0],"delay":80}]}

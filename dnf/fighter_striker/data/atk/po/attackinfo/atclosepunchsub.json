@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","hit_wav":"R_SHOCKWAVE_HIT","direction":"horizon","push_aside":450,"lift_up":200,"src":"passiveobject/character/fighter/attackinfo/atclosepunchsub.atk"}

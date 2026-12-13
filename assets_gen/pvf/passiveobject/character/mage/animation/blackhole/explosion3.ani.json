@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/blackhole/ring"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-176,-96],"delay":240},{"pos":[-176,-96],"delay":300,"img":[0,0],"rate":[0.4000000059604645,0.4000000059604645],"interp":1},{"pos":[-176,-96],"delay":0,"img":[0,0],"rate":[1.2000000476837158,1.2000000476837158],"rgba":[255,255,255,0]}]}

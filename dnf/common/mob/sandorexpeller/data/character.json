@@ -1,0 +1,260 @@
+{
+ "id": "common/mob/sandorexpeller",
+ "name": "黑暗骑士桑德尔",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/soldier/animationsandorexpeller/stay"
+  ],
+  "move": [
+   "animation/soldier/animationsandorexpeller/move"
+  ],
+  "damage_1": [
+   "animation/soldier/animationsandorexpeller/damage1"
+  ],
+  "damage_2": [
+   "animation/soldier/animationsandorexpeller/damage2"
+  ],
+  "down": [
+   "animation/soldier/animationsandorexpeller/down"
+  ],
+  "overturn": [
+   "animation/soldier/animationsandorexpeller/overturn"
+  ],
+  "attack": [
+   "animation/soldier/animationsandorexpeller/attack",
+   "animation/soldier/animationsandorexpeller/pierce",
+   "animation/soldier/animationsandorexpeller/cast",
+   "animation/soldier/animationsandorexpeller/cast",
+   "animation/soldier/animationsandorexpeller/cast",
+   "animation/soldier/animationsandorexpeller/cast",
+   "animation/soldier/animationsandorexpeller/cast"
+  ],
+  "etc": [
+   "animation/soldier/animationsandorexpeller/defense",
+   "animation/soldier/animationsandorexpeller/brokenstay",
+   "animation/soldier/animationsandorexpeller/brokenattack",
+   "animation/soldier/animationsandorexpeller/brokenpierce",
+   "animation/soldier/animationsandorexpeller/expellerwakeup"
+  ]
+ },
+ "attack_info": [
+  "animation/soldier/attackinfo/sandorexpellerattack",
+  "animation/soldier/attackinfo/sandorexpellerpierce"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/soldier/sandorexpeller.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 150,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 200,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[hybrid]",
+   "[melee combat]",
+   "[close-carefully]",
+   "[fixture]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "level": [
+   19,
+   29
+  ],
+  "move_speed": [
+   550,
+   550
+  ],
+  "attack_speed": [
+   450,
+   450
+  ],
+  "cast_speed": [
+   700,
+   700
+  ],
+  "hit_recovery": [
+   900,
+   900
+  ],
+  "weight": [
+   90000,
+   90000
+  ],
+  "keep_distance": 50,
+  "sight": 450,
+  "targeting_nearest": 1,
+  "warlike": 80,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    0,
+    400,
+    0,
+    300,
+    0,
+    300,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    300,
+    0,
+    300,
+    0,
+    200,
+    0,
+    200,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    0,
+    400,
+    0,
+    300,
+    0,
+    300,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    300,
+    0,
+    300,
+    0,
+    200,
+    0,
+    200,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    300,
+    0,
+    300,
+    0,
+    200,
+    0,
+    200,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "die_effect": [
+   0,
+   10,
+   3
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   104
+  ],
+  "attack_info": [
+   "animation/soldier/attackinfo/sandorexpellerattack",
+   "animation/soldier/attackinfo/sandorexpellerpierce"
+  ],
+  "int_data": [
+   2,
+   4,
+   30,
+   20000,
+   200,
+   10000,
+   50,
+   200,
+   20000,
+   100,
+   100,
+   5,
+   1,
+   1,
+   5,
+   10,
+   15,
+   300,
+   10000,
+   99,
+   99,
+   99,
+   99,
+   99,
+   50
+  ],
+  "name": "黑暗骑士桑德尔",
+  "id": 901
+ }
+}

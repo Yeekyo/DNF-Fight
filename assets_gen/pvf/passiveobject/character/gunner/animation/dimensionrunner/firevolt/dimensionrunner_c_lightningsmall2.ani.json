@@ -1,0 +1,1 @@
+{"images":["monster/gunner/dimensionrunner/firevolt/a_lightning"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-38,-233],"delay":80,"img":[0,13],"dt":0,"fx":2},{"pos":[0,0],"delay":400},{"pos":[-43,-246],"delay":80,"img":[0,15],"dt":0,"rate":[0.8999999761581421,0.6499999761581421],"rot":0.17000000178813934,"fx":2},{"pos":[0,0],"delay":80}]}

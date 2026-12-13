@@ -1,0 +1,1 @@
+{"images":["monster/gunner/exs/exs_smoke"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-66,-64],"delay":120,"img":[0,0]},{"pos":[-66,-64],"delay":120,"img":[0,1]},{"pos":[-66,-64],"delay":300,"img":[0,2],"interp":1},{"pos":[-66,-64],"delay":0,"img":[0,2],"rgba":[255,255,255,0]}]}

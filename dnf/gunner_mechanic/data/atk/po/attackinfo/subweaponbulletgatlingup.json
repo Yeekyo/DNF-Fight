@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"element":"none","reaction":"damage","direction":"lift_up","hit_info":"etc","blood":[10,0.3],"hit_wav":"R_MACHINEGUNA_HIT","push_aside":300,"lift_up":300,"src":"passiveobject/character/gunner/attackinfo/subweaponbulletgatlingup.atk"}

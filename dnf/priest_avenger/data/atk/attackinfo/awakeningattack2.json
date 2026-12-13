@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"down","bounce":1,"push_aside":100,"lift_up":300,"direction":"lift_up","hit_wav":"AVG_HIT_2","hit_info":"cut","blood":[150,1.0],"hit_direction":"front","src":"character/priest/attackinfo/awakeningattack2.atk"}

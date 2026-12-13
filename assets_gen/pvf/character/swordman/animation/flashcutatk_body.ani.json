@@ -1,0 +1,1 @@
+{"images":["character/swordman/equipment/avatar/skin/sm_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-232,-333],"delay":40,"img":[0,190],"dt":1,"sound":"SM_BOONGSAN"},{"pos":[-232,-333],"delay":120,"img":[0,190],"dt":1,"sound":"SM_FLASHCUT"},{"pos":[-232,-333],"delay":200,"img":[0,190],"dt":1}]}

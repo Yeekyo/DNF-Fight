@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/firewavefloor"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-18,-7],"delay":2000,"img":[0,0],"rgba":[255,255,255,100]},{"pos":[-18,-7],"delay":1000,"img":[0,0],"rgba":[255,255,255,100],"interp":1},{"pos":[-18,-7],"delay":0,"img":[0,0],"rgba":[255,255,255,0]}]}

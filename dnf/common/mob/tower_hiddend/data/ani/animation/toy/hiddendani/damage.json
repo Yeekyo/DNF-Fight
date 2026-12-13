@@ -1,0 +1,1 @@
+{"src":"monster/toy/hiddendani/damage.ani","loop":0,"frames":[{"delay":100,"pos":[-80,-143],"dmg":[[-24,-20,-3,75,40,85]],"img":["monster/toy/hiddentoy/hiddend",22]},{"delay":10000,"pos":[-80,-143],"dmg":[[-26,-20,-3,63,40,99]],"img":["monster/toy/hiddentoy/hiddend",23]}],"total_ms":10100}

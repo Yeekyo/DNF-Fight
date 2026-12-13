@@ -1,0 +1,576 @@
+{
+ "id": "common/mob/tower_myojin",
+ "name": "犬使摩震",
+ "job": "mob",
+ "motions": {
+  "attack": [
+   "animation/thief/myojinanimation/attack1",
+   "animation/thief/myojinanimation/attack2",
+   "animation/thief/myojinanimation/holdreadymotion",
+   "animation/thief/myojinanimation/throw",
+   "animation/thief/myojinanimation/cast",
+   "animation/thief/myojinanimation/cast",
+   "animation/thief/myojinanimation/dogrush",
+   "animation/thief/myojinanimation/cast"
+  ],
+  "waiting": [
+   "animation/thief/myojinanimation/stay"
+  ],
+  "move": [
+   "animation/thief/myojinanimation/move"
+  ],
+  "sit": [
+   "animation/thief/myojinanimation/sit"
+  ],
+  "damage_1": [
+   "animation/thief/myojinanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/thief/myojinanimation/damage2"
+  ],
+  "down": [
+   "animation/thief/myojinanimation/down"
+  ],
+  "overturn": [
+   "animation/thief/myojinanimation/overturn"
+  ],
+  "etc": [
+   "animation/thief/myojinanimation/holdmotion",
+   "animation/thief/myojinanimation/hold"
+  ]
+ },
+ "attack_info": [
+  "animation/thief/attackinfo/attack1",
+  "animation/thief/attackinfo/attack2",
+  "animation/thief/attackinfo/hold",
+  "animation/thief/attackinfo/throw",
+  "animation/thief/attackinfo/cast",
+  "animation/thief/attackinfo/cast",
+  "animation/thief/attackinfo/cast",
+  "animation/thief/attackinfo/cast"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/thief/tower_myojin.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 450,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 150,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 150
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   47,
+   55
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "cast_speed": [
+   1000,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   90000,
+   90000
+  ],
+  "sight": 600,
+  "warlike": 50,
+  "attack_delay": 1000,
+  "attack_kind": [
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    110,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    110,
+    0,
+    0,
+    0,
+    10,
+    0,
+    15,
+    0
+   ],
+   [
+    5.0,
+    0.0,
+    0.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    5,
+    0,
+    5,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    110,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    10.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    200,
+    300,
+    100,
+    200,
+    0,
+    200,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    15.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    60,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    500,
+    200,
+    300,
+    100,
+    200,
+    0,
+    200,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   21,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   165
+  ],
+  "attack_info": [
+   "animation/thief/attackinfo/attack1",
+   "animation/thief/attackinfo/attack2",
+   "animation/thief/attackinfo/hold",
+   "animation/thief/attackinfo/throw",
+   "animation/thief/attackinfo/cast",
+   "animation/thief/attackinfo/cast",
+   "animation/thief/attackinfo/cast",
+   "animation/thief/attackinfo/cast"
+  ],
+  "int_data": [
+   50000,
+   50000,
+   0,
+   500,
+   600,
+   15000,
+   1073,
+   1,
+   1073,
+   3,
+   5000
+  ],
+  "modules": {
+   "throw": [
+    {
+     "attack_index": [
+      3
+     ],
+     "passive_object_number": [
+      3
+     ],
+     "passive_object_filename": [
+      "../Thief/Particle/DaggerUp.ptl",
+      "../Thief/Particle/Dagger.ptl",
+      "../Thief/Particle/DaggerDown.ptl"
+     ],
+     "object_type": [
+      1
+     ],
+     "passive_object_index": [
+      30524
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      2
+     ],
+     "passive_object_start_x_cood": [
+      20,
+      20,
+      20
+     ],
+     "passive_object_start_y_cood": [
+      0,
+      0,
+      0
+     ],
+     "passive_object_start_z_cood": [
+      60,
+      60,
+      60
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      ""
+     ],
+     "obj": "ext/passiveobject/monster/thief/dagger",
+     "move": [
+      {
+       "src": "monster/thief/particle/daggerup.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 320.0
+       },
+       "life_ms": 1000.0,
+       "z": {
+        "type": "sin"
+       },
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dagger.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 320.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/daggerdown.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 320.0
+       },
+       "life_ms": 1000.0,
+       "z": {
+        "type": "sin"
+       },
+       "landing": "vanish"
+      }
+     ]
+    },
+    {
+     "attack_index": [
+      6
+     ],
+     "passive_object_number": [
+      10
+     ],
+     "passive_object_filename": [
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl",
+      "../Thief/Particle/DogMissile.ptl"
+     ],
+     "object_type": [
+      1
+     ],
+     "passive_object_index": [
+      30537
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      2
+     ],
+     "passive_object_start_x_cood": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      120,
+      60,
+      40,
+      90,
+      150
+     ],
+     "passive_object_start_y_cood": [
+      0,
+      30,
+      -50,
+      120,
+      20,
+      80,
+      -70,
+      50,
+      20,
+      -140
+     ],
+     "passive_object_start_z_cood": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      "R_DOG_MISSILE"
+     ],
+     "obj": "ext/passiveobject/monster/thief/dogmissile",
+     "move": [
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      },
+      {
+       "src": "monster/thief/particle/dogmissile.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 300.0
+       },
+       "life_ms": 5000.0,
+       "landing": "vanish"
+      }
+     ]
+    }
+   ],
+   "hold": [
+    {
+     "function_index": [
+      0
+     ],
+     "attack_index": [
+      2
+     ],
+     "offset": [
+      80,
+      1
+     ],
+     "animation_index": [
+      0
+     ],
+     "min_hold": [
+      10
+     ],
+     "max_hold": [
+      15
+     ]
+    }
+   ],
+   "warp": [
+    {
+     "function_index": [
+      0
+     ],
+     "attack_index": [
+      4
+     ],
+     "warp_style": [
+      1
+     ],
+     "target_offset": [
+      50
+     ],
+     "after_attack": [
+      0
+     ],
+     "after_appear_time": [
+      800
+     ],
+     "cool_time": [
+      10000
+     ]
+    },
+    {
+     "function_index": [
+      0
+     ],
+     "attack_index": [
+      7
+     ],
+     "warp_style": [
+      2
+     ],
+     "target_offset": [
+      50
+     ],
+     "after_attack": [
+      0
+     ],
+     "after_appear_time": [
+      800
+     ],
+     "cool_time": [
+      10000
+     ]
+    }
+   ]
+  },
+  "name": "犬使摩震",
+  "id": 55012
+ }
+}

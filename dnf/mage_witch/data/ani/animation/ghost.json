@@ -1,0 +1,1 @@
+{"src":"character/mage/animation/ghost.ani","loop":1,"frames":[{"delay":160,"pos":[-248,-378],"img":["character/mage/effect/ghost",0]},{"delay":160,"pos":[-248,-378],"img":["character/mage/effect/ghost",2]},{"delay":160,"pos":[-248,-378],"img":["character/mage/effect/ghost",4]},{"delay":160,"pos":[-248,-378],"img":["character/mage/effect/ghost",6]}],"total_ms":640}

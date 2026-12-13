@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"element":"none","reaction":"damage","direction":"horizon","hit_info":"etc","blood":[40,1.3],"hit_wav":"R_SHOTGUNA_HIT","src":"passiveobject/character/gunner/attackinfo/blackrosebulletshotgun.atk"}

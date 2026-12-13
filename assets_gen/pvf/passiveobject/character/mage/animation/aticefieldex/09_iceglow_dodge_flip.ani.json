@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/aticefieldex/09_iceglow_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-210,-290],"delay":160,"img":[0,0],"rgba":[255,255,255,0],"fx":2},{"pos":[-212,-258],"delay":160,"img":[0,0],"fx":2,"interp":1},{"pos":[-212,-258],"delay":80,"img":[0,0],"rgba":[255,255,255,0],"fx":2}]}

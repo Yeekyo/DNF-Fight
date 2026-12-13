@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/flashmineex/expbody.ani","loop":0,"frames":[{"delay":150,"pos":[-130,-147],"sound":"FLASHMINE_UP","img":["character/gunner/effect/flashmine/body",6]}],"total_ms":150,"als":[["[use animation]",["MineExpDodge.ani","up"]],["[add]",[0,10,"up"]]]}

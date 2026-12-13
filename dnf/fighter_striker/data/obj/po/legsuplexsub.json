@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/legsuplexsub.obj","raw":{},"name":"空绞锤的间接攻击","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/legsuplexsub"]},"attack_info":["po/attackinfo/suplexsub"]}

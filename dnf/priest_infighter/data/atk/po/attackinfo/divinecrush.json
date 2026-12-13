@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":100,"hit_wav":"FG_HIT_01","hit_info":"blow","no_blood":[20,1.0],"knock_back":-1,"src":"passiveobject/character/priest/attackinfo/divinecrush.atk"}

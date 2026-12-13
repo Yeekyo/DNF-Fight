@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/athiddensting/needledodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":120},{"pos":[-100,-130],"delay":80,"img":[0,2],"fx":2},{"pos":[-113,-113],"delay":80,"img":[0,3],"fx":2},{"pos":[0,0],"delay":300}]}

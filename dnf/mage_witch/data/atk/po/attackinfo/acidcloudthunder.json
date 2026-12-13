@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"light","reaction":"damage","push_aside":50,"lift_up":100,"hit_wav":"QA_HIT","hit_info":"blow","no_blood":[100,1.0],"src":"passiveobject/character/mage/attackinfo/acidcloudthunder.atk"}

@@ -1,0 +1,1 @@
+{"src":"monster/thief/myojinanimation/cast.ani","loop":0,"frames":[{"delay":200,"pos":[-245,-383],"dmg":[[-13,-13,-6,52,26,106]],"rate":[1.2000000476837158,1.2000000476837158],"img":["monster/thief/myojin",37]},{"delay":300,"pos":[-245,-383],"dmg":[[-13,-13,-6,52,26,106]],"rate":[1.2000000476837158,1.2000000476837158],"img":["monster/thief/myojin",38]}],"total_ms":500}

@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/typhoonquake.ani","loop":1,"frames":[{"delay":40,"pos":[-282,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",98]},{"delay":40,"pos":[-280,-380],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",98]}],"total_ms":80}

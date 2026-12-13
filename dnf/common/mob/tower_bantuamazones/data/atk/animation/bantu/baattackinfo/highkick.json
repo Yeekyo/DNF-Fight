@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":200,"lift_up":200,"hit_wav":"2ND_STRONG_LOWKICK_HIT","direction":"horizon","hit_info":"blow","no_blood":[50,1.0],"bleeding":[20,0,5000,240],"src":"monster/bantu/baattackinfo/highkick.atk"}

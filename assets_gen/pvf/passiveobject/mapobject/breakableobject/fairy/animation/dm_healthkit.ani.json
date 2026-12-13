@@ -1,0 +1,1 @@
+{"images":["map/breakableobject/fairy/dm_healthkit"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-31,-51],"delay":500,"img":[0,0],"rgba":[255,255,255,1],"interp":1},{"pos":[-26,-51],"delay":1000000,"img":[0,0],"atk":[[-14,-10,-5,31,20,26]]},{"pos":[-26,-51],"delay":500,"img":[0,0],"interp":1},{"pos":[-26,-51],"delay":10,"img":[0,0],"rgba":[255,255,255,0]}]}

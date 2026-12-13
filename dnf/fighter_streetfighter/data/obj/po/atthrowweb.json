@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/atthrowweb.obj","raw":{},"name":"抛投的冲击波","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/atthrowweb/ring_back_normal"]},"attack_info":["po/attackinfo/atthrowweb"]}

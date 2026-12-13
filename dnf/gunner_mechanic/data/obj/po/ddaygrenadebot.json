@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/ddaygrenadebot.obj","raw":{"basic action":["Animation/ATDday/Bot/Thrower_Dash.act"],"object destroy condition":["[destroy condition]","[time limite]",2600],"/object destroy condition":[]},"name":"感·手雷","width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1500}

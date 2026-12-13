@@ -1,0 +1,1 @@
+{"attack_type":"magic","element":"fire","reaction":"none","push_aside":30,"lift_up":10,"hit_wav":"SIZZLE_HIT","direction":"horizon","burn":null,"no_blood":[10,1.0],"src":"passiveobject/character/gunner/attackinfo/napalmbomb.atk"}

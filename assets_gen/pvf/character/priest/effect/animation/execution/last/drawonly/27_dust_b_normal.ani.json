@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/execution/27_dust_b_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":80},{"pos":[-325,-491],"delay":80,"img":[0,0]},{"pos":[-325,-490],"delay":480,"img":[0,2],"interp":1},{"pos":[-322,-490],"delay":80,"img":[0,2],"rgba":[255,255,255,0]}]}

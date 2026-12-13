@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/teen_monster_die_particle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-15,-15],"delay":500,"img":[0,1],"rate":[1.5,1.2000000476837158],"interp":1},{"pos":[-15,-15],"delay":500,"img":[0,1],"rate":[2.200000047683716,1.5],"interp":1}]}

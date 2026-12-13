@@ -1,0 +1,1 @@
+{"src":"passiveobject/actionobject/breakableobject/animation/trashcanparticle5.ani","loop":1,"frames":[{"delay":0,"pos":[-9,-27],"img":["map/village/cartel/object/odesa/trashcanparticle",4]},{"delay":500,"pos":[-9,-27],"rot":6.28000020980835,"img":["map/village/cartel/object/odesa/trashcanparticle",4]}],"total_ms":500}

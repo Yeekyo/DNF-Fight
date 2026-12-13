@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","push_aside":50,"lift_up":100,"hit_wav":"R_SHOCKWAVE_HIT","hit_info":"blow","no_blood":[20,1.0],"src":"passiveobject/character/swordman/attackinfo/bluntmasterysub.atk"}

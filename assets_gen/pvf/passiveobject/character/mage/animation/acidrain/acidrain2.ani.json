@@ -1,0 +1,1 @@
+{"images":["creature/haagenti/acidrain"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,-43],"delay":900,"img":[0,1],"rate":[0.5,0.4000000059604645],"fx":2,"interp":1},{"pos":[0,-43],"delay":200,"img":[0,1],"rate":[0.5,1.100000023841858],"fx":2,"interp":1}]}

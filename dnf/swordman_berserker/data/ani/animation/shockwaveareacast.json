@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/shockwaveareacast.ani","loop":0,"frames":[{"delay":85,"pos":[-232,-333],"dmg":[[-16,-5,0,44,10,98]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",204]},{"delay":425,"pos":[-232,-333],"dmg":[[-17,-5,0,40,10,110]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",205]}],"total_ms":510}

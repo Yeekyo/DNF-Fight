@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/nenmaster"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-7,-65],"delay":500,"img":[0,0],"rate":[0.0,0.0],"fx":2,"interp":1},{"pos":[-7,-65],"delay":500,"img":[0,0],"rate":[0.6000000238418579,0.5],"rgba":[255,180,180,255],"fx":2,"interp":1}]}

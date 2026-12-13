@@ -1,0 +1,1 @@
+{"images":["monster/soldier/sandorexpellerchest"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-256,-303],"delay":1500,"img":[0,23],"dmg":[[-37,-10,-4,56,20,108]]},{"pos":[-256,-303],"delay":1500,"img":[0,24],"dmg":[[-37,-10,-4,56,20,108]]},{"pos":[-256,-303],"delay":10,"img":[0,24],"dmg":[[-37,-10,-4,56,20,108]]}]}

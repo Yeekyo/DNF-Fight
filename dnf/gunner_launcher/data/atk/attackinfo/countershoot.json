@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":50,"direction":"horizon","hit_info":"etc","no_blood":[50,1.0],"hit_wav":"R_GUN_HIT","src":"character/gunner/attackinfo/countershoot.atk"}

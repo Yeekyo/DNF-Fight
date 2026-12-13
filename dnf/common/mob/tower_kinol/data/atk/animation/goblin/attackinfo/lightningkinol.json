@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"light","reaction":"damage","push_aside":100,"lift_up":300,"hit_wav":"R_STICK_HIT","direction":"down","hit_info":"blow","blood":[100,1.0],"src":"monster/goblin/attackinfo/lightningkinol.atk"}

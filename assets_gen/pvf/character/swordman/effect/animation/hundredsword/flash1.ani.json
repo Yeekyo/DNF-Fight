@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/bellatrix/supergirl_change_glows"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-185,-99],"delay":400,"img":[0,2],"rate":[1.7999999523162842,1.7999999523162842],"fx":2,"interp":1},{"pos":[-185,-99],"delay":0,"img":[0,2],"rate":[1.7999999523162842,1.7999999523162842],"rot":-0.15700000524520874,"rgba":[255,255,255,0],"fx":2}]}

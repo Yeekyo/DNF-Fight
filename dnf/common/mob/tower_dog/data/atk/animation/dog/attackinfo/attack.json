@@ -1,0 +1,1 @@
+{"damage_bonus":-30,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":200,"hit_wav":"R_KATANA_HIT","direction":"lift_up","hit_info":"cut","blood":[50,1.0],"src":"monster/dog/attackinfo/attack.atk"}

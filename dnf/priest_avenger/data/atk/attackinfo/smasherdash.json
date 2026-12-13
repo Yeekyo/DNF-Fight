@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","weapon_damage_apply":1,"reaction":"damage","push_aside":200,"lift_up":50,"direction":"horizon","knock_back":1,"hit_wav":"SMASHER_HIT","hit_info":"blow","no_blood":[50,1.0],"src":"character/priest/attackinfo/smasherdash.atk"}

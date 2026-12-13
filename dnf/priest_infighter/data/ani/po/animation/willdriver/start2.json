@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/willdriver/start2.ani","loop":0,"frames":[{"delay":500,"pos":[-468,-351],"rate":[0.6000000238418579,0.6000000238418579],"fx":2,"img":["character/priest/effect/willdriver/start_b",0]},{"delay":0,"pos":[-468,-351],"rgba":[255,255,255,76],"fx":2,"img":["character/priest/effect/willdriver/start_b",0]}],"total_ms":500}

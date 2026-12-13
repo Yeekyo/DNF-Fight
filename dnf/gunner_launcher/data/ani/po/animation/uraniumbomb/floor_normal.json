@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/uraniumbomb/floor_normal.ani","loop":0,"frames":[{"delay":0,"pos":[-228,-82]},{"delay":1100,"pos":[-228,-82],"img":["character/gunner/effect/uraniumbomb/floor",0]},{"delay":0,"pos":[-228,-82],"rgba":[255,255,255,0],"img":["character/gunner/effect/uraniumbomb/floor",0]}],"total_ms":1100}

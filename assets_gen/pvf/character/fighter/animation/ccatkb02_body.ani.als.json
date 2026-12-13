@@ -1,0 +1,1 @@
+{"sections":[["[use animation]",["../Effect/Animation/ChainConnection/CCAtkB02_EffC.ani","EffC"]],["[use animation]",["../Effect/Animation/ChainConnection/CCAtkB02_EffA.ani","EffA"]],["[use animation]",["../Effect/Animation/ChainConnection/CCAtkB02_EffB.ani","EffB"]],["[add]",[1,10001,"EffB"]],["[add]",[0,10002,"EffA"]],["[create draw only object]",[4,"EffC",0,1,0]]]}

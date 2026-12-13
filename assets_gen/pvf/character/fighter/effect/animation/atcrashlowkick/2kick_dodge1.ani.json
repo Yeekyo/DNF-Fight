@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atcrashlowkick/2kick_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-82,-149],"delay":50,"img":[0,0],"fx":2},{"pos":[-82,-149],"delay":50,"img":[0,1],"fx":2},{"pos":[-82,-149],"delay":50,"img":[0,2],"fx":2},{"pos":[-82,-149],"delay":50,"img":[0,3],"fx":2},{"pos":[-82,-149],"delay":50,"rgba":[255,255,255,0],"fx":2,"interp":1}]}

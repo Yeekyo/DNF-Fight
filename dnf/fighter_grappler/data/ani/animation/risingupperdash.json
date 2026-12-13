@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/risingupperdash.ani","loop":0,"frames":[{"delay":250,"pos":[-248,-380],"atk":[[0,-20,1,60,40,78]],"dmg":[[-8,-5,1,23,10,78]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",8]}],"total_ms":250}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/g2/staydodge.ani","loop":1,"frames":[{"delay":150,"pos":[-133,-155],"fx":2,"img":["character/gunner/effect/g2/g2_body_glow",0]},{"delay":150,"pos":[-133,-155],"rgba":[255,255,255,100],"fx":2,"img":["character/gunner/effect/g2/g2_body_glow",0]}],"total_ms":300}

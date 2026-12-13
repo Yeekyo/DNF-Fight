@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/c4remoteready.ani","loop":0,"frames":[{"delay":100,"pos":[-248,-375],"dmg":[[-17,-5,-1,38,10,124]],"sound":"R_GN_C4","img":["character/gunner/equipment/avatar/skin/gn_body%04d",23]}],"total_ms":100}

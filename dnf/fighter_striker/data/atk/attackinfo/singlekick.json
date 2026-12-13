@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"reaction":"down","hit_wav":"KICK_AX_HIT","direction":"lift_up","hit_info":"blow","no_blood":[-1,-1],"src":"character/fighter/attackinfo/singlekick.atk"}

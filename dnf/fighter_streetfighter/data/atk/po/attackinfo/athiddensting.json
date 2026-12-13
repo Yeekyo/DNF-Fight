@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":1,"hit_wav":"ASTORM_HIT_LIGHT","hit_info":"etc","no_blood":[10,1.0],"knock_back":0,"bleeding":[100,10,5000,10],"src":"passiveobject/character/fighter/attackinfo/athiddensting.atk"}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":-100,"direction":"down","hit_wav":"R_GC_HIT","hit_info":"blow","no_blood":[10,1],"hit_direction":"back","knock_back":1,"src":"character/priest/attackinfo/sidewindsecond.atk"}

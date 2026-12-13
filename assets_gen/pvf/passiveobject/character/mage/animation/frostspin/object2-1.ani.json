@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/fusioncraft/frost_ob_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-142,-147],"delay":1000,"img":[0,1],"atk":[[-80,-40,-80,160,80,160]],"sound":"R_FCRAFT_FROST_ATK","interp":1},{"pos":[-142,-147],"delay":0,"img":[0,1],"atk":[[-80,-40,-80,160,80,160]],"rot":6.283185005187988}]}

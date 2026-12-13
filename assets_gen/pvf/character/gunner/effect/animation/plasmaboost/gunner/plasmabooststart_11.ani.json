@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/plasmaboost/bodybackblackgg"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":100},{"pos":[0,0],"delay":100},{"pos":[0,0],"delay":100},{"pos":[0,0],"delay":25},{"pos":[-278,-264],"delay":25,"img":[0,3],"dt":0,"fx":2},{"pos":[-278,-264],"delay":25,"img":[0,4],"dt":0,"fx":2},{"pos":[-278,-264],"delay":25,"fx":2}]}

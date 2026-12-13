@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/g1.obj","raw":{},"name":"G-1 柯洛纳","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"etc motion":["po/animation/g1/staynormal","po/animation/g1/staydodge","po/animation/g1/attack1","po/animation/g1/joint","po/animation/g1/disjoint"],"/etc motion":[]}}

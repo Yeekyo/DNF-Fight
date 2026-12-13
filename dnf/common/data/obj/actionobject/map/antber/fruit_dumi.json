@@ -1,0 +1,1 @@
+{"src":"passiveobject/actionobject/map/antber/fruit_dumi.obj","raw":{"basic action":["Action/Fruit_dumi.act"]},"width":[160,40],"floating_height":0,"layer":"[normal]","pass_type":"[do not pass]","actions":{"basic action":[{"src":"passiveobject/actionobject/map/antber/action/fruit_dumi.act","ani":"actionobject/map/antber/animation/fruit_dumi","triggers":[]}]}}

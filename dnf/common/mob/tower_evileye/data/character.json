@@ -1,0 +1,172 @@
+{
+ "id": "common/mob/tower_evileye",
+ "name": "罪恶之眼",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/evileye/evileyeani/stay"
+  ],
+  "move": [
+   "animation/evileye/evileyeani/move"
+  ],
+  "sit": [
+   "animation/evileye/evileyeani/sit"
+  ],
+  "damage_1": [
+   "animation/evileye/evileyeani/damage1"
+  ],
+  "damage_2": [
+   "animation/evileye/evileyeani/damage2"
+  ],
+  "attack": [
+   "animation/evileye/evileyeani/laserready",
+   "animation/evileye/evileyeani/laserready",
+   "animation/evileye/evileyeani/eyemissilestart",
+   "animation/evileye/evileyeani/eyesmalllaser"
+  ],
+  "etc": [
+   "animation/evileye/evileyeani/laserstart",
+   "animation/evileye/evileyeani/eyeflash",
+   "animation/evileye/evileyeani/die",
+   "animation/evileye/evileyeani/eyeclose",
+   "animation/evileye/evileyeani/eyeopen",
+   "animation/evileye/evileyeani/eyeflash_quake"
+  ]
+ },
+ "attack_info": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/evileye/tower_evileye.mob",
+  "width": [
+   40,
+   20
+  ],
+  "ability": {
+   "HP MAX": 200,
+   "EQUIPMENT_PHYSICAL_ATTACK": 125,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 125,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[hybrid]",
+   "[fort armor]",
+   "[melee combat]",
+   "[close-carefully]",
+   "[fixture]"
+  ],
+  "level": [
+   22,
+   29
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "cast_speed": [
+   940,
+   1030
+  ],
+  "hit_recovery": [
+   6000,
+   6000
+  ],
+  "weight": [
+   200000,
+   200000
+  ],
+  "sight": 1000,
+  "targeting_nearest": 1,
+  "warlike": 90,
+  "attack_delay": 4000,
+  "attack_kind": [
+   [
+    70.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    1000,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    350,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    15.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    0,
+    0,
+    0,
+    150,
+    0,
+    150,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   9,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   99
+  ],
+  "attack_info": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "name": "罪恶之眼",
+  "id": 55021
+ }
+}

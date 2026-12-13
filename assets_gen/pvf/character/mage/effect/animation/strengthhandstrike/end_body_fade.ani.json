@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/strengthhandstrike/mg_body_blue"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-256,-380],"delay":500,"img":[0,1],"fx":2,"interp":1},{"pos":[-256,-380],"delay":500,"img":[0,1],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

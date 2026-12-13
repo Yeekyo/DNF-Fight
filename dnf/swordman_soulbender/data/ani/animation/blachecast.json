@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/blachecast.ani","loop":0,"frames":[{"delay":80,"pos":[-232,-333],"dmg":[[-16,-5,0,44,10,98]],"sound":"SM_MUSSANG_START","img":["character/swordman/equipment/avatar/skin/sm_body%04d",204]},{"delay":400,"pos":[-232,-333],"dmg":[[-17,-5,0,40,10,110]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",205]}],"total_ms":480}

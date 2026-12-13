@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"down","push_aside":260,"lift_up":130,"direction":"lift_up","hit_wav":"avg_hit_3","hit_info":"cut","blood":[50,0.5],"hit_direction":"front","src":"character/priest/attackinfo/fastmove.atk"}

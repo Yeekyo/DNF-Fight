@@ -1,0 +1,129 @@
+{
+ "id": "common/mob/tower_bossfather",
+ "name": "GBL教大祭司",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/zealot/fatherani/stay"
+  ],
+  "move": [
+   "animation/zealot/fatherani/move"
+  ],
+  "sit": [
+   "animation/zealot/fatherani/sit"
+  ],
+  "damage_1": [
+   "animation/zealot/fatherani/damage1"
+  ],
+  "damage_2": [
+   "animation/zealot/fatherani/damage2"
+  ],
+  "down": [
+   "animation/zealot/fatherani/down"
+  ],
+  "overturn": [
+   "animation/zealot/fatherani/overturn"
+  ],
+  "attack": [
+   "animation/zealot/fatherani/attack"
+  ],
+  "etc": [
+   null,
+   null,
+   "animation/zealot/fatherani/cast",
+   "animation/zealot/commonani/defensebarrier",
+   "animation/zealot/commonani/castbg",
+   "animation/zealot/commonani/casteffect",
+   "animation/zealot/commonani/casteffectglow"
+  ]
+ },
+ "attack_info": [
+  "animation/zealot/attackinfo/faattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/zealot/tower_bossfather.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 250,
+   "EQUIPMENT_PHYSICAL_ATTACK": 130,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 130,
+   "EQUIPMENT_MAGICAL_DEFENSE": 120
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   31,
+   38
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   910,
+   1000
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   60000,
+   60000
+  ],
+  "targeting_time_term": [
+   500
+  ],
+  "sight": 450,
+  "warlike": 90,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    1.0,
+    1,
+    60,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   10,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   48
+  ],
+  "attack_info": [
+   "animation/zealot/attackinfo/faattack"
+  ],
+  "int_data": 602,
+  "name": "GBL教大祭司",
+  "id": 55024
+ }
+}

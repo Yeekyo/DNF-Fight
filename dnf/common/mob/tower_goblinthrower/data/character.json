@@ -1,0 +1,178 @@
+{
+ "id": "common/mob/tower_goblinthrower",
+ "name": "投掷哥布林",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/goblin/animation_thrower/stay"
+  ],
+  "move": [
+   "animation/goblin/animation_thrower/move"
+  ],
+  "sit": [
+   "animation/goblin/animation_thrower/sit"
+  ],
+  "damage_1": [
+   "animation/goblin/animation_thrower/damage1"
+  ],
+  "damage_2": [
+   "animation/goblin/animation_thrower/damage2"
+  ],
+  "down": [
+   "animation/goblin/animation_thrower/down"
+  ],
+  "overturn": [
+   "animation/goblin/animation_thrower/overturn"
+  ],
+  "attack": [
+   "animation/goblin/animation_thrower/throw"
+  ]
+ },
+ "attack_info": [
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/goblin/tower_goblinthrower.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 80,
+   "EQUIPMENT_PHYSICAL_ATTACK": 75,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 80,
+   "EQUIPMENT_MAGICAL_ATTACK": 80,
+   "EQUIPMENT_MAGICAL_DEFENSE": 80
+  },
+  "category": [
+   "[human]",
+   "[goblin]",
+   "[range combat]",
+   "[close-passive]"
+  ],
+  "level": [
+   2,
+   6
+  ],
+  "move_speed": [
+   400,
+   400
+  ],
+  "attack_speed": [
+   320,
+   320
+  ],
+  "cast_speed": [
+   600,
+   690
+  ],
+  "hit_recovery": [
+   500,
+   500
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 300,
+  "targeting_nearest": 1,
+  "warlike": 30,
+  "attack_delay": 3000,
+  "attack_kind": [
+   [
+    20.0,
+    2.0,
+    1.0,
+    1,
+    300,
+    0,
+    0,
+    0,
+    15,
+    0,
+    15,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   1,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   4
+  ],
+  "attack_info": [
+   null
+  ],
+  "name": "投掷哥布林",
+  "modules": {
+   "throw": [
+    {
+     "attack_index": [
+      0
+     ],
+     "passive_object_number": [
+      1
+     ],
+     "passive_object_filename": [
+      "../Goblin/Particle/ThrowStone.ptl"
+     ],
+     "object_type": [
+      1
+     ],
+     "passive_object_index": [
+      30001
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      2
+     ],
+     "passive_object_start_x_cood": [
+      20
+     ],
+     "passive_object_start_y_cood": [
+      0
+     ],
+     "passive_object_start_z_cood": [
+      60
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      "THROW_STONE"
+     ],
+     "obj": "ext/passiveobject/monster/goblin/throwstone",
+     "move": [
+      {
+       "src": "monster/goblin/particle/throwstone.ptl",
+       "x": {
+        "type": "straight line",
+        "v1": 250.0
+       },
+       "life_ms": 1200.0,
+       "landing": "vanish"
+      }
+     ]
+    }
+   ]
+  },
+  "equipment": [
+   "equipment/monster/goblin/tcc2.equ",
+   "equipment/monster/goblin/acc2.equ",
+   "equipment/monster/goblin/hcc3.equ",
+   "equipment/monster/goblin/gcc1.equ"
+  ],
+  "id": 55002
+ }
+}

@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/ghost.ani","loop":1,"frames":[{"delay":160,"pos":[-222,-314],"img":["character/priest/effect/ghost",0]},{"delay":160,"pos":[-222,-314],"img":["character/priest/effect/ghost",2]},{"delay":160,"pos":[-222,-314],"img":["character/priest/effect/ghost",4]},{"delay":160,"pos":[-222,-314],"img":["character/priest/effect/ghost",6]}],"total_ms":640}

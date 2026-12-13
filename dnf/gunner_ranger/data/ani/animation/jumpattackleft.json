@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/jumpattackleft.ani","loop":0,"frames":[{"delay":50,"pos":[-248,-375],"dmg":[[-15,-5,67,56,10,50],[0,-5,40,40,10,26]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",73]},{"delay":50,"pos":[-248,-375],"dmg":[[-15,-5,71,54,10,50],[2,-5,40,38,10,30]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",74]}],"total_ms":100}

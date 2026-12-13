@@ -1,0 +1,1 @@
+{"src":"passiveobject/monster/darkelf/animation/arrow.ani","loop":0,"frames":[{"delay":200,"pos":[-43,-6],"atk":[[-37,-5,-7,71,10,14]],"dmg":[[-33,-5,-7,63,10,14]],"img":["monster/darkelf/arrow",0]}],"total_ms":200}

@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/getitem.ani","loop":0,"frames":[{"delay":200,"pos":[-248,-380],"dmg":[[-17,-5,0,43,10,50]],"img":["character/fighter/equipment/avatar/skin/ft_body%04d",38]}],"total_ms":200}

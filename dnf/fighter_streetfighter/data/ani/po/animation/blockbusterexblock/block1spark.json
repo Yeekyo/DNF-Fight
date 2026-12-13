@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/blockbusterexblock/block1spark.ani","loop":1,"frames":[{"delay":1000,"pos":[-454,-279],"img":["character/fighter/effect/blockbusterex/block1spark",0]},{"delay":0,"pos":[-454,-279],"rot":6.283185005187988,"img":["character/fighter/effect/blockbusterex/block1spark",0]}],"total_ms":1000}

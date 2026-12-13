@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/junkspin/objects/box"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-36,-24],"delay":1000,"img":[0,0],"atk":[[-50,-25,-80,100,50,120]],"interp":1},{"pos":[-36,-24],"delay":1000,"img":[0,0],"atk":[[-50,-25,-80,100,50,120]],"rot":6.283185005187988}]}

@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/trylegsuplexexsecond.ani","loop":0,"frames":[{"delay":200,"pos":[-248,-380],"dmg":[[-17,-5,0,30,10,60],[12,-4,24,16,7,25]],"sound":"TFJUMP","img":["character/fighter/equipment/avatar/skin/ft_body%04d",48]}],"total_ms":200,"als":[["[use animation]",["../Effect/Animation/LegSuplexEx/AttackerUp.ani","up"]],["[add]",[0,10000,"up"]]]}

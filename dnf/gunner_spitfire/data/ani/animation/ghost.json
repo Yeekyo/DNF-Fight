@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/ghost.ani","loop":1,"frames":[{"delay":160,"pos":[-248,-375],"img":["character/gunner/effect/ghost",0]},{"delay":160,"pos":[-248,-375],"img":["character/gunner/effect/ghost",2]},{"delay":160,"pos":[-248,-375],"img":["character/gunner/effect/ghost",4]},{"delay":160,"pos":[-248,-375],"img":["character/gunner/effect/ghost",6]}],"total_ms":640}

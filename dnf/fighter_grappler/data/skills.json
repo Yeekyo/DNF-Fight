@@ -1,0 +1,2293 @@
+{
+ "2": {
+  "name": "蹲伏",
+  "name2": "Crouch",
+  "type": "[active]",
+  "explain": "蹲下并避开敌人的上段判定式攻击。",
+  "max_level": 10,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + C",
+  "level_property": [
+   1,
+   99,
+   "蹲下时间上限 : <float1>秒\r\n物理攻击力 : <int>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   20,
+   "Character/Fighter/Effect/SkillIcon.img",
+   21
+  ],
+  "mp": 3.0,
+  "mp_raw": [
+   3,
+   4
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   0
+  ],
+  "level_row": [
+   2000,
+   -500,
+   200
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 2,
+  "key": "crouch",
+  "level": 1,
+  "file": "skill/fighter/crouch.skl",
+  "awakening": false,
+  "anis": [
+   "animation/crouch"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "5": {
+  "name": "上勾拳",
+  "name2": "Muse Upper",
+  "type": "[active]",
+  "explain": "向敌人发出上勾拳并使其浮空，施放的瞬间有霸体判定。",
+  "max_level": 50,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <float1>%% + <int>\r\n浮空力比率 : <float1>%%力量\r\n发动速度增加率 : <float1>%%",
+   -1,
+   1,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   2,
+   0.2857,
+   -1,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   8,
+   "Character/Fighter/Effect/SkillIcon.img",
+   9
+  ],
+  "mp": 6.84,
+  "mp_raw": [
+   5,
+   15
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   9,
+   158,
+   516,
+   40
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 5,
+  "key": "liftupper",
+  "level": 10,
+  "file": "skill/fighter/liftupper.skl",
+  "awakening": false,
+  "anis": [
+   "animation/liftupper"
+  ],
+  "atks": [
+   "attackinfo/liftupper"
+  ],
+  "objs": []
+ },
+ "6": {
+  "name": "下段踢",
+  "name2": "Low Kick",
+  "type": "[active]",
+  "explain": "向敌人下段发出高伤害的踢脚攻击， 可以攻击倒地的敌人， 而且能使被击中的敌人出现较长时间的僵直。",
+  "max_level": 50,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <float1>%% + <int>\r\n发动速度增加率 : <float1>%%",
+   -1,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   6,
+   "Character/Fighter/Effect/SkillIcon.img",
+   7
+  ],
+  "mp": 76.61,
+  "mp_raw": [
+   10,
+   112
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   33,
+   253,
+   32
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 6,
+  "key": "damagelowkick",
+  "level": 33,
+  "file": "skill/fighter/damagelowkick.skl",
+  "awakening": false,
+  "anis": [
+   "animation/crashlowkick",
+   "animation/damagelowkick",
+   "animation/strongestlowkick",
+   "animation/strongestlowkickready",
+   "animation/strongestlowkickstamp"
+  ],
+  "atks": [
+   "attackinfo/crashlowkick",
+   "attackinfo/strongestlowkick",
+   "attackinfo/damagelowkick"
+  ],
+  "objs": [
+   "po/strongestlowkicksub"
+  ]
+ },
+ "7": {
+  "name": "钢筋铁骨",
+  "name2": "铁金钢",
+  "type": "[passive]",
+  "explain": "使自身的身体强悍如钢铁， 并增加一定的物防和体力。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "增加物防 : <int>\r\n增加体力 : <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   56,
+   "Character/Fighter/Effect/SkillIcon.img",
+   57
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0
+  ],
+  "level_row": [
+   1467,
+   38
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 7,
+  "key": "ironskin",
+  "level": 23,
+  "file": "skill/fighter/ironskin.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "8": {
+  "name": "分身",
+  "name2": "分身",
+  "type": "[active]",
+  "explain": "生成分身扰乱敌人的攻击或阻挡子弹。",
+  "max_level": 20,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : → + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n分身数量 : <int>个",
+   -1,
+   1,
+   0.001,
+   -1,
+   0,
+   1.0
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   15000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   12,
+   "Character/Fighter/Effect/SkillIcon.img",
+   13
+  ],
+  "mp": 42.95,
+  "mp_raw": [
+   6,
+   84
+  ],
+  "casting_time_ms": 200.0,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   10,
+   5000,
+   120
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 8,
+  "key": "kensin",
+  "level": 10,
+  "file": "skill/fighter/kensin.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "9": {
+  "name": "背摔",
+  "name2": "Suplex",
+  "type": "[active]",
+  "explain": "抓住前方敌人并猛力把其倒摔向背后地面。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令: →(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n冲击波物理攻击力 : <int>",
+   -1,
+   2,
+   1.0,
+   -2,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 6000,
+  "cool_time_raw": [
+   6000,
+   6000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   0,
+   "Character/Fighter/Effect/SkillIcon.img",
+   1
+  ],
+  "mp": 71.48,
+  "mp_raw": [
+   20,
+   168
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   300,
+   500
+  ],
+  "level_row": [
+   178,
+   192,
+   178
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 9,
+  "key": "suplex",
+  "level": 25,
+  "file": "skill/fighter/suplex.skl",
+  "awakening": false,
+  "anis": [
+   "animation/backsuplex",
+   "animation/hurricanesupersuplexairgrab",
+   "animation/hurricanesupersuplexfall",
+   "animation/hurricanesupersuplexfinish",
+   "animation/hurricanesupersuplexgrab",
+   "animation/hurricanesupersuplexjump",
+   "animation/hurricanesupersuplexupper",
+   "animation/jumpsuplex",
+   "animation/jumpsuplexlariat",
+   "animation/legsuplexexspin",
+   "animation/legsuplexexthrow1",
+   "animation/legsuplexexthrow2",
+   "animation/legsuplexkick",
+   "animation/legsuplexthrow",
+   "animation/suplex",
+   "animation/suplexcyclonecrash",
+   "animation/suplexcycloneexjump",
+   "animation/suplexcycloneexspin",
+   "animation/suplexcyclonefinish",
+   "animation/suplexcycloneturn",
+   "animation/tryjumpsuplex",
+   "animation/trylegsuplex",
+   "animation/trylegsuplexexsecond",
+   "animation/trysuplex",
+   "animation/trysuplexcyclone"
+  ],
+  "atks": [
+   "attackinfo/legsuplexkick",
+   "attackinfo/suplexcycloneexspin",
+   "attackinfo/suplexcycloneex",
+   "attackinfo/jumpsuplex",
+   "attackinfo/legsuplexexspin",
+   "attackinfo/suplexcyclonecrash",
+   "attackinfo/jumpsuplexheading",
+   "attackinfo/suplex",
+   "attackinfo/suplexcyclonefinish",
+   "attackinfo/jumpsuplexlariat"
+  ],
+  "objs": [
+   "po/suplexsub",
+   "po/atsuplexcycloneenemysub",
+   "po/legsuplexexsub_1",
+   "po/atsuplexcyclonebodyhit",
+   "po/suplexcyclonefinishsub",
+   "po/atjumpsuplexsub",
+   "po/jumpsuplexsub",
+   "po/atsuplexcyclonesub",
+   "po/suplexcyclonesub",
+   "po/legsuplexexsub_2",
+   "po/legsuplexsub",
+   "po/suplexcycloneexsub",
+   "po/suplexcycloneexfinishsub"
+  ]
+ },
+ "10": {
+  "name": "背摔强化",
+  "name2": "Back Breaker",
+  "type": "[passive]",
+  "explain": "从敌人背后施放[背摔]时，可以增加攻击力和暴击率。",
+  "max_level": 10,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "攻击力增加率 : <int>%%\r\n对周围攻击力增加率 : <int>%%\r\n暴击率增加率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   4,
+   "Character/Fighter/Effect/SkillIcon.img",
+   5
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   21,
+   21,
+   10
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 10,
+  "key": "backsuplex",
+  "level": 1,
+  "file": "skill/fighter/backsuplex.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "12": {
+  "name": "念气波",
+  "name2": "念弹",
+  "type": "[active]",
+  "explain": "使念气实体化后向前方敌人发射， 可以对敌人造成光属性魔法伤害。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "大小比率 : <int>%%\r\n射程 : <int>px\r\n魔法攻击力 : <float1>%% + <int>\r\n感电几率 : <float1>%%\r\n感电持续时间 : <float1>秒\r\n感电攻击力 : <int>\r\n感电Lv : Lv<int>",
+   -1,
+   4,
+   1.0,
+   -1,
+   0,
+   0.4,
+   -1,
+   1,
+   1.0,
+   -2,
+   7,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   5,
+   0.001,
+   -6,
+   6,
+   1.0,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 1000,
+  "cool_time_raw": [
+   1000,
+   1000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   28,
+   "Character/Fighter/Effect/SkillIcon.img",
+   29
+  ],
+  "mp": 15.0,
+  "mp_raw": [
+   15,
+   154
+  ],
+  "casting_time_ms": 250.0,
+  "static_data": [
+   300,
+   500
+  ],
+  "level_row": [
+   600,
+   68,
+   50,
+   16,
+   100,
+   3000,
+   20,
+   3
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 12,
+  "key": "energyball",
+  "level": 1,
+  "file": "skill/fighter/energyball.skl",
+  "awakening": false,
+  "anis": [
+   "animation/nenflower",
+   "animation/nenofbrilliancecast",
+   "animation/nenofbrilliancecharge",
+   "animation/nenofbrilliancefinish"
+  ],
+  "atks": [],
+  "objs": [
+   "po/nenofbrilliance00",
+   "po/nenflowerblast",
+   "po/energyball",
+   "po/nenguardex",
+   "po/nenguard",
+   "po/nenofbrillianceexp",
+   "po/atenergyball"
+  ]
+ },
+ "13": {
+  "name": "抛沙",
+  "name2": "Sand Thrower",
+  "type": "[active]",
+  "explain": "抛出沙子攻击敌人， 使敌人受到伤害的同时有一定几率使其进入失明状态。\r\n    转职成为街霸时， 才可以取消中断普通攻击动作， 并立即施放该技能。",
+  "max_level": 50,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→ + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n失明几率 : <int>%%\r\n失明持续时间 : <int>秒\r\n减少视野 : <int>%%\r\n减少命中率 : <int>%%\r\n失明Lv : Lv<int>",
+   -1,
+   2,
+   1.0,
+   -2,
+   6,
+   1.0,
+   -1,
+   0,
+   0.1,
+   -1,
+   3,
+   0.001,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 3000,
+  "cool_time_raw": [
+   3000,
+   3000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   24,
+   "Character/Fighter/Effect/SkillIcon.img",
+   25
+  ],
+  "mp": 29.18,
+  "mp_raw": [
+   15,
+   154
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   150,
+   300,
+   0
+  ],
+  "level_row": [
+   410,
+   23,
+   116,
+   2931,
+   29,
+   4,
+   8
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 13,
+  "key": "throwsand",
+  "level": 6,
+  "file": "skill/fighter/throwsand.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/atthrowsand",
+   "po/throwsand"
+  ]
+ },
+ "17": {
+  "name": "鹰踏",
+  "name2": "Aerial Stamp",
+  "type": "[active]",
+  "explain": "在空中跳跃著踩踏敌人并给予敌人一定伤害。",
+  "max_level": 70,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : (在空中) Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n踩踏次数上限 : <int>次\r\n最后踩踏物理攻击力 : <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -2,
+   4,
+   1.0
+  ],
+  "cool_time_ms": 7000,
+  "cool_time_raw": [
+   7000,
+   7000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   34,
+   "Character/Fighter/Effect/SkillIcon.img",
+   35
+  ],
+  "mp": 25.3,
+  "mp_raw": [
+   10,
+   98
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   -850
+  ],
+  "level_row": [
+   92,
+   3,
+   235,
+   13,
+   13
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 17,
+  "key": "stomp",
+  "level": 13,
+  "file": "skill/fighter/stomp.skl",
+  "awakening": false,
+  "anis": [
+   "animation/stomp",
+   "animation/stompfinish"
+  ],
+  "atks": [
+   "attackinfo/stompfinish",
+   "attackinfo/stomp"
+  ],
+  "objs": []
+ },
+ "18": {
+  "name": "螺旋彗星落",
+  "name2": "Spire",
+  "type": "[active]",
+  "explain": "旋转一圈，并抓取一定范围内的所有敌人向空中跳跃，然后再将敌人用力砸向地面使其受到极大伤害，跳跃时可以用方向键改变砸击方向。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "抓取敌人物理攻击力 : <int>\r\n冲击波物理攻击力 : <int>\r\n敌人之间冲撞物理攻击力 : <int>",
+   -2,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   38,
+   "Character/Fighter/Effect/SkillIcon.img",
+   39
+  ],
+  "mp": 254.35,
+  "mp_raw": [
+   150,
+   600
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   720,
+   500,
+   200,
+   720,
+   850,
+   1200,
+   80,
+   200,
+   40,
+   100,
+   100
+  ],
+  "level_row": [
+   478,
+   287,
+   96
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 18,
+  "key": "spire",
+  "level": 17,
+  "file": "skill/fighter/spire.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "22": {
+  "name": "摔技强化",
+  "name2": "Powerful Take Down",
+  "type": "[passive]",
+  "explain": "使用[背摔]、 [抛投]、 [霹雳肘击]、 [空绞锤]、 [螺旋彗星落]、 [地狱摇篮]、 [裂石破天]、 [末日风暴]技能攻击周围敌人时，可以增加冲击波、 间接攻击的攻击范围和攻击力。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "攻击范围增加比率 : <float1>%%\r\n间接攻击增加率 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   98,
+   "Character/Fighter/Effect/SkillIcon.img",
+   99
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   120,
+   50
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 22,
+  "key": "suplexsubpowerup",
+  "level": 10,
+  "file": "skill/fighter/suplexsubpowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "46": {
+  "name": "前踢",
+  "name2": "Hammer Kick",
+  "type": "[active]",
+  "explain": "向敌人发出强威力的踢腿， 可以踢飞敌人。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑(按住状态下) + Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>物攻\r\n击飞力比率 : <float1>%%",
+   -1,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   0,
+   0.25
+  ],
+  "cool_time_ms": 3000,
+  "cool_time_raw": [
+   3000,
+   3000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   96,
+   "Character/Fighter/Effect/SkillIcon.img",
+   97
+  ],
+  "mp": 30.7,
+  "mp_raw": [
+   10,
+   112
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   600,
+   -10000,
+   1200,
+   -10000
+  ],
+  "level_row": [
+   497,
+   248,
+   158,
+   45
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 46,
+  "key": "singlekick",
+  "level": 15,
+  "file": "skill/fighter/singlekick.skl",
+  "awakening": false,
+  "anis": [
+   "animation/singlekick"
+  ],
+  "atks": [
+   "attackinfo/singlekick"
+  ],
+  "objs": []
+ },
+ "49": {
+  "name": "抛投",
+  "name2": "Ropling",
+  "type": "[active]",
+  "explain": "����ĤH�}�V�e��ߺL�A�Ϩ�Ｒ�쪺�ĤH�y���@�w�ˮ`; �Q�ߺL���ĤH�u���b�����پ��Φa���Z�~�|����ˮ`�C",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑→ + Z",
+  "level_property": [
+   1,
+   99,
+   "�����پ����z�����O : <int>\r\n����a�����z�����O : <int>\r\n�����ʪ��z�����O : <int>\r\n����ɶ��W�� : <float2>��\r\n�V�W�ߺL�������O : �V���B �k�ߺL��<int>%%\r\n�V�U�ߺL�������O : �V���B �k�ߺL��<int>%%",
+   -2,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   3,
+   0.001,
+   12,
+   12,
+   1.0,
+   13,
+   13,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   108,
+   "Character/Fighter/Effect/SkillIcon.img",
+   109
+  ],
+  "mp": 197.39,
+  "mp_raw": [
+   110,
+   780
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   330,
+   700,
+   200,
+   200,
+   500,
+   100,
+   300,
+   200,
+   500,
+   100000,
+   5,
+   500,
+   95,
+   90,
+   60,
+   35,
+   60
+  ],
+  "level_row": [
+   163,
+   187,
+   106,
+   1466
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 49,
+  "key": "throwenemy",
+  "level": 10,
+  "file": "skill/fighter/throwenemy.skl",
+  "awakening": false,
+  "anis": [
+   "animation/throwenemyhold",
+   "animation/throwenemythrow",
+   "animation/trythrowenemy"
+  ],
+  "atks": [],
+  "objs": [
+   "po/throwenemysub"
+  ]
+ },
+ "50": {
+  "name": "暴力抓取",
+  "name2": "Definite Grab!",
+  "type": "[active]",
+  "explain": "使[背摔]、 [抛投]、 [霹雳肘击]、 [空绞锤]、 [螺旋彗星落]、 [地狱摇篮]、 [裂石破天]、 [末日风暴]技能的抓取动作出现霸体判定，并使这些技能的命中率变成100%%，而且增加攻击力，效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n抓取攻击力增加率 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 36000,
+  "cool_time_raw": [
+   36000,
+   55000
+  ],
+  "start_cool_ms": 10000,
+  "required_level": 18,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   114,
+   "Character/Fighter/Effect/SkillIcon.img",
+   115
+  ],
+  "mp": 115.26,
+  "mp_raw": [
+   30,
+   210
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   -120
+  ],
+  "level_row": [
+   12150,
+   20
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 50,
+  "key": "definitegrab",
+  "level": 10,
+  "file": "skill/fighter/definitegrab.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "51": {
+  "name": "滑行抓取",
+  "name2": "Sliding Grab",
+  "type": "[passive]",
+  "explain": "在前冲状态下使用[背摔]、 [抛投]、 [螺旋彗星落]、 [地狱摇篮]、 [末日风暴]技能时，可以滑行抓取敌人。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "滑行速度 : <float1>%%",
+   -1,
+   0,
+   0.625
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   116,
+   "Character/Fighter/Effect/SkillIcon.img",
+   117
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   400,
+   50
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 51,
+  "key": "slidegrab",
+  "level": 10,
+  "file": "skill/fighter/slidegrab.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "54": {
+  "name": "野蛮冲撞",
+  "name2": "Shoulder Tackle",
+  "type": "[active]",
+  "explain": "向前滑行的同时用肩部猛力撞击敌人，可以击飞敌人并使敌人撞到的其他敌人受到一定伤害。\r\n命中敌人后，可以立即施放[背摔]、[抛投]、[霹雳肘击]、[螺旋彗星落]、[地狱摇篮]、[末日风暴]技能形成连击。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "蓄气时间上限 : <float1>秒\r\n对冲撞的敌人攻击力 : <float1>%%~<float1>%%武器物攻\r\n间接性攻击力 : <int>~<int>物攻",
+   0,
+   0,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   120,
+   "Character/Fighter/Effect/SkillIcon.img",
+   121
+  ],
+  "mp": 151.88,
+  "mp_raw": [
+   50,
+   420
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   300,
+   -500,
+   550,
+   700,
+   -1000,
+   0,
+   5000
+  ],
+  "level_row": [
+   366,
+   550,
+   220,
+   330
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 54,
+  "key": "shouldertackle",
+  "level": 20,
+  "file": "skill/fighter/shouldertackle.skl",
+  "awakening": false,
+  "anis": [
+   "animation/shouldertackle"
+  ],
+  "atks": [
+   "attackinfo/shouldertackle"
+  ],
+  "objs": []
+ },
+ "55": {
+  "name": "抓轰炮",
+  "name2": "Grab Cannon",
+  "type": "[passive]",
+  "explain": "对无法抓取的敌人施展[背摔]、[抛投]、[螺旋彗星落]时，可强力推开敌人并给予一定伤害。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   122,
+   "Character/Fighter/Effect/SkillIcon.img",
+   123
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   300,
+   100,
+   700,
+   300
+  ],
+  "level_row": [
+   100,
+   110
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 55,
+  "key": "grabcannon",
+  "level": 1,
+  "file": "skill/fighter/grabcannon.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "57": {
+  "name": "柔道家：轻甲专精",
+  "name2": "Grappler's Light Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备轻甲系防具时， 可以增加力量、 精神、 MP恢复速度、 MP最大值、 HP最大值、 硬直和物防。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   126,
+   "Character/Fighter/Effect/SkillIcon.img",
+   127
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   50,
+   0,
+   100,
+   150,
+   0,
+   20,
+   30,
+   15,
+   200,
+   200,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 57,
+  "key": "armormasterylightgp",
+  "level": 1,
+  "file": "skill/fighter/armormasterylightgp.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "58": {
+  "name": "旋风腿",
+  "name2": "旋风腿",
+  "type": "[active]",
+  "explain": "快速旋转身体向前移动，并用连续的扫腿攻击周围的敌人。",
+  "max_level": 50,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ←↓→ + C",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%%\r\n攻击次数 : <int>次",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0
+  ],
+  "cool_time_ms": 10000,
+  "cool_time_raw": [
+   10000,
+   10000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   128,
+   "Character/Fighter/Effect/SkillIcon.img",
+   129
+  ],
+  "mp": 87.76,
+  "mp_raw": [
+   50,
+   420
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   250,
+   50,
+   100
+  ],
+  "level_row": [
+   61,
+   4
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 58,
+  "key": "whirlwindkick",
+  "level": 6,
+  "file": "skill/fighter/whirlwindkick.skl",
+  "awakening": false,
+  "anis": [
+   "animation/whirlwindkick"
+  ],
+  "atks": [
+   "attackinfo/whirlwindkick"
+  ],
+  "objs": []
+ },
+ "62": {
+  "name": "空绞锤",
+  "name2": "Airsteiner",
+  "type": "[active]",
+  "explain": "在空中用双腿夹住敌人并砸向地面， 砸到地面时可以对周围敌人造成伤害。",
+  "max_level": 70,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (跳跃状态下) C",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>\r\n冲击波物理攻击力 : <int>\r\n夹住浮空的敌人时攻击力增加率 : <int>%%",
+   -2,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   3,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   138,
+   "Character/Fighter/Effect/SkillIcon.img",
+   139
+  ],
+  "mp": 118.84,
+  "mp_raw": [
+   50,
+   300
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   500,
+   250,
+   15
+  ],
+  "level_row": [
+   399,
+   239
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 62,
+  "key": "legsuplex",
+  "level": 20,
+  "file": "skill/fighter/legsuplex.skl",
+  "awakening": false,
+  "anis": [
+   "animation/legsuplexexspin",
+   "animation/legsuplexexthrow1",
+   "animation/legsuplexexthrow2",
+   "animation/legsuplexkick",
+   "animation/legsuplexthrow",
+   "animation/trylegsuplex",
+   "animation/trylegsuplexexsecond"
+  ],
+  "atks": [
+   "attackinfo/legsuplexkick",
+   "attackinfo/legsuplexexspin"
+  ],
+  "objs": [
+   "po/legsuplexexsub_1",
+   "po/legsuplexexsub_2",
+   "po/legsuplexsub"
+  ]
+ },
+ "63": {
+  "name": "末日风暴",
+  "name2": "Gigantic Typhoon",
+  "type": "[active]",
+  "explain": "抓取一名敌人后快速旋转并在自身周围生成一个巨大风暴，风暴可以吸附碰到风暴的敌人并使敌人受到持续伤害。 施放者最后一击可以跳至空中并用强力一拳砸向地面，可以产生冲击波攻击周围的敌人。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "风暴多段攻击间隔 : <float1>秒\r\n抓取敌人物理攻击力 : <int>\r\n吸附敌人物理攻击力 : <int>\r\n抓取敌人最后一击物理攻击力 : <int>\r\n吸附敌人最后一击物理攻击力 : <int>\r\n最后一击冲击波范围 : <int>px\r\n风暴持续时间 : <float2>秒",
+   2,
+   2,
+   0.001,
+   -2,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -2,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   7,
+   0.001
+  ],
+  "cool_time_ms": 140000,
+  "cool_time_raw": [
+   140000,
+   140000
+  ],
+  "start_cool_ms": 90000,
+  "required_level": 48,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   136,
+   "Character/Fighter/Effect/SkillIcon.img",
+   137
+  ],
+  "mp": 900.0,
+  "mp_raw": [
+   900,
+   1200
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   500,
+   500,
+   300,
+   150
+  ],
+  "level_row": [
+   26,
+   16,
+   291,
+   175,
+   303,
+   102,
+   51,
+   5069,
+   403,
+   102,
+   51,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 63,
+  "key": "typhoon",
+  "level": 1,
+  "file": "skill/fighter/typhoon.skl",
+  "awakening": true,
+  "anis": [
+   "animation/failtyphoon",
+   "animation/trytyphoon",
+   "animation/typhoonfinish",
+   "animation/typhoonquake",
+   "animation/typhoonspin",
+   "animation/typhoonupper"
+  ],
+  "atks": [
+   "attackinfo/typhoon"
+  ],
+  "objs": [
+   "po/typhoonsub",
+   "po/attyphoongroundexplosion",
+   "po/attyphoonkickexplosion"
+  ]
+ },
+ "66": {
+  "name": "抓取奥义",
+  "name2": "Grab Mastery",
+  "type": "[passive]",
+  "explain": "将抓取动作提升到极致，使抓取动作增加回避率，且增加普通命中率。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "增加回避率 : <float1>%%\r\n增加命中率 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 48,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   144,
+   "Character/Fighter/Effect/SkillIcon.img",
+   145
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   14,
+   14
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 66,
+  "key": "grabmastery",
+  "level": 1,
+  "file": "skill/fighter/grabmastery.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "84": {
+  "name": "疾风追击",
+  "name2": "Blast Batter",
+  "type": "[active]",
+  "explain": "前冲攻击后，透过快速连续的攻击给予敌人一定伤害；前冲攻击命中敌人时，敌人不会倒地，疾风追击的每一击会消耗自身一定量的MP。",
+  "max_level": 70,
+  "command": [
+   "(ATTACK)"
+  ],
+  "command_explain": "操作指令 : (前冲攻击中) X",
+  "level_property": [
+   1,
+   99,
+   "第1击物理攻击力 : <int>%%\r\n第2击物理攻击力 : <int>%%\r\n第3击物理攻击力 : <int>%%\r\n第4击物理攻击力 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   176,
+   "Character/Fighter/Effect/SkillIcon.img",
+   177
+  ],
+  "mp": 12.28,
+  "mp_raw": [
+   8,
+   67
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   1200,
+   -10000,
+   1200,
+   -10000,
+   600,
+   -10000,
+   0
+  ],
+  "level_row": [
+   60,
+   88,
+   73,
+   119
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 84,
+  "key": "dashafterdash",
+  "level": 6,
+  "file": "skill/fighter/dashafterdash.skl",
+  "awakening": false,
+  "anis": [
+   "animation/dashafterdashcombo1",
+   "animation/dashafterdashcombo2",
+   "animation/dashafterdashcombo3",
+   "animation/dashafterdashcombo4",
+   "animation/dashpunch",
+   "animation/dashpunchex"
+  ],
+  "atks": [
+   "attackinfo/dashafterdashcombo1",
+   "attackinfo/dashpunchex",
+   "attackinfo/dashpunch",
+   "attackinfo/dashafterdashcombo3",
+   "attackinfo/dashafterdashcombo2",
+   "attackinfo/dashafterdashcombo4"
+  ],
+  "objs": [
+   "po/dashpunchexbodyhit"
+  ]
+ },
+ "86": {
+  "name": "金刚碎",
+  "name2": "Vajra Crash",
+  "type": "[active]",
+  "explain": "向前方小跳后用拳猛击地面，使敌人受到一定伤害并引发冲击波攻击敌人，可以使周围的敌人再次受到伤害并浮空。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "拳击物理攻击力 : <int>%%\r\n冲击波物理攻击力 : <int>\r\n范围增加比率 : <float1>%%\r\n浮空力比率 : <float1>%%\r\n施放后的僵直时间 : <float2>秒",
+   -1,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   0.4,
+   -1,
+   4,
+   0.001
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   192,
+   "Character/Fighter/Effect/SkillIcon.img",
+   193
+  ],
+  "mp": 111.62,
+  "mp_raw": [
+   20,
+   238
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   150,
+   100,
+   50
+  ],
+  "level_row": [
+   198,
+   198,
+   124,
+   411,
+   385
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 86,
+  "key": "earthbreak",
+  "level": 30,
+  "file": "skill/fighter/earthbreak.skl",
+  "awakening": false,
+  "anis": [
+   "animation/earthbreak"
+  ],
+  "atks": [
+   "attackinfo/earthbreak"
+  ],
+  "objs": [
+   "po/earthbreakin_0",
+   "po/earthbreakin",
+   "po/earthbreakout_0",
+   "po/atearthbreakout",
+   "po/atearthbreakin",
+   "po/earthbreakout"
+  ]
+ },
+ "87": {
+  "name": "霹雳肘击",
+  "name2": "Breaking Elbow",
+  "type": "[active]",
+  "explain": "抓起倒地的敌人，并用强劲的肘击攻击该敌人使其受到巨大伤害，同时还会生成冲击波使周围的敌人受到一定的伤害。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "攻击力 : <int>%%武器物攻\r\n冲击波攻击力 : <int>物攻\r\n冲击波范围比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   4,
+   4,
+   1.0,
+   5,
+   5,
+   1.0
+  ],
+  "cool_time_ms": 12000,
+  "cool_time_raw": [
+   12000,
+   12000
+  ],
+  "start_cool_ms": null,
+  "required_level": 30,
+  "icon": [
+   "Character/Fighter/Effect/SkillIcon.img",
+   180,
+   "Character/Fighter/Effect/SkillIcon.img",
+   181
+  ],
+  "mp": 151.88,
+  "mp_raw": [
+   50,
+   420
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   600,
+   300,
+   800,
+   500,
+   30,
+   15
+  ],
+  "level_row": [
+   372,
+   223,
+   81
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "dungeon",
+   "pvp"
+  ],
+  "id": 87,
+  "key": "holdup",
+  "level": 20,
+  "file": "skill/fighter/holdup.skl",
+  "awakening": false,
+  "anis": [
+   "animation/holduphit",
+   "animation/holduphold",
+   "animation/holduptry"
+  ],
+  "atks": [
+   "attackinfo/holduptry",
+   "attackinfo/holduphit"
+  ],
+  "objs": [
+   "po/holdupsub",
+   "po/atholdupsub"
+  ]
+ },
+ "169": {
+  "name": "后跳",
+  "name2": "Back Step",
+  "type": "[active]",
+  "explain": "使自身向后方小跳并避开敌人的攻击。",
+  "max_level": 1,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+C",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   0,
+   "Character/Common/SkillIcon.img",
+   1
+  ],
+  "mp": 1,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 169,
+  "key": "backstep",
+  "level": 1,
+  "file": "skill/fighter/backstep.skl",
+  "awakening": false,
+  "anis": [
+   "animation/tiger_end_backstepbody",
+   "animation/tigerendbackstep"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "174": {
+  "name": "基础精通",
+  "name2": "Basic Attack Power Up",
+  "type": "[passive]",
+  "explain": "增加基本攻击、 前冲攻击、 跳跃攻击的攻击力。",
+  "max_level": 100,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "基本攻击力增加量 : <float1>%%\r\n前冲攻击力增加量 : <float1>%%\r\n跳跃攻击力增加量 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   76,
+   "Character/Common/SkillIcon.img",
+   77
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 174,
+  "key": "basicattackup",
+  "level": 80,
+  "file": "skill/fighter/basicattackup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "175": {
+  "name": "跃翔",
+  "name2": "跳跃",
+  "type": "[active]",
+  "explain": "增加自身的跳跃力， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   6,
+   "Character/Common/SkillIcon.img",
+   7
+  ],
+  "mp": 21.16,
+  "mp_raw": [
+   13,
+   44
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   9000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 175,
+  "key": "jumppowerup",
+  "level": 6,
+  "file": "skill/fighter/jumppowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "190": {
+  "name": "受身蹲伏",
+  "name2": "Quick Standing",
+  "type": "[active]",
+  "explain": "使自身在倒地状态下迅速起身并采取蹲伏姿势； 蹲伏状态下， 自身会进入无敌状态， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (倒地状态下) C",
+  "level_property": [
+   1,
+   99,
+   "蹲伏姿势无敌时间 : <float1>秒\r\n起身时霸体时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   46,
+   "Character/Common/SkillIcon.img",
+   47
+  ],
+  "mp": 1.0,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   0
+  ],
+  "level_row": [
+   1500,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 190,
+  "key": "quickstanding",
+  "level": 1,
+  "file": "skill/fighter/quickstanding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "195": {
+  "name": "生命之源",
+  "name2": "The source of life",
+  "type": "[passive]",
+  "explain": "增加HP最大值。",
+  "max_level": 30,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "HP最大值变化量 : <int>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 0,
+  "icon": [
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   112,
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   113
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   2400
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 195,
+  "key": "basichpmaxup",
+  "level": 14,
+  "file": "skill/fighter/basichpmaxup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ }
+}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":150,"lift_up":500,"direction":"horizon","hit_wav":"PUNCH3_HIT","hit_info":"blow","no_blood":[20,1.0],"bounce":1,"src":"character/priest/attackinfo/machinegunjabexfinish.atk"}

@@ -1,0 +1,1 @@
+{"damage_bonus":15,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"damage","push_aside":0,"lift_up":0,"hit_wav":"WRAITH_KISS","direction":"down","hit_info":"blow","no_blood":[0,1.0],"src":"monster/wraith/attackinfo/drainmp.atk"}

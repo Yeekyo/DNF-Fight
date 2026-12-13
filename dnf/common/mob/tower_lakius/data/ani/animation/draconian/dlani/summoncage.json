@@ -1,0 +1,1 @@
+{"src":"monster/draconian/dlani/summoncage.ani","loop":0,"frames":[{"delay":500,"pos":[-243,-380],"dmg":[[-10,-20,-1,66,41,66]],"img":["monster/draconian/draco_lakius",32]},{"delay":50,"pos":[-243,-380],"dmg":[[-10,-20,-1,66,41,66]],"img":["monster/draconian/draco_lakius",33]}],"total_ms":550}

@@ -1,0 +1,1 @@
+{"src":"monster/spirit/magedarkanimation/eatdecoy.ani","loop":0,"frames":[{"delay":100,"pos":[-162,-268],"dmg":[[-15,-6,-5,35,12,76]],"img":["monster/spirit/summonstalker",13]},{"delay":100,"pos":[-162,-268],"dmg":[[7,-6,26,38,12,46],[-13,-6,-5,29,12,43]],"img":["monster/spirit/summonstalker",17]}],"total_ms":200}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/flashmine/expeffect.ani","loop":0,"frames":[{"delay":80,"pos":[-119,-71],"fx":2,"img":["character/gunner/effect/flashmine/start2",0]},{"delay":80,"pos":[-119,-71],"fx":2,"img":["character/gunner/effect/flashmine/start2",1]},{"delay":80,"pos":[-119,-71],"fx":2,"img":["character/gunner/effect/flashmine/start2",2]}],"total_ms":240}

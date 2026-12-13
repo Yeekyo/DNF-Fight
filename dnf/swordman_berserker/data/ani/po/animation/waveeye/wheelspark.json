@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/animation/waveeye/wheelspark.ani","loop":1,"frames":[{"delay":70,"pos":[-19,17],"fx":2,"img":["character/swordman/effect/waveeye/chick",0]},{"delay":70,"pos":[-19,17],"fx":2,"img":["character/swordman/effect/waveeye/chick",1]}],"total_ms":140}

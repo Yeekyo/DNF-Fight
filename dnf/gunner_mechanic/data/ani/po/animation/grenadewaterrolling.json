@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/grenadewaterrolling.ani","loop":1,"frames":[{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/water",1]},{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/water",2]},{"delay":70,"pos":[-8,-14],"img":["character/gunner/effect/grenade/water",3]}],"total_ms":210}

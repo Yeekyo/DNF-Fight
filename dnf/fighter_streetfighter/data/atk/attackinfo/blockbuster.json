@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"reaction":"damage","push_aside":300,"lift_up":300,"hit_wav":"BRICK_HIT","direction":"down","hit_info":"blow","no_blood":[300,-1],"stun":[0,0,0],"src":"character/fighter/attackinfo/blockbuster.atk"}

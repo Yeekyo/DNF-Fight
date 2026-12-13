@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"damage","push_aside":400,"lift_up":100,"hit_wav":"AVG_HIT_3","direction":"horizon","hit_direction":"front","hit_info":"blow","no_blood":[100,1.0],"knock_back":[3,100],"src":"passiveobject/character/priest/attackinfo/spincutterthrow.atk"}

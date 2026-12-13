@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/fountainoflife/h_piece"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-15,-15],"delay":700,"img":[0,1],"fx":2,"interp":1},{"pos":[-15,-15],"delay":0,"img":[0,1],"rate":[0.20000000298023224,0.20000000298023224],"rot":3.141590118408203,"rgba":[142,255,126,255],"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"src":"monster/darkelf/animation_darkelf_guard/overturn.ani","loop":0,"frames":[{"delay":10000,"pos":[-263,-199],"dmg":[[-26,-10,0,49,20,97]],"rot":159.9999237060547,"img":["monster/darkelf/darkelf_guard",0]}],"total_ms":10000}

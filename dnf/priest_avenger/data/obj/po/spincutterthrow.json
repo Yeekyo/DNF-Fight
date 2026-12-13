@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/spincutterthrow.obj","raw":{},"name":"破魔符","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/spincutter/throwt/2_sickle_00_normal"],"etc motion":[],"/etc motion":[]},"attack_info":["po/attackinfo/spincutterthrow"]}

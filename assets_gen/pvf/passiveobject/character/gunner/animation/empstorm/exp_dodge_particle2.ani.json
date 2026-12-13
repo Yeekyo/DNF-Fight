@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/empstorm/exp_dodge_particle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-54,0],"delay":400,"img":[0,0],"rot":1.570796012878418,"fx":2,"interp":1},{"pos":[-49,10],"delay":80,"img":[0,0],"rot":1.570796012878418,"rgba":[255,255,255,0],"fx":2,"interp":1}]}

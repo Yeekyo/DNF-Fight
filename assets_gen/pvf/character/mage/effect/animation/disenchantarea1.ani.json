@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/summonarea"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-250,-50],"delay":500,"img":[0,9],"rgba":[255,0,255,255],"fx":2,"interp":1},{"pos":[-250,-50],"delay":500,"img":[0,9],"rgba":[150,0,255,150],"fx":2,"interp":1},{"pos":[-250,-50],"delay":0,"img":[0,9],"rgba":[50,105,250,0],"fx":2}]}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/repeatedsmashsub7.ani","loop":0,"frames":[{"delay":400,"pos":[-135,-44],"img":["monster/arad/grim_crazy_b03_05",0]},{"delay":200,"pos":[-135,-44],"img":["monster/arad/grim_crazy_b03_05",0]},{"delay":0,"pos":[-135,-44],"rgba":[255,255,255,0],"img":["monster/arad/grim_crazy_b03_05",0]}],"total_ms":600}

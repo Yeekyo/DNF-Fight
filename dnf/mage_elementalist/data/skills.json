@@ -1,0 +1,2648 @@
+{
+ "2": {
+  "name": "魔法秀",
+  "name2": "Show Time",
+  "type": "[active]",
+  "explain": "向周围敌人狂乱发射魔法，效果持续一定时间。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑→ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒\r\n冷却时间减少率 : <float1>%%\r\n施放速度增加率 : <float1>%%\r\n蓄气时间上限减少率 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1
+  ],
+  "cool_time_ms": 40000,
+  "cool_time_raw": [
+   40000,
+   40000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   154,
+   "Character/Mage/Effect/SkillIcon.img",
+   155
+  ],
+  "mp": 116.08,
+  "mp_raw": [
+   30,
+   252
+  ],
+  "casting_time_ms": 1000.0,
+  "static_data": [
+   2,
+   29,
+   30,
+   37,
+   40,
+   41,
+   175,
+   176,
+   180,
+   89,
+   90,
+   97,
+   116,
+   83,
+   101,
+   25,
+   28,
+   43
+  ],
+  "level_row": [
+   20000,
+   234,
+   468,
+   468
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 2,
+  "key": "magicaltempoup",
+  "level": 20,
+  "file": "skill/mage/magicaltempoup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "3": {
+  "name": "替身草人",
+  "name2": "Phase Shift",
+  "type": "[active]",
+  "explain": "在受到敌人攻击或倒地时可以借用替身草人瞬移避开敌人的追击。",
+  "max_level": 20,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令:(被攻击或倒地时)Z",
+  "level_property": [
+   1,
+   99,
+   "瞬移后僵直时间 : <float1>秒\r\n 召唤兽Buff效果\r\nBuff持续时间 : <float1>秒\r\n增加移动速度 : <float1>%%\r\n增加攻击速度 : <float1>%%\r\n增加力量 : <int>\r\n增加智力 : <int>\r\n 队员Buff效果\r\nBuff持续时间 : <float2>秒\r\n增加移动速度 : <float1>%%\r\n增加攻击速度 : <float1>%%",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   7,
+   0.001,
+   -1,
+   8,
+   1.0,
+   -1,
+   9,
+   1.0
+  ],
+  "cool_time_ms": 45000,
+  "cool_time_raw": [
+   45000,
+   15000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   2,
+   "Character/Mage/Effect/SkillIcon.img",
+   3
+  ],
+  "mp": 38.42,
+  "mp_raw": [
+   20,
+   70
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   300
+  ],
+  "level_row": [
+   780,
+   20000,
+   200,
+   200,
+   80,
+   80,
+   31,
+   10000,
+   8,
+   8
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 3,
+  "key": "warpondamage",
+  "level": 8,
+  "file": "skill/mage/warpondamage.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "4": {
+  "name": "龙牙",
+  "name2": "龙牙",
+  "type": "[active]",
+  "explain": "用武器用力击刺敌人使其进入较长时间的僵直状态，命中敌人时，可以中断[龙牙]后立即使用[天击]、 [落花掌]、 [碎霸]中的任意一个技能。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   "&",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令: →(按住状态下)+Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n攻击速度增加率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   2,
+   1.0,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   10,
+   "Character/Mage/Effect/SkillIcon.img",
+   11
+  ],
+  "mp": 23.13,
+  "mp_raw": [
+   14,
+   140
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   112,
+   36,
+   8
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 4,
+  "key": "thrust",
+  "level": 6,
+  "file": "skill/mage/thrust.skl",
+  "awakening": false,
+  "anis": [
+   "animation/powderthrust",
+   "animation/thrust"
+  ],
+  "atks": [
+   "attackinfo/thrust"
+  ],
+  "objs": []
+ },
+ "11": {
+  "name": "魔法星弹",
+  "name2": "Magic Missile",
+  "type": "[active]",
+  "explain": "向前方敌人发射魔法星弹，可以用方向键调整魔法星弹的飞行方向。",
+  "max_level": 70,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "飞行距离 : <int>px\r\n魔法攻击力 : <int>%% + <int>\r\n基本穿刺力 : <int>%%",
+   -1,
+   2,
+   0.4,
+   -1,
+   0,
+   1.0,
+   -2,
+   4,
+   1.0,
+   4,
+   4,
+   1.0
+  ],
+  "cool_time_ms": 1100,
+  "cool_time_raw": [
+   1100,
+   1100
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   0,
+   "Character/Mage/Effect/SkillIcon.img",
+   1
+  ],
+  "mp": 30.86,
+  "mp_raw": [
+   8,
+   91
+  ],
+  "casting_time_ms": 420.0,
+  "static_data": [
+   400,
+   30,
+   50,
+   0,
+   70,
+   70
+  ],
+  "level_row": [
+   132,
+   132,
+   929,
+   929,
+   138,
+   138
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 11,
+  "key": "magicmissile",
+  "level": 20,
+  "file": "skill/mage/magicmissile.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/magicmissile",
+   "po/enhancedmagicmissile"
+  ]
+ },
+ "12": {
+  "name": "天击",
+  "name2": "天击",
+  "type": "[active]",
+  "explain": "用武器向上击打敌人并使其浮空，若发动时按住上下方向键，则能向一旁侧滑后再返回攻击。",
+  "max_level": 50,
+  "command": [
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : Z",
+  "level_property": [
+   1,
+   99,
+   "物理攻击力 : <int>%% + <int>\r\n出击速度增加率 : <float1>%%\r\n浮空力比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -2,
+   4,
+   1.0,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.2857
+  ],
+  "cool_time_ms": 2000,
+  "cool_time_raw": [
+   2000,
+   2000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   14,
+   "Character/Mage/Effect/SkillIcon.img",
+   15
+  ],
+  "mp": 12.24,
+  "mp_raw": [
+   6,
+   40
+  ],
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   158,
+   100,
+   500,
+   100,
+   40
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 12,
+  "key": "upperswing",
+  "level": 10,
+  "file": "skill/mage/upperswing.skl",
+  "awakening": false,
+  "anis": [
+   "animation/powderupperswing",
+   "animation/upperswing"
+  ],
+  "atks": [
+   "attackinfo/upperswing"
+  ],
+  "objs": []
+ },
+ "14": {
+  "name": "落花掌",
+  "name2": "落花脏",
+  "type": "[active]",
+  "explain": "�V�e��ĤH�o�X�r�O�@�x�A�i�N�ĤH�����}�������쪺�ĤH���z�ˮ`�C\r\n �Y�W�a�Z�o�ʡA�h�i�H�W�[�����O�F�Y�����ɫ����V�Z��V��A�h�i�H��a�����C\r\n �W�a�F�̤j�ȦZ�����ĤH�A�i�H�ϼ����پ����ĤH������[�ˮ`�}�V�W�u�}�C",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →→ + Z",
+  "level_property": [
+   1,
+   99,
+   "攻击速度增加率 : <float1>%%\r\n直接物理攻击力 : <int>%% + <int>%%\r\n达蓄气上限时物理攻击力 : <int>%% + <int>\r\n击飞力比率 : <float1>%%\r\n间接物理攻击力 : <int>~<int>%%武器物攻\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   4,
+   0.1,
+   -1,
+   0,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   9,
+   1.0,
+   -1,
+   2,
+   0.25,
+   -1,
+   5,
+   1.0,
+   -1,
+   6,
+   1.0,
+   2,
+   2,
+   0.001
+  ],
+  "cool_time_ms": 3000,
+  "cool_time_raw": [
+   3000,
+   3000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   8,
+   "Character/Mage/Effect/SkillIcon.img",
+   9
+  ],
+  "mp": 44.78,
+  "mp_raw": [
+   20,
+   210
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   -800,
+   500,
+   200,
+   500,
+   200
+  ],
+  "level_row": [
+   161,
+   201,
+   462,
+   231,
+   62,
+   88,
+   133,
+   90,
+   23,
+   34
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 14,
+  "key": "handstrike",
+  "level": 10,
+  "file": "skill/mage/handstrike.skl",
+  "awakening": false,
+  "anis": [
+   "animation/handstrike",
+   "animation/strengthhandstrike",
+   "animation/strengthhandstrikereturn"
+  ],
+  "atks": [
+   "attackinfo/strengthhandstrike",
+   "attackinfo/handstrike"
+  ],
+  "objs": [
+   "po/handstrike"
+  ]
+ },
+ "15": {
+  "name": "杰克爆弹",
+  "name2": "Lantern Fire",
+  "type": "[active]",
+  "explain": "向前方发射火属性杰克爆弹，使其碰到障碍物或敌人后发生小爆炸并给予周围敌人伤害。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "杰克爆弹大小 : <float1>~<float1>%%\r\n射程 : <int>~<int>px\r\n魔法攻击力 : <int>%% + <int>\r\n达蓄气上限时魔法攻击力 : <int>%% + <int>\r\n爆炸大小 : <float1>~<float1>%%\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   0.1,
+   -1,
+   2,
+   0.4,
+   -1,
+   3,
+   0.4,
+   -1,
+   0,
+   1.0,
+   -2,
+   8,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   9,
+   1.0,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 1000,
+  "cool_time_raw": [
+   1000,
+   1000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   90,
+   "Character/Mage/Effect/SkillIcon.img",
+   91
+  ],
+  "mp": 72.61,
+  "mp_raw": [
+   18,
+   175
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   600,
+   600,
+   2000,
+   500,
+   30
+  ],
+  "level_row": [
+   151,
+   302,
+   1079,
+   1618,
+   1505,
+   1806,
+   1253,
+   1378,
+   38,
+   75
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "assault",
+   "base",
+   "pvp"
+  ],
+  "id": 15,
+  "key": "launchjol",
+  "level": 25,
+  "file": "skill/mage/launchjol.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "16": {
+  "name": "冰霜雪人",
+  "name2": "Frosthead",
+  "type": "[active]",
+  "explain": "发射一个冰属性的冰霜雪人，使其跟踪最近距离的敌人。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>~<float1>秒\r\n诱导性比率 : <float1>%%\r\n魔法攻击力 : <int>%% + <int>\r\n达蓄气上限时魔法攻击力 : <int>%% + <int>\r\n冰霜雪人大小比率 : <float1>~<float1>%%\r\n减速持续时间 : <float2>秒\r\n减少移动速度 : <float1>%%\r\n减少攻击速度 : <float1>%%\r\n减速Lv : Lv<int>\r\n冰冻几率 : <float1>%%\r\n冰冻持续时间 : <float2>秒\r\n冰冻Lv : Lv<int>\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   2,
+   0.001,
+   -1,
+   3,
+   0.001,
+   -1,
+   4,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -2,
+   14,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   15,
+   1.0,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   0.1,
+   -1,
+   8,
+   0.001,
+   -1,
+   9,
+   0.1,
+   -1,
+   10,
+   0.1,
+   -1,
+   7,
+   1.0,
+   -1,
+   11,
+   0.1,
+   -1,
+   13,
+   0.001,
+   -1,
+   12,
+   1.0,
+   5,
+   5,
+   0.001
+  ],
+  "cool_time_ms": 1000,
+  "cool_time_raw": [
+   1000,
+   1000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   92,
+   "Character/Mage/Effect/SkillIcon.img",
+   93
+  ],
+  "mp": 86.09,
+  "mp_raw": [
+   20,
+   210
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   600,
+   400,
+   0,
+   -300,
+   300,
+   600,
+   2000
+  ],
+  "level_row": [
+   130,
+   259,
+   2262,
+   3393,
+   158,
+   1414,
+   1697,
+   59,
+   2000,
+   319,
+   106,
+   2,
+   59,
+   1828,
+   22,
+   22
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 16,
+  "key": "launchfrosthead",
+  "level": 25,
+  "file": "skill/mage/launchfrosthead.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/launchfrosthead",
+   "po/launchfrosthead_event"
+  ]
+ },
+ "17": {
+  "name": "光电鳗",
+  "name2": "Launch Fluorescent",
+  "type": "[active]",
+  "explain": "向施放者自身发射3颗光属性电鳗并使其环绕著施放者逐渐扩散; 若蓄气后发射，则电鳗的持续时间更长、 威力更大。",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>~<float1>秒\r\n魔法攻击力 : <int>%% + <int>\r\n达蓄气上限时魔法攻击力 : <int>%% + <int>\r\n光电鳗大小比率 : <float1>~<float1>%%\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   2,
+   0.001,
+   -1,
+   3,
+   0.001,
+   -1,
+   0,
+   1.0,
+   -2,
+   6,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -2,
+   7,
+   1.0,
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   0.1,
+   2,
+   2,
+   0.001
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   94,
+   "Character/Mage/Effect/SkillIcon.img",
+   95
+  ],
+  "mp": 39.3,
+  "mp_raw": [
+   20,
+   168
+  ],
+  "casting_time_ms": 500.0,
+  "static_data": [
+   600,
+   3,
+   600
+  ],
+  "level_row": [
+   20,
+   52,
+   2621,
+   3931,
+   1155,
+   1386,
+   3,
+   7
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 17,
+  "key": "launchfluorescent",
+  "level": 10,
+  "file": "skill/mage/launchfluorescent.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/launchfluorescent"
+  ]
+ },
+ "18": {
+  "name": "暗影夜猫",
+  "name2": "Launch Pluto",
+  "type": "[active]",
+  "explain": "向敌人发射暗属性的暗影夜猫，使其前扑一段距离后再返回并给予敌人最多2次伤害。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←→ + Z",
+  "level_property": [
+   1,
+   99,
+   "暗影夜猫速度增加率 : <float1>~<float1>%%\r\n射程 : <int>~<int>px\r\n魔法攻击力 : <int>%% + <int>\r\n达蓄气上限时魔法攻击力 : <int>%% + <int>\r\n暗影夜猫大小 : <float1>~<float1>\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   8,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   9,
+   1.0,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 1500,
+  "cool_time_raw": [
+   1500,
+   1500
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   96,
+   "Character/Mage/Effect/SkillIcon.img",
+   97
+  ],
+  "mp": 86.09,
+  "mp_raw": [
+   20,
+   210
+  ],
+  "casting_time_ms": 600.0,
+  "static_data": [
+   600,
+   600,
+   2000
+  ],
+  "level_row": [
+   82,
+   164,
+   414,
+   914,
+   268,
+   403,
+   1207,
+   1328,
+   20,
+   41
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 18,
+  "key": "launchblackcat",
+  "level": 25,
+  "file": "skill/mage/launchblackcat.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/launchblackcat"
+  ]
+ },
+ "19": {
+  "name": "魔法记忆",
+  "name2": "Memorize",
+  "type": "[passive]",
+  "explain": "加快魔法技能的施展速度并减少蓄气型技能的蓄气时间上限。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "施放速度增加率 : <float1>%%\r\n蓄气时间减少率 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": 0,
+  "cool_time_raw": [
+   0,
+   0
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   52,
+   "Character/Mage/Effect/SkillIcon.img",
+   53
+  ],
+  "mp": 0.0,
+  "mp_raw": [
+   0,
+   0
+  ],
+  "casting_time_ms": 0.0,
+  "static_data": [],
+  "level_row": [
+   250,
+   200
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 19,
+  "key": "castspeedup",
+  "level": 10,
+  "file": "skill/mage/castspeedup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "25": {
+  "name": "契约召唤 : 赫德尔",
+  "name2": "Invoke Hodor",
+  "type": "[active]",
+  "explain": "召唤出哥布林赫德尔，使其协助自身攻击敌人。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "赫德尔Lv : Lv<int>\r\n召唤兽存在时间 : <float1>秒\r\n召唤数量上限 : <int>\r\n棒攻击冷却时间 : <float1>秒\r\nBuff冷却时间 : <float1>秒\r\n重击冷却时间 : <float1>秒\r\n投掷石头冷却时间 : <float1>秒\r\n3连投冷却时间 : <float1>秒\r\n扩散投冷却时间 : <float1>秒\r\n投掷爆弹冷却时间 : <float1>秒\r\n棒攻击物理攻击力 : <int>%% + <int>\r\n重击物理攻击力 : <int>%% + <int>\r\n投掷石头物理攻击力 : <int>%% + <int>\r\n3连投物理攻击力 : <int>%% + <int>\r\n扩散投物理攻击力 : <int>%% + <int>\r\n投掷爆弹物理攻击力 : <int>%% + <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   3,
+   0.001,
+   -1,
+   2,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -1,
+   5,
+   0.001,
+   -1,
+   6,
+   0.001,
+   -1,
+   7,
+   0.001,
+   -1,
+   8,
+   0.001,
+   -1,
+   9,
+   0.001,
+   -1,
+   10,
+   0.001,
+   -1,
+   13,
+   1.0,
+   -2,
+   14,
+   1.0,
+   -1,
+   15,
+   1.0,
+   -2,
+   16,
+   1.0,
+   -1,
+   17,
+   1.0,
+   -2,
+   18,
+   1.0,
+   -1,
+   19,
+   1.0,
+   -2,
+   20,
+   1.0,
+   -1,
+   21,
+   1.0,
+   -2,
+   22,
+   1.0,
+   -1,
+   25,
+   1.0,
+   -2,
+   26,
+   1.0
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   34,
+   "Character/Mage/Effect/SkillIcon.img",
+   35
+  ],
+  "mp": 36.83,
+  "mp_raw": [
+   24,
+   201
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   2,
+   0,
+   900,
+   2,
+   700,
+   100,
+   1,
+   0,
+   0,
+   10
+  ],
+  "level_row": [
+   16,
+   1,
+   1,
+   20000,
+   2056,
+   61681,
+   4112,
+   2467,
+   8224,
+   14392,
+   41121,
+   269,
+   16,
+   17,
+   17,
+   25,
+   25,
+   15,
+   15,
+   12,
+   12,
+   11,
+   11,
+   8,
+   8,
+   51,
+   51
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "death tower",
+   "pvp"
+  ],
+  "id": 25,
+  "key": "summonhodor",
+  "level": 6,
+  "file": "skill/mage/summonhodor.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "26": {
+  "name": "虚无之球",
+  "name2": "Void",
+  "type": "[active]",
+  "explain": "向前方敌人发射以虚无形成的黑色球体，使敌人受到持续的暗属性伤害，攻击间隔为0.5秒。",
+  "max_level": 70,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : →↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "射程 : <int>~<int>px\r\n魔法攻击力 : <int>~<int>%%\r\n球体大小比率 : <float1>~<float1>%%\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   4,
+   0.1,
+   -1,
+   5,
+   0.1,
+   2,
+   2,
+   0.001
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   110,
+   "Character/Mage/Effect/SkillIcon.img",
+   111
+  ],
+  "mp": 221.16,
+  "mp_raw": [
+   60,
+   616
+  ],
+  "casting_time_ms": 800.0,
+  "static_data": [
+   700,
+   500,
+   1000,
+   2000
+  ],
+  "level_row": [
+   57,
+   137,
+   8069,
+   9683,
+   1345,
+   1614
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 26,
+  "key": "void",
+  "level": 21,
+  "file": "skill/mage/void.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/voiditemhit",
+   "po/void"
+  ]
+ },
+ "27": {
+  "name": "杰克降临",
+  "name2": "Halloween Buster",
+  "type": "[active]",
+  "explain": "以对角线轨迹在自身一定距离的前方落下巨型杰克爆弹并使其爆炸; 巨型杰克爆弹撞击地面时会引发冲击波。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑→→ + Z",
+  "level_property": [
+   1,
+   99,
+   "巨型杰克爆弹大小比率 : <float1>~<float1>%%\r\n巨型杰克爆弹魔法攻击力 : <int>~<int>%%\r\n冲击波魔法攻击力 : <int>~<int>%%\r\n冲击波大小比率 : <float1>~<float1>%%\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   4,
+   0.0833,
+   -1,
+   5,
+   0.0833,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   2,
+   2,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   15000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   104,
+   "Character/Mage/Effect/SkillIcon.img",
+   105
+  ],
+  "mp": 314.43,
+  "mp_raw": [
+   160,
+   1344
+  ],
+  "casting_time_ms": 1000.0,
+  "static_data": [
+   800,
+   200,
+   1000,
+   0,
+   0,
+   4,
+   0
+  ],
+  "level_row": [
+   68,
+   135,
+   270,
+   541,
+   1186,
+   1423,
+   1078,
+   1185
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "assault",
+   "base",
+   "pvp"
+  ],
+  "id": 27,
+  "key": "halloweenbuster",
+  "level": 10,
+  "file": "skill/mage/halloweenbuster.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/halloweenbustersub",
+   "po/halloweenbuster"
+  ]
+ },
+ "28": {
+  "name": "驱散魔法",
+  "name2": "Disenchant",
+  "type": "[active]",
+  "explain": "驱散周围敌人的Buff，并降低敌人的攻击速度、 移动速度和施法速度。",
+  "max_level": 20,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "效果范围 : <int>px\r\n驱散数量上限 : <int>个\r\n增加力量 : <int>\r\n增加智力 : <int>\r\n增加力量、 智力的持续时间 : <float1>秒\r\n敌人攻击速度减少率 : <float1>%%\r\n敌人移动速度减少率 : <float1>%%\r\n敌人施放速度减少率 : <float1>%%\r\n减少敌人攻击速度、 移动速度、 施放速度的持续时间 : <float1>秒",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   0.001,
+   -1,
+   5,
+   0.1,
+   -1,
+   6,
+   0.1,
+   -1,
+   7,
+   0.1,
+   -1,
+   8,
+   0.001
+  ],
+  "cool_time_ms": 30000,
+  "cool_time_raw": [
+   30000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   98,
+   "Character/Mage/Effect/SkillIcon.img",
+   99
+  ],
+  "mp": 75.47,
+  "mp_raw": [
+   30,
+   126
+  ],
+  "casting_time_ms": 573.68,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   480,
+   3,
+   30,
+   30,
+   20000,
+   100,
+   100,
+   100,
+   1000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 28,
+  "key": "disenchant",
+  "level": 10,
+  "file": "skill/mage/disenchant.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "29": {
+  "name": "元素点燃",
+  "name2": "Elemental Burn",
+  "type": "[active]",
+  "explain": "交替使用各种属性的魔法技能时，可以强化魔法效果并增加智力。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑↓ + Space",
+  "level_property": [
+   1,
+   99,
+   "元素点燃持续时间 : <float1>秒\r\n1个徽章时智力增加 : <int>\r\n2个徽章时智力增加 : <int>\r\n3个徽章时智力增加 : <int>\r\n4个徽章时智力增加 : <int>\r\n各徽章的点燃时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   5,
+   1.0,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 60000,
+  "cool_time_raw": [
+   60000,
+   60000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   22,
+   "Character/Mage/Effect/SkillIcon.img",
+   23
+  ],
+  "mp": 301.1,
+  "mp_raw": [
+   90,
+   952
+  ],
+  "casting_time_ms": 700.0,
+  "static_data": [
+   0
+  ],
+  "level_row": [
+   60000,
+   13053,
+   35,
+   70,
+   105,
+   139
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 29,
+  "key": "elementalchain",
+  "level": 13,
+  "file": "skill/mage/elementalchain.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "31": {
+  "name": "雷旋",
+  "name2": "Sun Burst",
+  "type": "[active]",
+  "explain": "施放雷球使其在施放者周围旋转一圈并给予敌人光属性魔法伤害，可以全方向攻击。",
+  "max_level": 70,
+  "command": [
+   "(LEFT)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(RIGHT)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ←↓→ + Z",
+  "level_property": [
+   1,
+   99,
+   "魔法武器攻击力 : <int>~<int>%%\r\n雷旋大小比率 : <float1>~<float1>%%\r\n蓄气时间上限 : <float1>秒",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   0.1,
+   -1,
+   3,
+   0.1,
+   0,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 7000,
+  "cool_time_raw": [
+   7000,
+   7000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   108,
+   "Character/Mage/Effect/SkillIcon.img",
+   109
+  ],
+  "mp": 205.13,
+  "mp_raw": [
+   40,
+   462
+  ],
+  "casting_time_ms": 200.0,
+  "static_data": [
+   500
+  ],
+  "level_row": [
+   216,
+   432,
+   1355,
+   1491
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 31,
+  "key": "sunburst",
+  "level": 28,
+  "file": "skill/mage/sunburst.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/sunburst"
+  ]
+ },
+ "37": {
+  "name": "魔法护盾",
+  "name2": "Aura Shield",
+  "type": "[active]",
+  "explain": "受到敌人攻击时，可以用MP的削减来代替一定比率的HP消减。",
+  "max_level": 20,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↓↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "吸收伤害 : <int>%%\r\n每1点HP与MP变换比率 : <float2>",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   0.01
+  ],
+  "cool_time_ms": 5000,
+  "cool_time_raw": [
+   5000,
+   5000
+  ],
+  "start_cool_ms": null,
+  "required_level": 5,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   146,
+   "Character/Mage/Effect/SkillIcon.img",
+   147
+  ],
+  "mp": 11.47,
+  "mp_raw": [
+   10,
+   14
+  ],
+  "casting_time_ms": 1000.0,
+  "static_data": [],
+  "level_row": [
+   18,
+   115
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 37,
+  "key": "aurashield",
+  "level": 8,
+  "file": "skill/mage/aurashield.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "38": {
+  "name": "移动施法",
+  "name2": "Move Casting",
+  "type": "[passive]",
+  "explain": "对蓄气型技能，在蓄气时间内可进行移动和前冲。",
+  "max_level": 20,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "移动速度比率 : <float1>%%\r\n受伤增加比率 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 18,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   148,
+   "Character/Mage/Effect/SkillIcon.img",
+   149
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   800,
+   250
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 38,
+  "key": "moveoncast",
+  "level": 10,
+  "file": "skill/mage/moveoncast.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "42": {
+  "name": "空中施放  : 杰克爆弹",
+  "name2": "Aerial Lantern Fire",
+  "type": "[passive]",
+  "explain": "在跳跃时向敌人发出[杰克爆弹]攻击，爆弹会以斜向下轨迹飞行且施放者会因后坐力略微向后上浮，发动时无法进行蓄气。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": 0,
+  "cool_time_raw": [
+   0,
+   0
+  ],
+  "start_cool_ms": null,
+  "required_level": 15,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   156,
+   "Character/Mage/Effect/SkillIcon.img",
+   157
+  ],
+  "mp": 0,
+  "mp_raw": [
+   0,
+   0
+  ],
+  "casting_time_ms": 0,
+  "static_data": [
+   200,
+   130,
+   100,
+   -35
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 42,
+  "key": "launchjolonjump",
+  "level": 1,
+  "file": "skill/mage/launchjolonjump.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "43": {
+  "name": "挑衅人偶 : 舒露露",
+  "name2": "Provocation Doll : Shururu",
+  "type": "[active]",
+  "explain": "向前方抛出人偶舒露露挑衅敌人，吸引周围敌人攻击舒露露的同时使敌人降低魔防。",
+  "max_level": 50,
+  "command": [
+   "(RIGHT)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : → + Space",
+  "level_property": [
+   1,
+   99,
+   "舒露露Lv : Lv<int>\r\n吸引范围 : <int>px\r\n减少魔防 : <int>\r\n持续时间 : <float1>秒",
+   -1,
+   3,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   1.0,
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   158,
+   "Character/Mage/Effect/SkillIcon.img",
+   159
+  ],
+  "mp": 43.88,
+  "mp_raw": [
+   25,
+   210
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   400
+  ],
+  "level_row": [
+   10000,
+   395,
+   1118,
+   28
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 43,
+  "key": "provocationdoll",
+  "level": 6,
+  "file": "skill/mage/provocationdoll.skl",
+  "awakening": false,
+  "anis": [
+   "animation/zrr_ani/doll_3"
+  ],
+  "atks": [],
+  "objs": []
+ },
+ "55": {
+  "name": "天雷",
+  "name2": "Thunder Calling",
+  "type": "[active]",
+  "explain": "利用游标在指定位置多次落下强威力的圣光球攻击敌人; 可以用方向键控制游标的位置，按攻击键则会落下闪电。\r\n 若蓄气后施放，则可以落下更强的闪电; 若蓄气达到上限后施放，则可以增加落下的闪电数，并使被闪电命中的敌人进入眩晕状态。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↓↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "魔法攻击力 : <int>~<int>%%\r\n闪电次数上限 : <int>~<int>\r\n达蓄气上限时眩晕几率 : <float1>%%\r\n眩晕持续时间 : <float1>秒\r\n眩晕Lv : Lv<int>\r\n游标移动距离 : <int>px\r\n游标最大维持时间 : <float1>秒",
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   4,
+   0.1,
+   -1,
+   6,
+   0.001,
+   -1,
+   5,
+   1.0,
+   4,
+   4,
+   1.0,
+   8,
+   8,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   15000
+  ],
+  "start_cool_ms": 20000,
+  "required_level": 35,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   178,
+   "Character/Mage/Effect/SkillIcon.img",
+   179
+  ],
+  "mp": 219.65,
+  "mp_raw": [
+   125,
+   436
+  ],
+  "casting_time_ms": 800.0,
+  "static_data": [
+   800,
+   800,
+   1000,
+   0,
+   600,
+   500,
+   240,
+   200,
+   2000,
+   4,
+   100
+  ],
+  "level_row": [
+   3,
+   4,
+   129,
+   259,
+   1000,
+   78,
+   2724
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "assault",
+   "base",
+   "pvp"
+  ],
+  "id": 55,
+  "key": "thunderstrike",
+  "level": 22,
+  "file": "skill/mage/thunderstrike.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/thunderstrike"
+  ]
+ },
+ "56": {
+  "name": "冰墙",
+  "name2": "Chilling Fence",
+  "type": "[active]",
+  "explain": "�b�ۨ��P��l��X�B�ٵ����ĤH�B�ݩʶˮ`�}�N�ĤH�_�}�A�i�H�O�@�B�٤����ڭx�������ݧ����ˮ`�}���C�i�J�B�٪��ĤH�����ʳt�שM�����t�סC",
+  "max_level": 70,
+  "command": [
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "�]�k�����O : <int>%%\r\n����ɶ� : <float1>��\r\n�B��HP : <int>\r\n���ʳt�״�ֲv : <float1>%%\r\n�����t�״�ֲv : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   0.001,
+   -1,
+   2,
+   1.0,
+   -1,
+   3,
+   0.1,
+   -1,
+   4,
+   0.1
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   15000
+  ],
+  "start_cool_ms": null,
+  "required_level": 25,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   114,
+   "Character/Mage/Effect/SkillIcon.img",
+   115
+  ],
+  "mp": 132.52,
+  "mp_raw": [
+   60,
+   616
+  ],
+  "casting_time_ms": 869.57,
+  "static_data": [
+   800,
+   150,
+   300,
+   180,
+   150
+  ],
+  "level_row": [
+   185,
+   5241,
+   3903,
+   314,
+   314
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 56,
+  "key": "wallofice",
+  "level": 10,
+  "file": "skill/mage/wallofice.skl",
+  "awakening": false,
+  "anis": [
+   "animation/walloficeex",
+   "animation/walloficeexfinish"
+  ],
+  "atks": [],
+  "objs": [
+   "po/walloficemgrex",
+   "po/wallofice",
+   "po/walloficemgr",
+   "po/walloficeex"
+  ]
+ },
+ "57": {
+  "name": "烈焰冲击",
+  "name2": "Flame Strike",
+  "type": "[active]",
+  "explain": "从地底喷射火柱攻击周围敌人，给予敌人火属性伤害并使其浮空，可以用方向键指定火柱喷出位置。",
+  "max_level": 70,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑ + Z",
+  "level_property": [
+   1,
+   99,
+   "魔法攻击力 : <int>%%\r\n火柱范围比率 : <int>%%\r\n浮空力比率 : <float1>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.25,
+   -1,
+   2,
+   0.1667
+  ],
+  "cool_time_ms": 8000,
+  "cool_time_raw": [
+   8000,
+   8000
+  ],
+  "start_cool_ms": null,
+  "required_level": 20,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   180,
+   "Character/Mage/Effect/SkillIcon.img",
+   181
+  ],
+  "mp": 150.09,
+  "mp_raw": [
+   40,
+   462
+  ],
+  "casting_time_ms": 700.0,
+  "static_data": [
+   600,
+   150,
+   250,
+   125
+  ],
+  "level_row": [
+   358,
+   92,
+   848
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 57,
+  "key": "flamestrike",
+  "level": 19,
+  "file": "skill/mage/flamestrike.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/flamestrike"
+  ]
+ },
+ "73": {
+  "name": "元素集中",
+  "name2": "Elemental Focus",
+  "type": "[passive]",
+  "explain": "使自身对元素魔法的应用更加熟练，在使用特定的技能命中敌人时，可以降低敌人的相应属性抗性。\r\n若敌人的属性抗性下降到0点以下，则下降的相应属性抗性值将大幅度减少。",
+  "max_level": 50,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "每次攻击下降的属性抗性值 : <int>\r\n敌人属性抗性最低值 : <int>\r\n效果持续时间 : <float2>秒\r\n各属性最大重叠数 : <int>",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   2,
+   0.001,
+   0,
+   0,
+   1.0
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 48,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   206,
+   "Character/Mage/Effect/SkillIcon.img",
+   207
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   2
+  ],
+  "level_row": [
+   6,
+   -5,
+   5333
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 73,
+  "key": "elementalweak",
+  "level": 1,
+  "file": "skill/mage/elementalweak.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "74": {
+  "name": "属性轰炸",
+  "name2": "Astral Storm",
+  "type": "[active]",
+  "explain": "从宇宙中召唤出各种属性的元素结晶砸向敌人，使敌人受到一定伤害。 砸落地面的元素结晶在一定时间后会发生爆炸，并对敌人造成二次伤害。",
+  "max_level": 50,
+  "command": [
+   "(UP)",
+   ",",
+   "(UP)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(DOWN)",
+   ",",
+   "(SKILL)"
+  ],
+  "command_explain": "操作指令 : ↑↑↓↓ + Z",
+  "level_property": [
+   1,
+   99,
+   "元素结晶魔法攻击力 : <int>%%\r\n爆炸魔法攻击力 : <int>%%\r\n最终元素结晶魔法攻击力 : <int>%%\r\n最终爆炸魔法攻击力 : <int>%%\r\n元素结晶数量 : <int>\r\n最终元素结晶数量 : <int>\r\n元素结晶砸落时间间隔 : <float2>秒\r\n魔法阵X轴移动速度 : <int>%%\r\n魔法阵Y轴移动速度 : <int>%%",
+   -1,
+   0,
+   1.0,
+   -1,
+   1,
+   1.0,
+   -1,
+   3,
+   1.0,
+   -1,
+   4,
+   1.0,
+   -1,
+   2,
+   1.0,
+   10,
+   10,
+   1.0,
+   -1,
+   5,
+   0.001,
+   -1,
+   7,
+   1.0,
+   -1,
+   8,
+   1.0
+  ],
+  "cool_time_ms": 150000,
+  "cool_time_raw": [
+   150000,
+   150000
+  ],
+  "start_cool_ms": 90000,
+  "required_level": 48,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   204,
+   "Character/Mage/Effect/SkillIcon.img",
+   205
+  ],
+  "mp": 1000.0,
+  "mp_raw": [
+   1000,
+   1000
+  ],
+  "casting_time_ms": 1500.0,
+  "static_data": [
+   0,
+   2500,
+   0,
+   0,
+   0,
+   400,
+   200,
+   400,
+   10,
+   800,
+   5,
+   130,
+   130,
+   160,
+   15,
+   1,
+   16,
+   1,
+   18,
+   1,
+   17,
+   1,
+   57,
+   2,
+   56,
+   2,
+   26,
+   2,
+   31,
+   2,
+   27,
+   3,
+   59,
+   3,
+   58,
+   3,
+   55,
+   3
+  ],
+  "level_row": [
+   4,
+   18,
+   40,
+   11,
+   44,
+   250,
+   600,
+   250,
+   120
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 74,
+  "key": "elementalshower",
+  "level": 1,
+  "file": "skill/mage/elementalshower.skl",
+  "awakening": true,
+  "anis": [],
+  "atks": [],
+  "objs": [
+   "po/elementalshowerdark",
+   "po/elementalshowerfire",
+   "po/elementalshowerlight",
+   "po/elementalshowerwater"
+  ]
+ },
+ "107": {
+  "name": "元素师布甲专精",
+  "name2": "Elemental Master's Cloth Armor Mastery",
+  "type": "[passive]",
+  "explain": "装备布甲系防具时，可以增加MP最大值、 HP最大值 、 MP恢复速度、 魔法暴击率、 施放速度、 智力和精神。",
+  "max_level": 1,
+  "command": [],
+  "command_explain": "",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Mage/Effect/SkillIcon.img",
+   272,
+   "Character/Mage/Effect/SkillIcon.img",
+   273
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   0,
+   0,
+   6,
+   15,
+   0,
+   0,
+   6,
+   15,
+   0,
+   150,
+   100,
+   100,
+   0,
+   20,
+   0,
+   500,
+   0,
+   0,
+   30,
+   15,
+   0,
+   0,
+   30
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 107,
+  "key": "armormasteryclothem",
+  "level": 1,
+  "file": "skill/mage/armormasteryclothem.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "169": {
+  "name": "后跳",
+  "name2": "Back Step",
+  "type": "[active]",
+  "explain": "使自身向后方小跳并避开敌人的攻击。",
+  "max_level": 1,
+  "command": [
+   "(DOWN)",
+   "&",
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : ↓(按住状态下)+C",
+  "level_property": null,
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   0,
+   "Character/Common/SkillIcon.img",
+   1
+  ],
+  "mp": 1,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   200
+  ],
+  "level_row": [],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base"
+  ],
+  "id": 169,
+  "key": "backstep",
+  "level": 1,
+  "file": "skill/mage/backstep.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "174": {
+  "name": "基础精通",
+  "name2": "Basic Attack Power Up",
+  "type": "[passive]",
+  "explain": "增加基本攻击、 前冲攻击、 跳跃攻击的攻击力。",
+  "max_level": 100,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "基本攻击力增加量 : <float1>%%\r\n前冲攻击力增加量 : <float1>%%\r\n跳跃攻击力增加量 : <float1>%%",
+   -1,
+   0,
+   0.1,
+   -1,
+   1,
+   0.1,
+   -1,
+   2,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   76,
+   "Character/Common/SkillIcon.img",
+   77
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [
+   1
+  ],
+  "level_row": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 174,
+  "key": "basicattackup",
+  "level": 80,
+  "file": "skill/mage/basicattackup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "175": {
+  "name": "跃翔",
+  "name2": "跳跃",
+  "type": "[active]",
+  "explain": "增加自身的跳跃力， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(UP)",
+   ",",
+   "(BUFF)"
+  ],
+  "command_explain": "操作指令 : ↑ + Space",
+  "level_property": [
+   1,
+   99,
+   "持续时间 : <float1>秒",
+   -1,
+   0,
+   0.001
+  ],
+  "cool_time_ms": 15000,
+  "cool_time_raw": [
+   15000,
+   30000
+  ],
+  "start_cool_ms": null,
+  "required_level": 10,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   6,
+   "Character/Common/SkillIcon.img",
+   7
+  ],
+  "mp": 21.16,
+  "mp_raw": [
+   13,
+   44
+  ],
+  "casting_time_ms": 400.0,
+  "static_data": [
+   200
+  ],
+  "level_row": [
+   9000
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 175,
+  "key": "jumppowerup",
+  "level": 6,
+  "file": "skill/mage/jumppowerup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "190": {
+  "name": "受身蹲伏",
+  "name2": "Quick Standing",
+  "type": "[active]",
+  "explain": "使自身在倒地状态下迅速起身并采取蹲伏姿势； 蹲伏状态下， 自身会进入无敌状态， 效果持续一定时间。",
+  "max_level": 20,
+  "command": [
+   "(JUMP)"
+  ],
+  "command_explain": "操作指令 : (倒地状态下) C",
+  "level_property": [
+   1,
+   99,
+   "蹲伏姿势无敌时间 : <float1>秒\r\n起身时霸体时间 : <float1>秒",
+   -1,
+   0,
+   0.001,
+   -1,
+   1,
+   0.001
+  ],
+  "cool_time_ms": 20000,
+  "cool_time_raw": [
+   20000,
+   20000
+  ],
+  "start_cool_ms": null,
+  "required_level": 1,
+  "icon": [
+   "Character/Common/SkillIcon.img",
+   46,
+   "Character/Common/SkillIcon.img",
+   47
+  ],
+  "mp": 1.0,
+  "mp_raw": [
+   1,
+   1
+  ],
+  "casting_time_ms": null,
+  "static_data": [
+   500,
+   0
+  ],
+  "level_row": [
+   1500,
+   100
+  ],
+  "level_info_from": "pvp",
+  "blocks_present": [
+   "base",
+   "pvp"
+  ],
+  "id": 190,
+  "key": "quickstanding",
+  "level": 1,
+  "file": "skill/mage/quickstanding.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ },
+ "195": {
+  "name": "生命之源",
+  "name2": "The source of life",
+  "type": "[passive]",
+  "explain": "增加HP最大值。",
+  "max_level": 30,
+  "command": [],
+  "command_explain": "",
+  "level_property": [
+   1,
+   99,
+   "HP最大值变化量 : <int>%%",
+   -1,
+   0,
+   0.1
+  ],
+  "cool_time_ms": null,
+  "cool_time_raw": null,
+  "start_cool_ms": null,
+  "required_level": 0,
+  "icon": [
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   112,
+   "Character/Fighter/Effect/ATSkillIcon.img",
+   113
+  ],
+  "mp": null,
+  "mp_raw": null,
+  "casting_time_ms": null,
+  "static_data": [],
+  "level_row": [
+   2400
+  ],
+  "level_info_from": "base",
+  "blocks_present": [
+   "base",
+   "dungeon"
+  ],
+  "id": 195,
+  "key": "basichpmaxup",
+  "level": 14,
+  "file": "skill/mage/basichpmaxup.skl",
+  "awakening": false,
+  "anis": [],
+  "atks": [],
+  "objs": []
+ }
+}

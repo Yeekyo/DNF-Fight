@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/plasmaboost/wgndodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-262,-375],"delay":120,"img":[0,5],"dt":0,"fx":2,"interp":1},{"pos":[-262,-375],"delay":60,"img":[0,5],"dt":0,"rgba":[255,255,255,0],"fx":2},{"pos":[-14,0],"delay":60}]}

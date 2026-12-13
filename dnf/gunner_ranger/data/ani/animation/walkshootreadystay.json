@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/walkshootreadystay.ani","loop":0,"frames":[{"delay":100,"pos":[-248,-375],"dmg":[[-12,-5,0,25,10,126],[9,-5,101,46,10,13]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",76]}],"total_ms":100}

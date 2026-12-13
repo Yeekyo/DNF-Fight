@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"water","reaction":"down","push_aside":0,"lift_up":200,"hit_wav":"ICICLE_HIT","hit_info":"blow","no_blood":[20,1.0],"src":"passiveobject/character/gunner/attackinfo/grenadewater.atk"}

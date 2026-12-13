@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/addwave/addwave"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-296,-421],"delay":300,"img":[0,1],"atk":[[39,-27,21,121,50,65]],"fx":2},{"pos":[-296,-421],"delay":60,"img":[0,1],"atk":[[34,-26,20,131,50,68]],"fx":2,"interp":1},{"pos":[-296,-421],"delay":60,"img":[0,1],"dt":0,"rgba":[255,255,255,0],"fx":2,"interp":1}]}

@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atmount/hit_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-13,-118],"delay":80,"fx":2,"interp":1},{"pos":[-13,-118],"delay":200,"img":[0,0],"fx":2,"interp":1},{"pos":[-13,-118],"delay":80,"img":[0,1],"fx":2,"interp":1}]}

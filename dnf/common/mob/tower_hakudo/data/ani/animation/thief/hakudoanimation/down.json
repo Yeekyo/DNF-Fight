@@ -1,0 +1,1 @@
+{"src":"monster/thief/hakudoanimation/down.ani","loop":0,"frames":[{"delay":100,"pos":[-262,-349],"dmg":[[-42,-10,7,82,20,29]],"img":["monster/thief/hakudo",28]},{"delay":100,"pos":[-259,-375],"dmg":[[-50,-10,-5,82,20,29]],"img":["monster/thief/hakudo",29]},{"delay":500,"pos":[-259,-375],"dmg":[[-58,-8,0,89,16,7]],"img":["monster/thief/hakudo",30]}],"total_ms":700}

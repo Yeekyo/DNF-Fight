@@ -1,0 +1,11 @@
+# 生成器名字匹配漏掉的 pvf 文件（漫游枪手）
+# 左轮子弹：上射/下射/跳射（basic motion = bulletpistol.ani）；平射用同一个子弹对象、换 attack1/attack2 攻击信息
+passiveobject/character/gunner/upbulletrevolver.obj
+passiveobject/character/gunner/downbulletrevolver.obj
+passiveobject/character/gunner/jumpbulletrevolver.obj
+passiveobject/character/gunner/attackinfo/bulletrevolver.atk
+passiveobject/character/gunner/attackinfo/jumpbulletrevolver.atk
+# 踏射：每发子弹的冲击波（间接伤害）
+passiveobject/character/gunner/treadshootsub.obj
+# G-14 手雷爆炸的攻击信息（grenadenone.obj 的 [etc attack info]）
+passiveobject/character/gunner/attackinfo/grenadenone.atk

@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/hundredsword/sword_light"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-70,-71],"delay":100,"img":[0,0],"fx":2,"interp":1},{"pos":[-70,-71],"delay":0,"img":[0,0],"rgba":[150,150,255,255],"fx":2}]}

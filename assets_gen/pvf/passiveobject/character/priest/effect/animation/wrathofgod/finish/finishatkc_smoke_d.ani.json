@@ -1,0 +1,1 @@
+{"images":["character/knight/effect/lionkick/smoke"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-78,-174],"delay":800,"img":[0,0],"dt":0,"rate":[-1.2999999523162842,1.2999999523162842],"interp":1},{"pos":[-66,-174],"delay":80,"img":[0,0],"dt":0,"rate":[-1.2999999523162842,1.2999999523162842],"rgba":[255,255,255,0]},{"pos":[-44,0],"delay":80}]}

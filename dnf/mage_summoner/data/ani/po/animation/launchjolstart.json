@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/animation/launchjolstart.ani","loop":0,"frames":[{"delay":80,"pos":[-99,-57],"img":["character/mage/effect/launchjol",0]},{"delay":80,"pos":[-99,-57],"img":["character/mage/effect/launchjol",1]}],"total_ms":160}

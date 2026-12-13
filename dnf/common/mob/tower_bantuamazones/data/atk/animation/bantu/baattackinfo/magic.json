@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"lift_up":200,"hit_wav":"KICK_AX_HIT","direction":"horizon","hit_info":"blow","no_blood":[50,1.0],"src":"monster/bantu/baattackinfo/magic.atk"}

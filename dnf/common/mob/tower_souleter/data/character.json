@@ -1,0 +1,169 @@
+{
+ "id": "common/mob/tower_souleter",
+ "name": "吞噬者",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/souleteranimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/souleteranimation/sit"
+  ],
+  "move": [
+   "animation/spirit/souleteranimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/souleteranimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/souleteranimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/souleteranimation/attack1",
+   "animation/spirit/souleteranimation/attack2start",
+   "animation/spirit/souleteranimation/disenchant",
+   "animation/spirit/souleteranimation/destroyghost"
+  ],
+  "etc": [
+   "animation/spirit/souleteranimation/eatdecoy",
+   "animation/spirit/souleteranimation/caststart",
+   "animation/spirit/souleteranimation/castloop",
+   "animation/spirit/souleteranimation/attack2loop"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/fire1attack1",
+  "animation/spirit/attackinfo/fire1attack2",
+  null,
+  null
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/tower_souleter.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 120,
+   "EQUIPMENT_PHYSICAL_ATTACK": 120,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 120,
+   "EQUIPMENT_MAGICAL_DEFENSE": 200
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   850,
+   850
+  ],
+  "attack_speed": [
+   650,
+   650
+  ],
+  "hit_recovery": [
+   900,
+   900
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "sight": 350,
+  "warlike": 90,
+  "attack_delay": 1500,
+  "forced_knockback": [
+   20
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   67
+  ],
+  "attack_kind": [
+   [
+    90.0,
+    0.0,
+    1.0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    1.0,
+    0,
+    400,
+    0,
+    0,
+    0,
+    200,
+    0,
+    200,
+    0
+   ],
+   [
+    90.0,
+    0.0,
+    1.0,
+    0,
+    800,
+    0,
+    800,
+    0,
+    200,
+    0,
+    200,
+    0
+   ]
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/fire1attack1",
+   "animation/spirit/attackinfo/fire1attack2",
+   null,
+   null
+  ],
+  "int_data": [
+   120,
+   20,
+   300,
+   50,
+   200
+  ],
+  "name": "吞噬者",
+  "id": 50507
+ }
+}

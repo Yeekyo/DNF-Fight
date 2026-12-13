@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/smasherdash.ani","loop":0,"frames":[{"delay":10000,"pos":[-222,-314],"img":["character/priest/equipment/avatar/skin/pr_body%04d",84]},{"delay":200,"pos":[-222,-314],"img":["character/priest/equipment/avatar/skin/pr_body%04d",85]}],"total_ms":10200}

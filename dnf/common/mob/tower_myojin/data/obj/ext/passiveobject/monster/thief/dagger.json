@@ -1,0 +1,1 @@
+{"src":"passiveobject/monster/thief/dagger.obj","raw":{},"width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":0,"motions":{"basic motion":["ext/passiveobject/monster/thief/animation/dagger"]},"attack_info":["ext/passiveobject/monster/thief/attackinfo/dagger"],"name":"女盗贼的刀","destroy_add":[]}

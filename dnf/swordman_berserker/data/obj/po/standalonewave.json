@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/standalonewave.obj","raw":{"object destroy condition":["[destroy condition]","[on end of animation]"],"/object destroy condition":[]},"name":"无双波","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/standalonewave"]},"attack_info":["po/attackinfo/standalonewave"]}

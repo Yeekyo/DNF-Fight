@@ -1,0 +1,16 @@
+# 生成器名字匹配漏掉的 pvf 文件（魔道学者：复制自元素师，细化时按需增删）
+passiveobject/character/mage/launchjol.obj
+passiveobject/character/mage/launchjolfireexplosion.obj
+passiveobject/character/mage/decoy.obj
+passiveobject/character/mage/provocationdollcreater.obj
+passiveobject/character/mage/shururunoneexplosion.obj
+passiveobject/character/mage/attackinfo/elementalshowerfireexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerwaterexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerlightexp.atk
+passiveobject/character/mage/attackinfo/elementalshowerdarkexp.atk
+passiveobject/character/mage/attackinfo/handstrikehitwall.atk
+passiveobject/character/mage/attackinfo/handstrikehitfloor.atk
+# 魔道学者细化：反重力装置的落地伤害 / 机械爆炸、改造舒露露的火焰爆炸
+passiveobject/character/mage/antigravitybodyhitnone.obj
+passiveobject/character/mage/antigravitynoneexplosion.obj
+passiveobject/character/mage/shururufireexplosion.obj

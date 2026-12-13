@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/flashmine/expbody.ani","loop":0,"frames":[{"delay":150,"pos":[-130,-147],"sound":"FLASHMINE_UP","img":["character/gunner/effect/flashmine/body",6]}],"total_ms":150}

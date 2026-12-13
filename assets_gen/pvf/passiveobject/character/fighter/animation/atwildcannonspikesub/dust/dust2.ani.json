@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/new_dust"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-50,-50],"delay":100,"img":[0,2],"interp":1},{"pos":[-50,-50],"delay":200,"img":[0,2],"rate":[1.100000023841858,1.100000023841858],"interp":1},{"pos":[-50,-60],"delay":80,"img":[0,2],"rate":[1.2000000476837158,1.2000000476837158],"interp":1}]}

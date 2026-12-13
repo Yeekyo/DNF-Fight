@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/breakableobject/animation/grassparticle07.ani","loop":1,"frames":[{"delay":2000,"pos":[-25,-15],"img":["map/breakableobject/grassparticle",6]},{"delay":0,"pos":[-25,-15],"rot":6.28000020980835,"img":["map/breakableobject/grassparticle",6]}],"total_ms":2000}

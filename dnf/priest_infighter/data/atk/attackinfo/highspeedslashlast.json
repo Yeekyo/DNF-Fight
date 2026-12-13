@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"down","direction":"lift_up","push_aside":0,"lift_up":300,"hit_wav":"AVG_HIT_3","hit_info":"cut","blood":[-1,-1],"knock_back":1,"hit_direction":"back","src":"character/priest/attackinfo/highspeedslashlast.atk"}

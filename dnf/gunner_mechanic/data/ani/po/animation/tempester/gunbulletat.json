@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/tempester/gunbulletat.ani","loop":0,"frames":[{"delay":100,"pos":[-60,-53],"atk":[[-15,-15,-15,37,30,30]],"rate":[1.2000000476837158,1.2000000476837158],"fx":2,"img":["monster/gunner/tempesterat/tempesterbullet",0]}],"total_ms":100}

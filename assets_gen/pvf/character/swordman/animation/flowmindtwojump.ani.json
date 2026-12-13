@@ -1,0 +1,1 @@
+{"images":["character/swordman/equipment/avatar/skin/sm_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-232,-333],"delay":100,"img":[0,126],"dmg":[[-21,-5,-2,50,10,107]],"sound":"TFJUMP"},{"pos":[-232,-333],"delay":100,"img":[0,133],"dmg":[[-30,-5,26,50,10,86]],"sound":"SM_JUMP"},{"pos":[-232,-333],"delay":100,"img":[0,133],"dmg":[[-30,-5,26,50,10,86]]}]}

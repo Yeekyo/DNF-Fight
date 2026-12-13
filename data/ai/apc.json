@@ -1,0 +1,38 @@
+{
+ "_说明": "熟练档使用的练习场 APC 脚本（etc/pvppracticeailist.etc，aicharacter.lst 编号）。元素师在 60 版没有 50 级 APC，用 40 级魔法师 塔拉库沓团员。 补职业第一批：只有柔道家找到原版练习场 APC（风影基什，40 级），其余新职业熟练档退回通用策略（待细化）。 补职业第二批：召唤师用原版 50 级练习场 APC 斯米拉的孩子（15303），其余第二批新职业熟练档退回通用策略（待细化）。 补职业第三批：蓝拳圣使用原版 50 级练习场 APC 远古遗迹守护者（20303）（刺客用的 50 级 APC 希拉 30302 随暗夜使者移除，见 backup/thief），其余第三批新职业熟练档退回通用策略（待细化）。",
+ "swordman_weaponmaster": {
+  "id": 301,
+  "name": "雷剑克鲁斯",
+  "aic": "aicharacter/swordman/crux3/crux_practice.aic"
+ },
+ "fighter_striker": {
+  "id": 5313,
+  "name": "玛尔的散打",
+  "aic": "aicharacter/fighter/myre_striker2/myre_striker_practice.aic"
+ },
+ "gunner_ranger": {
+  "id": 10306,
+  "name": "爆头狂人巴迪斯坦",
+  "aic": "aicharacter/gunner/batista2/batista_practice.aic"
+ },
+ "mage_elementalist": {
+  "id": 15301,
+  "name": "塔拉库沓团员",
+  "aic": "aicharacter/magician/terakota_water2/terakota_water_practice.aic"
+ },
+ "fighter_grappler": {
+  "id": 5312,
+  "name": "阿卡兹：风影基什",
+  "aic": "aicharacter/fighter/jisun2/jisun_practice.aic"
+ },
+ "mage_summoner": {
+  "id": 15303,
+  "name": "斯米拉的孩子",
+  "aic": "aicharacter/magician/smilas_students2/smilas_students_practice.aic"
+ },
+ "priest_infighter": {
+  "id": 20303,
+  "name": "远古遗迹守护者",
+  "aic": "aicharacter/priest/tribune2/tribune_practice.aic"
+ }
+}

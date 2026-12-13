@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/g1/bullet.ani","loop":1,"frames":[{"delay":150,"pos":[-186,-135],"atk":[[-20,-15,-20,40,30,40]],"fx":2,"img":["character/gunner/effect/g1/g1_ball",0]},{"delay":0,"pos":[-186,-135],"atk":[[-20,-15,-20,40,30,40]],"rot":-6.280044078826904,"fx":2,"img":["character/gunner/effect/g1/g1_ball",0]}],"total_ms":150}

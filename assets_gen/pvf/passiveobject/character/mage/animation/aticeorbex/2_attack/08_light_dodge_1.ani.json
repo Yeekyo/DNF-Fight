@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/aticeorb/08_light_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-123,-136],"delay":60,"img":[0,1],"rate":[1.5,1.5],"fx":2},{"pos":[-143,-158],"delay":60,"img":[0,1],"rgba":[255,255,255,0],"fx":2}]}

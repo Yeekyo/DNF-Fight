@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":30,"lift_up":30,"hit_wav":"NIGHTH_HIT","hit_info":"blow","no_blood":[20,1.0],"blind":[0,0,0,0,0],"src":"passiveobject/character/fighter/attackinfo/atnenguard.atk"}

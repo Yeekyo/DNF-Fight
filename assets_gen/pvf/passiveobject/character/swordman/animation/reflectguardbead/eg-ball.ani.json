@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/reflectguard/eg-ball"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-70,-69],"delay":200,"img":[0,0],"atk":[[-44,-20,-46,93,40,94]],"fx":2,"interp":1},{"pos":[-70,-69],"delay":0,"img":[0,0],"atk":[[-44,-20,-46,93,40,94]],"rot":-6.2657318115234375,"fx":2}]}

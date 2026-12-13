@@ -1,0 +1,1 @@
+{"images":["character/gunner/equipment/avatar/skin/gn_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-259,-374],"delay":630,"img":[0,128],"dmg":[[-26,-5,2,58,10,61]],"dt":1,"sound":"GN_EXTRUDER"},{"pos":[-276,-365],"delay":700,"img":[0,139],"dmg":[[-8,-5,47,40,10,54],[-17,-5,-1,74,10,52],[33,-5,57,30,10,20]],"dt":1}]}

@@ -1,0 +1,1 @@
+{"src":"monster/draconian/dlani/guard.ani","loop":1,"frames":[{"delay":800,"pos":[-243,-380],"dmg":[[-4,-19,-5,94,36,115]],"img":["monster/draconian/draco_lakius",23]},{"delay":200,"pos":[-243,-380],"dmg":[[-12,-19,-2,78,37,108]],"img":["monster/draconian/draco_lakius",24]}],"total_ms":1000}

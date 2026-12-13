@@ -1,0 +1,1 @@
+{"src":"monster/dog/animation_maddog/jump.ani","loop":1,"frames":[{"delay":100,"pos":[-175,-159],"dmg":[[-50,-8,0,89,16,38]],"img":["monster/dog/maddog",11]},{"delay":500,"pos":[-175,-159],"dmg":[[-34,-8,16,86,16,43]],"img":["monster/dog/maddog",12]},{"delay":200,"pos":[-175,-159],"dmg":[[-26,-8,0,72,16,54]],"img":["monster/dog/maddog",13]}],"total_ms":800}

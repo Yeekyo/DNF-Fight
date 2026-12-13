@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/throwenemysub.obj","raw":{},"name":"抛投的冲击波","floating_height":1,"layer":"[bottom]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/throwenemysub"]},"attack_info":["po/attackinfo/throwenemysub"]}

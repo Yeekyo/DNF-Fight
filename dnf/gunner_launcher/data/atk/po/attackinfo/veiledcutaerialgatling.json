@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"none","direction":"lift_up","hit_wav":"SCYTHE_MASTER","hit_info":"cut","blood":[20,1.0],"hit_direction":"front","src":"passiveobject/character/gunner/attackinfo/veiledcutaerialgatling.atk"}

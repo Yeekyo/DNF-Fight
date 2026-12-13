@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/atnapalmbombexplosion.obj","raw":{},"name":"光子弹","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/atnapalmbomb/explosiondodge"],"etc motion":["po/animation/atnapalmbomb/explosion"],"/etc motion":[]},"attack_info":["po/attackinfo/atnapalmbombexplosion"]}

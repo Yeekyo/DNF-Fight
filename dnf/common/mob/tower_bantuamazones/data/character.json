@@ -1,0 +1,260 @@
+{
+ "id": "common/mob/tower_bantuamazones",
+ "name": "班图女战士",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/bantu/baanimation/stay"
+  ],
+  "move": [
+   "animation/bantu/baanimation/move"
+  ],
+  "sit": [
+   "animation/bantu/baanimation/sit"
+  ],
+  "damage_1": [
+   "animation/bantu/baanimation/damage"
+  ],
+  "damage_2": [
+   "animation/bantu/baanimation/damage"
+  ],
+  "down": [
+   "animation/bantu/baanimation/down"
+  ],
+  "overturn": [
+   "animation/bantu/baanimation/overturn"
+  ],
+  "attack": [
+   "animation/bantu/baanimation/lowkick",
+   "animation/bantu/baanimation/kneekick",
+   "animation/bantu/baanimation/highkick",
+   "animation/bantu/baanimation/icebreath",
+   "animation/bantu/baanimation/magic"
+  ]
+ },
+ "attack_info": [
+  "animation/bantu/baattackinfo/lowkick",
+  "animation/bantu/baattackinfo/kneekick",
+  "animation/bantu/baattackinfo/highkick",
+  "animation/bantu/baattackinfo/icebreath",
+  "animation/bantu/baattackinfo/magic"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/bantu/tower_bantuamazones.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 100,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 120,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   40,
+   45
+  ],
+  "move_speed": [
+   1000,
+   1000
+  ],
+  "attack_speed": [
+   450,
+   450
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   700,
+   700
+  ],
+  "weight": [
+   35000,
+   35000
+  ],
+  "sight": 600,
+  "targeting_nearest": 1,
+  "warlike": 80,
+  "attack_delay": 800,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    115,
+    31,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    0,
+    30,
+    0,
+    0,
+    0,
+    100,
+    0,
+    7,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    45,
+    0,
+    0,
+    0,
+    7,
+    0,
+    7,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    120,
+    0,
+    0,
+    0,
+    15,
+    0,
+    15,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    50,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   23,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   142
+  ],
+  "attack_info": [
+   "animation/bantu/baattackinfo/lowkick",
+   "animation/bantu/baattackinfo/kneekick",
+   "animation/bantu/baattackinfo/highkick",
+   "animation/bantu/baattackinfo/icebreath",
+   "animation/bantu/baattackinfo/magic"
+  ],
+  "int_data": [
+   10,
+   30,
+   10
+  ],
+  "name": "班图女战士",
+  "modules": {
+   "throw": [
+    {
+     "attack_index": [
+      3
+     ],
+     "passive_object_number": [
+      1
+     ],
+     "passive_object_filename": [
+      "Particle/IceBreath1.ptl"
+     ],
+     "object_type": [
+      1
+     ],
+     "passive_object_index": [
+      30413
+     ],
+     "power": [
+      0
+     ],
+     "throw_frame": [
+      3
+     ],
+     "passive_object_start_x_cood": [
+      60
+     ],
+     "passive_object_start_y_cood": [
+      0
+     ],
+     "passive_object_start_z_cood": [
+      70
+     ],
+     "attack_number": [
+      1
+     ],
+     "throw_sound": [
+      "AMAZONES_BREATH"
+     ],
+     "obj": "ext/passiveobject/monster/bantu/bantuicebreath1",
+     "move": [
+      {
+       "src": "monster/bantu/particle/icebreath1.ptl",
+       "x": {
+        "type": "stop",
+        "v1": 250.0
+       },
+       "life_ms": 1200.0,
+       "landing": "vanish"
+      }
+     ]
+    }
+   ],
+   "counter": [
+    {
+     "head": [
+      1
+     ],
+     "probability": [
+      5
+     ],
+     "attack_index": [
+      0
+     ],
+     "damage_type": [
+      "[approach attack]"
+     ]
+    }
+   ]
+  },
+  "id": 55010
+ }
+}

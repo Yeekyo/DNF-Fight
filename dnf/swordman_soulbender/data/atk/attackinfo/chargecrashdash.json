@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":200,"direction":"lift_up","knock_back":2,"hit_info":"blow","no_blood":[30,1.5],"hit_wav":"CHASERP_HIT","src":"character/swordman/attackinfo/chargecrashdash.atk"}

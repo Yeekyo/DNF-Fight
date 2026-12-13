@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/chaser/defaulthit1"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-59,-55],"delay":300,"img":[0,0],"rate":[0.5,0.5],"fx":2,"interp":1},{"pos":[-59,-55],"delay":400,"img":[0,0],"rot":0.20000000298023224,"rgba":[0,0,0,120],"fx":2,"interp":1},{"pos":[-59,-55],"delay":0,"img":[0,0],"rot":0.30000001192092896,"rgba":[0,0,0,0]}]}

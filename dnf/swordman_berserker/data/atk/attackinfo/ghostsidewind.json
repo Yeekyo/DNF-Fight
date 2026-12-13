@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"dark","reaction":"none","direction":"down","hit_wav":"SQUARESWDA_HIT_01","hit_info":["","",10,1.0],"hit_direction":"back","ignore_weight":1,"push_aside":-200,"lift_up":50,"src":"character/swordman/attackinfo/ghostsidewind.atk"}

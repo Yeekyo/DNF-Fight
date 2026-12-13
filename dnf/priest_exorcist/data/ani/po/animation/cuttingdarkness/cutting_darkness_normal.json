@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/cuttingdarkness/cutting_darkness_normal.ani","loop":0,"frames":[{"delay":80,"pos":[-279,-118],"atk":[[8,-39,-48,117,78,96],[-95,-65,-48,104,130,96]],"rate":[1.2999999523162842,1.690000057220459],"img":["character/priest/effect/darkstrike/strongcut-normal",4]}],"total_ms":80}

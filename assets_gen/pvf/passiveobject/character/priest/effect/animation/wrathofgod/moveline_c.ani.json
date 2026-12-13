@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/wrathofgod/moveline_c"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-88,-101],"delay":40,"img":[0,0],"fx":2},{"pos":[-88,-101],"delay":40,"img":[0,1],"fx":2},{"pos":[-88,-101],"delay":40,"img":[0,2],"fx":2},{"pos":[-88,-101],"delay":40,"img":[0,3],"fx":2},{"pos":[222,184],"delay":60,"fx":2}]}

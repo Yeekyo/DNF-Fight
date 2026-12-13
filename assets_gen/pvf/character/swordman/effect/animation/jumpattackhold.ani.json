@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/jumpattackhold"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-145,-221],"delay":200,"img":[0,0],"rate":[1.2999999523162842,1.2999999523162842],"fx":2,"interp":1},{"pos":[-145,-221],"delay":0,"img":[0,0],"rate":[1.2999999523162842,1.2999999523162842],"rgba":[255,255,255,0],"fx":2}]}

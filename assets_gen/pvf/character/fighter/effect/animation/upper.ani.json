@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/upper"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-249,-382],"delay":250,"fx":2},{"pos":[-249,-382],"delay":70,"fx":2},{"pos":[-249,-382],"delay":100,"img":[0,0],"fx":2},{"pos":[-249,-382],"delay":70,"img":[0,1],"fx":2},{"pos":[-249,-382],"delay":90,"img":[0,2],"fx":2},{"pos":[-249,-382],"delay":70,"fx":2}]}

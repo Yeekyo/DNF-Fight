@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/hundredsword/finish"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-25,-25],"delay":500,"img":[0,2],"rate":[0.800000011920929,0.800000011920929],"fx":2,"interp":1},{"pos":[-25,-25],"delay":0,"img":[0,2],"rate":[0.4000000059604645,0.4000000059604645],"fx":2,"interp":1}]}

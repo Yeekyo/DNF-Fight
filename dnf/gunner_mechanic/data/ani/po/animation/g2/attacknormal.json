@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/g2/attacknormal.ani","loop":0,"frames":[{"delay":225,"pos":[-143,-155],"atk":[[-20,-20,-50,320,40,100]],"img":["character/gunner/effect/g2/g2_body",18]},{"delay":200,"pos":[-143,-155],"img":["character/gunner/effect/g2/g2_body",19]},{"delay":200,"pos":[-133,-155],"img":["character/gunner/effect/g2/g2_body",19]}],"total_ms":625}

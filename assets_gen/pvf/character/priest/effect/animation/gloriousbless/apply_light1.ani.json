@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/gloriousbless/disappear_light1"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-82,-69],"delay":70,"img":[0,0],"fx":2,"interp":1},{"pos":[-82,-69],"delay":70,"img":[0,0],"rgba":[255,255,255,75],"fx":2,"interp":1},{"pos":[-82,-69],"delay":70,"img":[0,0],"rgba":[255,255,255,25],"fx":2,"interp":1}]}

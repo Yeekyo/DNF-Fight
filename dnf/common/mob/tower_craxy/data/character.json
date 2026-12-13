@@ -1,0 +1,162 @@
+{
+ "id": "common/mob/tower_craxy",
+ "name": "GBL教神官",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/zealot/craxyani/stay"
+  ],
+  "move": [
+   "animation/zealot/craxyani/move"
+  ],
+  "sit": [
+   "animation/zealot/craxyani/sit"
+  ],
+  "damage_1": [
+   "animation/zealot/craxyani/damage1"
+  ],
+  "damage_2": [
+   "animation/zealot/craxyani/damage2"
+  ],
+  "down": [
+   "animation/zealot/craxyani/down"
+  ],
+  "overturn": [
+   "animation/zealot/craxyani/overturn"
+  ],
+  "attack": [
+   null,
+   "animation/zealot/craxyani/throw",
+   "animation/zealot/craxyani/throw"
+  ],
+  "etc": [
+   null,
+   "animation/zealot/craxyani/repair",
+   null,
+   null,
+   "animation/zealot/commonani/berserkbg",
+   "animation/zealot/commonani/berserkeffect",
+   "animation/zealot/commonani/berserkeffectglow"
+  ]
+ },
+ "attack_info": [
+  null,
+  null,
+  null
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/zealot/tower_craxy.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 90,
+   "EQUIPMENT_PHYSICAL_ATTACK": 90,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 90,
+   "EQUIPMENT_MAGICAL_ATTACK": 90,
+   "EQUIPMENT_MAGICAL_DEFENSE": 90
+  },
+  "category": [
+   "[human]",
+   "[range combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   31,
+   38
+  ],
+  "move_speed": [
+   450,
+   450
+  ],
+  "attack_speed": [
+   400,
+   400
+  ],
+  "cast_speed": [
+   910,
+   1000
+  ],
+  "hit_recovery": [
+   700,
+   700
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "targeting_time_term": [
+   500
+  ],
+  "warlike": 30,
+  "sight": 450,
+  "attack_delay": 2000,
+  "attack_kind": [
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    50.0,
+    2.0,
+    10.0,
+    1,
+    200,
+    0,
+    0,
+    0,
+    40,
+    0,
+    40,
+    0
+   ],
+   [
+    50.0,
+    2.0,
+    10.0,
+    1,
+    200,
+    0,
+    0,
+    0,
+    40,
+    0,
+    40,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   2,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   58
+  ],
+  "attack_info": [
+   null,
+   null,
+   null
+  ],
+  "name": "GBL教神官",
+  "id": 55008
+ }
+}

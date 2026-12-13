@@ -1,0 +1,5 @@
+# 生成器名字匹配漏掉的 pvf 文件（气功师）
+# 狮子吼：贴地冲击波（skl 不引用，原版程序生成）
+passiveobject/character/fighter/roarstun.obj
+# 螺旋念气场：念气场本体 + 前景 / 黑场 / 爆炸动作
+passiveobject/character/fighter/energyfield.obj

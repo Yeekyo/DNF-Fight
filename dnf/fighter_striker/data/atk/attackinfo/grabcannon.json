@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","knock_back":1,"push_aside":500,"lift_up":100,"hit_wav":"SUPLEX_HIT","direction":"horizon","hit_info":"blow","no_blood":[50,1.0],"stuck_time":-1000,"src":"character/fighter/attackinfo/grabcannon.atk"}

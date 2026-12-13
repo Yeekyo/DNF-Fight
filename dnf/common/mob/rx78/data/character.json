@@ -1,0 +1,104 @@
+{
+ "id": "common/mob/rx78",
+ "name": "机器人RX-78",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/gunner/robot/rx78_ani/stay"
+  ],
+  "move": [
+   "animation/gunner/robot/rx78_ani/move"
+  ],
+  "damage_1": [
+   "animation/gunner/robot/rx78_ani/damage1"
+  ],
+  "damage_2": [
+   "animation/gunner/robot/rx78_ani/damage2"
+  ],
+  "attack": [
+   "animation/gunner/robot/rx78_ani/boom"
+  ],
+  "etc": [
+   "animation/gunner/robot/rx78_ani/boomeffect"
+  ]
+ },
+ "attack_info": [],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/gunner/robot/rx78.mob",
+  "name": "机器人RX-78",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 30,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[fort armor]",
+   "[machine]",
+   "[melee combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   1,
+   99
+  ],
+  "move_speed": [
+   500,
+   500
+  ],
+  "attack_speed": [
+   750,
+   750
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   500,
+   1500
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "sight": 500,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_delay": 500,
+  "attack_kind": [
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    115,
+    0,
+    7,
+    0,
+    16,
+    0,
+    16,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   54
+  ],
+  "attack_info": [],
+  "int_data": [],
+  "id": 60002
+ }
+}

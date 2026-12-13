@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":0,"lift_up":300,"hit_wav":"QA_HIT","hit_info":"blow","no_blood":[20,1.0],"src":"passiveobject/character/priest/attackinfo/repeatedsmashsub.atk"}

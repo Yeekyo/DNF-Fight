@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/tombstoneex/magiccircle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-114,-115],"delay":300,"img":[0,1],"rate":[1.0,0.30000001192092896],"fx":2,"interp":1},{"pos":[-114,-115],"delay":0,"img":[0,1],"rate":[1.0,0.30000001192092896],"rgba":[255,255,255,0],"fx":2}]}

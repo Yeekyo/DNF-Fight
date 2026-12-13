@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/empstorm/elec_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-23,-49],"delay":80,"img":[0,0],"rate":[-1.0,1.0],"fx":2,"interp":1},{"pos":[-23,-49],"delay":80,"img":[0,1],"rate":[-1.0,1.0],"fx":2,"interp":1}]}

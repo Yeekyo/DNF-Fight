@@ -1,0 +1,1 @@
+{"src":"character/fighter/animation/hurricanesupersuplexfinish.ani","loop":0,"frames":[{"delay":1000,"pos":[-248,-380],"dmg":[[-17,-5,0,41,7,5]],"sound":"SUPERSUPLEX_CRASH","img":["character/fighter/equipment/avatar/skin/ft_body%04d",37]}],"total_ms":1000}

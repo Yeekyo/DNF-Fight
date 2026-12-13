@@ -1,0 +1,1 @@
+{"src":"character/priest/animation/holycounterbodyblow.ani","loop":0,"frames":[{"delay":400,"pos":[-222,-314],"atk":[[-5,-15,19,102,30,80]],"dmg":[[4,-7,0,59,14,61]],"img":["character/priest/equipment/avatar/skin/pr_body%04d",18]}],"total_ms":400}

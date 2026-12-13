@@ -1,0 +1,1 @@
+{"src":"passiveobject/mapobject/trap/animation/motorfanpillar.ani","loop":1,"frames":[{"delay":10000,"pos":[-99,-329],"dmg":[[-77,10,1,48,39,69],[40,-52,15,39,39,87]],"img":["map/breakableobject/skycastle/motorfanpillar",0]}],"total_ms":10000}

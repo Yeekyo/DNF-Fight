@@ -1,0 +1,1 @@
+{"images":["monster/spirit/wisp"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-204,-275],"delay":60,"img":[0,42],"dmg":[[-18,-6,3,40,12,43]]},{"pos":[-204,-275],"delay":10000,"img":[0,43],"dmg":[[-18,-6,3,40,12,43]]}]}

@@ -1,0 +1,1 @@
+{"sections":[["[name]",["卫星射线"]],["[layer]",["[bottom]"]],["[piercing power]",[1000]],["[basic motion]",["Animation/SateLaserWarningFloor.ani"]],["[etc motion]",["Animation/SateLaserCrashFloor.ani","Animation/SateLaserMove.ani"]],["[/etc motion]",[]],["[attack info]",["AttackInfo/SateLaser.atk"]]]}

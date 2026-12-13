@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/uraniumbomb/missile.ani","loop":1,"frames":[{"delay":10000,"pos":[-149,-149],"atk":[[-120,-30,-30,240,60,80],[-68,-20,9,56,40,57],[-106,-20,41,62,40,63],[-141,-20,80,56,40,57]],"img":["character/gunner/effect/uraniumbomb/missile",0]}],"total_ms":10000}

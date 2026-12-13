@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/overturn.ani","loop":0,"frames":[{"delay":10000,"pos":[-226,-246],"dmg":[[-14,-5,2,30,10,84],[-28,-4,26,17,8,59]],"rot":3.140022039413452,"img":["character/swordman/equipment/avatar/skin/sm_body%04d",97]}],"total_ms":10000}

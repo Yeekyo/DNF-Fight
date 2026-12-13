@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":135,"hit_wav":"R_LOWKICK_HIT","direction":"down","hit_info":"blow","no_blood":[-1,1.2],"src":"character/fighter/attackinfo/damagelowkick.atk"}

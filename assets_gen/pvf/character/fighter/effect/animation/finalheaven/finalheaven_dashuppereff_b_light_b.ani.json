@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/finalheaven/finalheaven_circle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-500,-315],"delay":320,"img":[0,0],"dt":0,"rate":[10.0,10.0],"rgba":[255,255,255,0],"fx":2,"interp":1},{"pos":[-430,-315],"delay":80,"img":[0,0],"dt":0,"rate":[10.0,10.0],"rgba":[255,255,255,126],"fx":2},{"pos":[0,0],"delay":80}]}

@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/creatoricerock/iceglow_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-135,-159],"delay":200,"img":[0,0],"rate":[2.0,2.0],"fx":2,"interp":1},{"pos":[-135,-159],"delay":60,"img":[0,0],"rate":[2.0,2.0],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

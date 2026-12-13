@@ -1,0 +1,1 @@
+{"images":["item/fielditemparticle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-7,-6],"delay":100,"img":[0,0],"rate":[0.20000000298023224,0.20000000298023224],"fx":2,"interp":1},{"pos":[-7,-6],"delay":850,"img":[0,0],"fx":2,"interp":1},{"pos":[-7,-6],"delay":0,"img":[0,0],"rate":[0.30000001192092896,0.30000001192092896],"fx":2,"interp":1}]}

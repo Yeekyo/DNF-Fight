@@ -1,0 +1,1 @@
+{"images":["monster/spirit/tail"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-18,-18],"delay":300,"img":[0,0],"fx":2,"interp":1},{"pos":[-18,-18],"delay":500,"img":[0,0],"rate":[2.0,2.0],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

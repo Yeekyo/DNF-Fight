@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"element":"none","reaction":"damage","push_aside":10,"lift_up":10,"hit_wav":"BL_SHELL_HIT","hit_info":"blow","blood":[10,1.0],"knock_back":-1,"src":"passiveobject/character/priest/attackinfo/apocalypse.atk"}

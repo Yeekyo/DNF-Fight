@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":350,"lift_up":250,"hit_wav":"IRON_HIT","direction":"down","hit_info":"blow","no_blood":[200,1.0],"src":"monster/soldier/attackinfo/sandorexpellerpierce.atk"}

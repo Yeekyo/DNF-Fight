@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/baekhothunder.obj","raw":{"etc attack info":[],"/etc attack info":[]},"name":"白虎闪电","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/baekhothunder1"],"etc motion":["po/animation/baekhothunder2"],"/etc motion":[]},"attack_info":["po/attackinfo/baekhothunder"]}

@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/icewaveparticlesmoke"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-24,-11],"delay":1500,"img":[0,1],"fx":2,"interp":1},{"pos":[-24,-11],"delay":0,"img":[0,1],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

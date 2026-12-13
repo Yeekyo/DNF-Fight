@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/shooteffect/improvepiercing"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-172,-275],"delay":70,"img":[0,1],"fx":2,"interp":1},{"pos":[-172,-275],"delay":70,"img":[0,1],"rate":[1.25,1.25],"rgba":[255,255,255,128],"fx":2,"interp":1},{"pos":[-172,-275],"delay":70,"img":[0,2],"rate":[1.5,1.5],"rgba":[255,255,255,25],"interp":1}]}

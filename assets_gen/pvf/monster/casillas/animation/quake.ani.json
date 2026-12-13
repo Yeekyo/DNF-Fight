@@ -1,0 +1,1 @@
+{"images":["monster/casillas/body/casillas"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-220,-294],"delay":500,"img":[0,3],"atk":[[-200,-100,0,400,200,30]],"dmg":[[-28,-7,0,58,14,152]]},{"pos":[-220,-294],"delay":500,"img":[0,3],"dmg":[[-28,-7,0,58,14,152]]}]}

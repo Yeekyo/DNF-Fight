@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atspire/spire_floor_shockwave_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-209,-210],"delay":100,"img":[0,0],"rate":[0.5,0.5],"fx":2,"interp":1},{"pos":[-209,-210],"delay":100,"img":[0,0],"rgba":[0,100,255,125],"fx":2,"interp":1}]}

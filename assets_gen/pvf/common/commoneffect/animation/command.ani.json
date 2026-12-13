@@ -1,0 +1,1 @@
+{"images":["common/commoneffect/command"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-19,-19],"delay":120,"img":[0,0],"rate":[0.20000000298023224,0.20000000298023224],"fx":2,"interp":1},{"pos":[-19,-19],"delay":40,"img":[0,0],"rate":[1.2000000476837158,1.2000000476837158],"fx":2,"interp":1},{"pos":[-19,-19],"delay":1000,"img":[0,0],"fx":2,"interp":1}]}

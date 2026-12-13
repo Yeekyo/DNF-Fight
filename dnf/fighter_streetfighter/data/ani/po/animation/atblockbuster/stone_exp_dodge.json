@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/atblockbuster/stone_exp_dodge.ani","loop":0,"frames":[{"delay":80,"pos":[-66,-68],"sound":"ASTORM_EXP_FIRE","fx":2,"img":["character/fighter/effect/atblockbuster/stone_dodge",4]},{"delay":80,"pos":[-66,-68],"fx":2}],"total_ms":160}

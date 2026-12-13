@@ -1,0 +1,1 @@
+{"src":"monster/spirit/lightanimation/damage1.ani","loop":0,"frames":[{"delay":60,"pos":[-204,-275],"dmg":[[-18,-6,3,40,12,43]],"img":["monster/spirit/wisp",42]},{"delay":10000,"pos":[-204,-275],"dmg":[[-18,-6,3,40,12,43]],"img":["monster/spirit/wisp",43]}],"total_ms":10060}

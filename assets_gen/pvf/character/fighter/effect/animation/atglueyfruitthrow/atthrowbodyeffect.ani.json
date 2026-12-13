@@ -1,0 +1,1 @@
+{"images":["character/fighter/atequipment/avatar/skin/fm_body0000"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":560},{"pos":[-260,-327],"delay":160,"img":[0,103],"rgba":[64,14,112,255],"fx":2,"interp":1},{"pos":[-260,-327],"delay":80,"img":[0,103],"rgba":[64,14,112,50],"fx":2,"interp":1}]}

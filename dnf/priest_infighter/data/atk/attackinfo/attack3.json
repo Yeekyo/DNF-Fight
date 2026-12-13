@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":50,"lift_up":350,"direction":"lift_up","hit_wav":"UPPER_HIT","hit_info":"blow","no_blood":[50,1.5],"src":"character/priest/attackinfo/attack3.atk"}

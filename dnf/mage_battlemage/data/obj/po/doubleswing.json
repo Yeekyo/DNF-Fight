@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/doubleswing.obj","raw":{},"name":"风车降轮","layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/doubleswing/double_swing_sub_up_dodge"],"etc motion":["po/animation/doubleswing/double_swing_sub_down_dodge"],"/etc motion":[]},"attack_info":["po/attackinfo/doubleswing"]}

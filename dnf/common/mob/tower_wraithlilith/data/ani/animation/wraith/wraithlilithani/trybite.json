@@ -1,0 +1,1 @@
+{"src":"monster/wraith/wraithlilithani/trybite.ani","loop":0,"frames":[{"delay":500,"pos":[-93,-143],"atk":[[-6,-10,33,56,20,53]],"dmg":[[-24,-7,-13,55,13,100]],"rgba":[255,255,255,180],"img":["monster/wraith/wraithlilith",6]}],"total_ms":500}

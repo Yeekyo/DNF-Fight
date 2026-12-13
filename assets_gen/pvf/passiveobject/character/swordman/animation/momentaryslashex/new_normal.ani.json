@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/momentaryslashex/new_bigwave"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-314,-223],"delay":10000,"img":[0,1],"dt":0},{"pos":[-314,-223],"delay":200,"img":[0,1],"dt":0,"interp":1},{"pos":[-314,-223],"delay":0,"img":[0,1],"dt":0,"rgba":[255,255,255,0]}]}

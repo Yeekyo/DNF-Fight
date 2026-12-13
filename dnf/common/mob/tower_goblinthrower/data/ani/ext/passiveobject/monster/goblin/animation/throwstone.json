@@ -1,0 +1,1 @@
+{"src":"passiveobject/monster/goblin/animation/throwstone.ani","loop":1,"frames":[{"delay":150,"pos":[-8,-8],"atk":[[-10,-10,-10,20,20,20]],"img":["monster/goblin/passiveobject/throwstone",0]},{"delay":0,"pos":[-8,-8],"atk":[[-10,-10,-10,20,20,20]],"rot":6.28000020980835,"img":["monster/goblin/passiveobject/throwstone",0]}],"total_ms":150}

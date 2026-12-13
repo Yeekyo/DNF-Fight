@@ -1,0 +1,248 @@
+{
+ "id": "common/mob/goblinhodor",
+ "name": "机甲赫德尔",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/goblin/animation_hodor/stay"
+  ],
+  "move": [
+   "animation/goblin/animation_hodor/move"
+  ],
+  "sit": [
+   "animation/goblin/animation_hodor/sit"
+  ],
+  "damage_1": [
+   "animation/goblin/animation_hodor/damage1"
+  ],
+  "damage_2": [
+   "animation/goblin/animation_hodor/damage2"
+  ],
+  "down": [
+   "animation/goblin/animation_hodor/down"
+  ],
+  "overturn": [
+   "animation/goblin/animation_hodor/overturn"
+  ],
+  "attack": [
+   "animation/goblin/animation_hodor/attack1",
+   "animation/goblin/animation_hodor/throw",
+   "animation/goblin/animation_hodor/chargeattack",
+   "animation/goblin/animation_hodor/throw",
+   "animation/goblin/animation_hodor/triplethrow",
+   "animation/goblin/animation_hodor/fivethrow",
+   "animation/goblin/animation_hodor/throw"
+  ],
+  "etc": [
+   "animation/goblin/animation_hodor/hodorsbomb"
+  ]
+ },
+ "attack_info": [
+  "animation/goblin/attackinfo/attackhodor",
+  null,
+  "animation/goblin/attackinfo/chargeattackhodor"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/goblin/goblinhodor.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[human]",
+   "[goblin]",
+   "[range combat]",
+   "[close-passive]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   2.0,
+   2.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "level": [
+   2,
+   6
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   600,
+   600
+  ],
+  "hit_recovery": [
+   700,
+   700
+  ],
+  "weight": [
+   45000,
+   45000
+  ],
+  "keep_distance": 50,
+  "sight": 450,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    500,
+    0,
+    500,
+    0,
+    300,
+    0,
+    300,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    400,
+    200,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    400,
+    200,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    400,
+    200,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    100.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    100,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "die_effect": [
+   0,
+   1,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   107
+  ],
+  "int_data": [
+   200,
+   200,
+   20000,
+   100,
+   130,
+   1,
+   1,
+   1,
+   1,
+   5,
+   5,
+   10
+  ],
+  "attack_info": [
+   "animation/goblin/attackinfo/attackhodor",
+   null,
+   "animation/goblin/attackinfo/chargeattackhodor"
+  ],
+  "name": "机甲赫德尔",
+  "id": 900
+ }
+}

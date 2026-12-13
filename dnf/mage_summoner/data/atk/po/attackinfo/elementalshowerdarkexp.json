@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"dark","reaction":"damage","push_aside":100,"lift_up":100,"direction":"down","hit_wav":"ASTORM_HIT_FIRE","knock_back":-1,"hit_info":"blow","no_blood":[50,0.7],"src":"passiveobject/character/mage/attackinfo/elementalshowerdarkexp.atk"}

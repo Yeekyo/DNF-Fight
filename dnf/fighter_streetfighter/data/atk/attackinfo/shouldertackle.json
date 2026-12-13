@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"weapon_damage_apply":1,"element":"none","reaction":"down","push_aside":690,"lift_up":300,"hit_wav":"SHOULDER_HIT","direction":"horizon","hit_info":"blow","no_blood":[350,-1],"src":"character/fighter/attackinfo/shouldertackle.atk"}

@@ -1,0 +1,129 @@
+{
+ "id": "common/mob/tower_hiddend",
+ "name": "强韧之玩具士兵",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/toy/hiddendani/stay"
+  ],
+  "move": [
+   "animation/toy/hiddendani/move"
+  ],
+  "damage_1": [
+   "animation/toy/hiddendani/damage"
+  ],
+  "damage_2": [
+   "animation/toy/hiddendani/damage"
+  ],
+  "down": [
+   "animation/toy/hiddendani/down"
+  ],
+  "overturn": [
+   "animation/toy/hiddendani/overturn"
+  ],
+  "attack": [
+   "animation/toy/hiddendani/attack",
+   "animation/toy/hiddendani/attackup"
+  ],
+  "etc": []
+ },
+ "attack_info": [
+  "animation/toy/attackinfo/attackhidden",
+  "animation/toy/attackinfo/attackhiddenup"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/toy/tower_hiddend.mob",
+  "width": [
+   60,
+   20
+  ],
+  "ability": {
+   "HP MAX": 200,
+   "EQUIPMENT_PHYSICAL_ATTACK": 150,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 100,
+   "EQUIPMENT_MAGICAL_ATTACK": 150,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[hybrid]",
+   "[machine]",
+   "[melee combat]",
+   "[close-tough]"
+  ],
+  "level": [
+   55,
+   55
+  ],
+  "move_speed": [
+   500,
+   500
+  ],
+  "attack_speed": [
+   500,
+   500
+  ],
+  "hit_recovery": [
+   1200,
+   1200
+  ],
+  "weight": [
+   50000,
+   50000
+  ],
+  "sight": 2000,
+  "warlike": 100,
+  "attack_delay": 1200,
+  "attack_kind": [
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    180,
+    0,
+    0,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ]
+  ],
+  "die_effect": [
+   -1,
+   9,
+   1
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   149
+  ],
+  "attack_info": [
+   "animation/toy/attackinfo/attackhidden",
+   "animation/toy/attackinfo/attackhiddenup"
+  ],
+  "int_data": 15,
+  "name": "强韧之玩具士兵",
+  "id": 50508
+ }
+}

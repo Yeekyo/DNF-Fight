@@ -1,0 +1,3163 @@
+{
+ "floors": [
+  {
+   "floor": 1,
+   "map": "map/deadtower/001f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55001,
+     "level": 50,
+     "x": 664.0,
+     "y": 198.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55001,
+     "level": 50,
+     "x": 252.0,
+     "y": 210.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55001,
+     "level": 50,
+     "x": 484.0,
+     "y": 334.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "我是死神， 渴望和强者对决的人啊， 欢迎你来到死亡国度……"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 表现马马虎虎， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 2,
+   "map": "map/deadtower/002f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 473.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "注意了， 死亡在悄悄接近你。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "看来你暂时死不了， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 3,
+   "map": "map/deadtower/003f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 460.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "既然不死心， 那就陪我玩玩死亡游戏吧。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "算你有点能耐， 你可以上去了。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 4,
+   "map": "map/deadtower/004f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 436.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "死亡游戏开始了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "手脚还算利索， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 5,
+   "map": "map/deadtower/005f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 450.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55002,
+     "level": 50,
+     "x": 451.0,
+     "y": 189.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55002,
+     "level": 50,
+     "x": 315.0,
+     "y": 275.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55002,
+     "level": 50,
+     "x": 624.0,
+     "y": 275.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/throwman",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "去吧， 死亡的召唤开始了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 表现还凑合， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 6,
+   "map": "map/deadtower/006f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 608.0,
+     "y": 229.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 274.0,
+     "y": 235.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 562.0,
+     "y": 253.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 218.0,
+     "y": 254.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 654.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 319.0,
+     "y": 272.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 602.0,
+     "y": 301.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 263.0,
+     "y": 307.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "这才只是热身而已， 受不了就放弃吧。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "实力决定成败， 继续往上吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 7,
+   "map": "map/deadtower/007f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [],
+   "random": {
+    "budget": 150,
+    "spawns": [
+     [
+      266.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      348.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯， 游戏开始！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "表现得不错， 继续往上吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 8,
+   "map": "map/deadtower/008f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 663.0,
+     "y": 239.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 280.0,
+     "y": 246.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50501,
+     "level": 50,
+     "x": 216.0,
+     "y": 248.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 155.0,
+     "y": 255.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50501,
+     "level": 50,
+     "x": 603.0,
+     "y": 263.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50501,
+     "level": 50,
+     "x": 724.0,
+     "y": 265.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 666.0,
+     "y": 296.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "准备好了吗？ 游戏开始了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 第10层是个门槛， 不想死的话就趁早回去。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 9,
+   "map": "map/deadtower/009f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 330.0,
+     "y": 231.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 330.0,
+     "y": 231.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 296.0,
+     "y": 236.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 296.0,
+     "y": 236.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 476.0,
+     "y": 340.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55003,
+     "level": 50,
+     "x": 476.0,
+     "y": 340.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "想知道死亡的感觉吗？ 那就来试试吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 表现不错。 如果你们能通过下一层，我就让你们挑战第11层， 嗯呵呵……"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 10,
+   "map": "map/deadtower/010f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_INSIDE_01"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 459.0,
+     "y": 158.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 611.0,
+     "y": 228.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 312.0,
+     "y": 232.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 467.0,
+     "y": 332.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/bone",
+   "dialog": {
+    "start": [
+     {
+      "speaker": 605,
+      "text": "咯吱， 嘎吱！ 可恶啊啊啊！ 好疼啊！ 呜啊啊啊啊！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": 605,
+      "text": "抖抖抖……簌簌簌簌……"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 11,
+   "map": "map/deadtower/011f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55005,
+     "level": 50,
+     "x": 586.0,
+     "y": 220.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55005,
+     "level": 50,
+     "x": 509.0,
+     "y": 271.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55005,
+     "level": 50,
+     "x": 649.0,
+     "y": 279.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55005,
+     "level": 50,
+     "x": 422.0,
+     "y": 284.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55005,
+     "level": 50,
+     "x": 574.0,
+     "y": 319.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "从这一层开始， 你的命只能靠你自己了， 嗯哼哼。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 做得还不错， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 12,
+   "map": "map/deadtower/012f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 680.0,
+     "y": 258.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55014,
+     "level": 50,
+     "x": 855.0,
+     "y": 180.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55014,
+     "level": 50,
+     "x": 520.0,
+     "y": 195.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55014,
+     "level": 50,
+     "x": 411.0,
+     "y": 251.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55014,
+     "level": 50,
+     "x": 866.0,
+     "y": 303.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55014,
+     "level": 50,
+     "x": 535.0,
+     "y": 308.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/hunterhunter",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "新的游戏开始了， 请你……慢慢享受吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 你的技巧不错， 可以继续往上走。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 13,
+   "map": "map/deadtower/013f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [],
+   "random": {
+    "budget": 250,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 新一轮的死亡正向你招手。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你可以上去， 不过别太勉强。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 14,
+   "map": "map/deadtower/014f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 421.0,
+     "y": 235.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55017,
+     "level": 50,
+     "x": 320.0,
+     "y": 162.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 435.0,
+     "y": 227.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55019,
+     "level": 50,
+     "x": 366.0,
+     "y": 228.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55020,
+     "level": 50,
+     "x": 278.0,
+     "y": 239.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50507,
+     "level": 50,
+     "x": 426.0,
+     "y": 303.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/smila",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "怎么样？ 还想继续挑战吗？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 表现还凑合， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 15,
+   "map": "map/deadtower/015f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55007,
+     "level": 50,
+     "x": 445.0,
+     "y": 173.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55008,
+     "level": 50,
+     "x": 580.0,
+     "y": 201.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55008,
+     "level": 50,
+     "x": 296.0,
+     "y": 208.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55008,
+     "level": 50,
+     "x": 453.0,
+     "y": 251.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55008,
+     "level": 50,
+     "x": 592.0,
+     "y": 300.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55008,
+     "level": 50,
+     "x": 307.0,
+     "y": 301.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/viper",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "现在退出还来得及， 你考虑清楚了吗？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "不错不错， 但别太小瞧你的对手。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 16,
+   "map": "map/deadtower/016f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55009,
+     "level": 50,
+     "x": 491.0,
+     "y": 182.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55010,
+     "level": 50,
+     "x": 626.0,
+     "y": 197.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55010,
+     "level": 50,
+     "x": 391.0,
+     "y": 200.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55009,
+     "level": 50,
+     "x": 502.0,
+     "y": 221.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55009,
+     "level": 50,
+     "x": 702.0,
+     "y": 251.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55009,
+     "level": 50,
+     "x": 514.0,
+     "y": 259.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55009,
+     "level": 50,
+     "x": 278.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55010,
+     "level": 50,
+     "x": 392.0,
+     "y": 296.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55010,
+     "level": 50,
+     "x": 636.0,
+     "y": 301.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55010,
+     "level": 50,
+     "x": 520.0,
+     "y": 335.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 死亡游戏开始了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 表现还不错， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 17,
+   "map": "map/deadtower/017f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 436.0,
+     "y": 188.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 559.0,
+     "y": 205.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 304.0,
+     "y": 219.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50502,
+     "level": 50,
+     "x": 434.0,
+     "y": 253.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 310.0,
+     "y": 313.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 565.0,
+     "y": 314.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55018,
+     "level": 50,
+     "x": 457.0,
+     "y": 346.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "越来越接近死亡了， 你还要继续吗？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "实力决定成败， 继续往上吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 18,
+   "map": "map/deadtower/018f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55011,
+     "level": 50,
+     "x": 442.0,
+     "y": 197.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55011,
+     "level": 50,
+     "x": 559.0,
+     "y": 256.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55011,
+     "level": 50,
+     "x": 457.0,
+     "y": 311.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/colddeath",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 越来越有趣了， 开始吧。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "既然有点能耐， 那就继续往上吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 19,
+   "map": "map/deadtower/019f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [],
+   "random": {
+    "budget": 300,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "如果你遭遇不测， 我不会同情你， 还要继续吗？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "我看见了恐怖的死亡， 你现在回头还来得及。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 20,
+   "map": "map/deadtower/020f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 50503,
+     "level": 50,
+     "x": 320.0,
+     "y": 217.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50503,
+     "level": 50,
+     "x": 560.0,
+     "y": 218.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50503,
+     "level": 50,
+     "x": 574.0,
+     "y": 312.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50503,
+     "level": 50,
+     "x": 326.0,
+     "y": 313.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/verycold",
+   "dialog": {
+    "start": [
+     {
+      "speaker": 20600,
+      "text": "抖抖抖……好冷啊。"
+     },
+     {
+      "speaker": 20600,
+      "text": "还是先热热身吧……你是谁？ 嗯， 过来陪我热身吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "这次表现不错， 他暂时感觉不到冷了。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 21,
+   "map": "map/deadtower/021f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 707.0,
+     "y": 186.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 620.0,
+     "y": 195.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 527.0,
+     "y": 200.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 429.0,
+     "y": 234.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 678.0,
+     "y": 283.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 588.0,
+     "y": 294.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50504,
+     "level": 50,
+     "x": 460.0,
+     "y": 304.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "是死是活， 就看你的表现了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "算你有点能耐， 你可以上去了。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 22,
+   "map": "map/deadtower/022f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [
+    {
+     "x": 453.0,
+     "y": 250.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55021,
+     "level": 50,
+     "x": 128.0,
+     "y": 157.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55021,
+     "level": 50,
+     "x": 823.0,
+     "y": 313.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/deim",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "这次， 你还能幸运的躲过吗？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "别高兴得太早， 这次是你运气好而已。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 23,
+   "map": "map/deadtower/023f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 467.0,
+     "y": 156.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 748.0,
+     "y": 175.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 369.0,
+     "y": 176.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 823.0,
+     "y": 195.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 266.0,
+     "y": 198.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 896.0,
+     "y": 211.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 972.0,
+     "y": 247.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 265.0,
+     "y": 247.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 900.0,
+     "y": 249.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 828.0,
+     "y": 252.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 374.0,
+     "y": 253.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 197.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 904.0,
+     "y": 299.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 258.0,
+     "y": 312.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 829.0,
+     "y": 318.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 751.0,
+     "y": 333.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 375.0,
+     "y": 337.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55013,
+     "level": 50,
+     "x": 475.0,
+     "y": 342.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/siege",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "怕了吗？ 死亡游戏才刚刚开始呢！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你的步伐凌乱了， 不能坚持就放弃吧！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 24,
+   "map": "map/deadtower/024f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [],
+   "random": {
+    "budget": 400,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      671.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "从这里开始， 你得有面对死亡的心理准备！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 没想到你越战越勇， 有点看头！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 25,
+   "map": "map/deadtower/025f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 839.0,
+     "y": 164.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 549.0,
+     "y": 175.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 680.0,
+     "y": 177.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 945.0,
+     "y": 187.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 764.0,
+     "y": 210.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 573.0,
+     "y": 210.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 463.0,
+     "y": 212.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 869.0,
+     "y": 224.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 959.0,
+     "y": 238.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 1019.0,
+     "y": 247.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 668.0,
+     "y": 248.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 780.0,
+     "y": 263.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 568.0,
+     "y": 266.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 480.0,
+     "y": 291.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 952.0,
+     "y": 301.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 707.0,
+     "y": 307.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 877.0,
+     "y": 310.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 555.0,
+     "y": 325.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 815.0,
+     "y": 329.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55006,
+     "level": 50,
+     "x": 632.0,
+     "y": 334.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/dogwoman",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "这是专门为你准备的死亡之旅， 嗯哼！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "看来我小瞧你了， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 26,
+   "map": "map/deadtower/026f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 551.0,
+     "y": 184.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 661.0,
+     "y": 188.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 373.0,
+     "y": 203.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 258.0,
+     "y": 222.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 665.0,
+     "y": 257.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55016,
+     "level": 50,
+     "x": 464.0,
+     "y": 261.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 208.0,
+     "y": 268.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 308.0,
+     "y": 309.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55015,
+     "level": 50,
+     "x": 555.0,
+     "y": 313.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "这次， 我倒要看看你怎么躲开他们的攻击！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯呵呵， 亡灵们等你很久了， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 27,
+   "map": "map/deadtower/027f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 494.0,
+     "y": 179.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 629.0,
+     "y": 180.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 575.0,
+     "y": 184.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 351.0,
+     "y": 192.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 432.0,
+     "y": 195.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 740.0,
+     "y": 224.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 693.0,
+     "y": 231.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 648.0,
+     "y": 232.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 521.0,
+     "y": 242.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 583.0,
+     "y": 254.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 467.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 392.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 282.0,
+     "y": 260.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 340.0,
+     "y": 266.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 678.0,
+     "y": 304.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 545.0,
+     "y": 315.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 315.0,
+     "y": 318.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55004,
+     "level": 50,
+     "x": 410.0,
+     "y": 329.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "让人兴奋的杀戮就要开始了， 很期待！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你还不想放弃？ 那就继续往上吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 28,
+   "map": "map/deadtower/028f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [
+    {
+     "x": 552.0,
+     "y": 211.0,
+     "z": 0.0
+    },
+    {
+     "x": 361.0,
+     "y": 242.0,
+     "z": 0.0
+    },
+    {
+     "x": 484.0,
+     "y": 302.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/hotsisters",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯哼， 你也感觉到死亡在逼近吧？"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "骄兵必败， 希望你记住！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 29,
+   "map": "map/deadtower/029f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_01",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 50505,
+     "level": 50,
+     "x": 425.0,
+     "y": 196.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50506,
+     "level": 50,
+     "x": 240.0,
+     "y": 267.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55012,
+     "level": 50,
+     "x": 465.0,
+     "y": 313.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/thief",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "恐惧让你无法前进了吗？ 嗯哼~ 好戏还在后头呢！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "永不放弃就是你的回答吗？ 那就继续往上吧~"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 30,
+   "map": "map/deadtower/030f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_WIND_01"
+   ],
+   "apcs": [
+    {
+     "x": 376.0,
+     "y": 194.0,
+     "z": 0.0
+    },
+    {
+     "x": 311.0,
+     "y": 311.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/friendship",
+   "dialog": {
+    "start": [
+     {
+      "speaker": 20500,
+      "text": "呀哈！ 又来一个送死的。"
+     },
+     {
+      "speaker": 10504,
+      "text": "是呀， 那我们就再来一次吧。"
+     },
+     {
+      "speaker": 20500,
+      "text": "我们死后竟然留在这里……难道……“死不瞑目”就是说我们这种情况？"
+     },
+     {
+      "speaker": 10504,
+      "text": "管他呢！ 这不也是所谓的永恒的友情吗， 嘿嘿。"
+     },
+     {
+      "speaker": 20500,
+      "text": "让你久等了， 都放马过来吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": 20500,
+      "text": "竟然输了！ 啊！ 这次肯定又是你出错技能了……"
+     },
+     {
+      "speaker": 10504,
+      "text": "既然我们拦不住你， 你可以往上了。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 31,
+   "map": "map/deadtower/031f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 499.0,
+     "y": 182.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 593.0,
+     "y": 200.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 387.0,
+     "y": 204.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 721.0,
+     "y": 206.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 657.0,
+     "y": 235.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 506.0,
+     "y": 281.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 315.0,
+     "y": 290.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 671.0,
+     "y": 302.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 419.0,
+     "y": 303.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50508,
+     "level": 50,
+     "x": 581.0,
+     "y": 306.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "时间就是生命， 游戏开始！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "有点手忙脚乱了吧？ 继续努力！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 32,
+   "map": "map/deadtower/032f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55017,
+     "level": 50,
+     "x": 438.0,
+     "y": 184.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55022,
+     "level": 50,
+     "x": 209.0,
+     "y": 204.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55017,
+     "level": 50,
+     "x": 306.0,
+     "y": 224.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55017,
+     "level": 50,
+     "x": 351.0,
+     "y": 239.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55017,
+     "level": 50,
+     "x": 240.0,
+     "y": 287.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55023,
+     "level": 50,
+     "x": 425.0,
+     "y": 313.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/trialoflight",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "亡灵们等你很久了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "强者的世界只有赢没有输， 上去吧！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 33,
+   "map": "map/deadtower/033f.map",
+   "type": "monster",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [],
+   "monsters": [
+    {
+     "mob": 55019,
+     "level": 50,
+     "x": 494.0,
+     "y": 188.0,
+     "z": 0.0
+    },
+    {
+     "mob": 50509,
+     "level": 50,
+     "x": 418.0,
+     "y": 221.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55019,
+     "level": 50,
+     "x": 602.0,
+     "y": 258.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55019,
+     "level": 50,
+     "x": 344.0,
+     "y": 279.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55024,
+     "level": 50,
+     "x": 535.0,
+     "y": 294.0,
+     "z": 0.0
+    },
+    {
+     "mob": 55019,
+     "level": 50,
+     "x": 437.0,
+     "y": 320.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/trialofdark",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "在这儿， 实力决定成败， 希望你记住！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 表现还不错， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 34,
+   "map": "map/deadtower/034f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 481.0,
+     "y": 166.0,
+     "z": 0.0
+    },
+    {
+     "x": 481.0,
+     "y": 214.0,
+     "z": 0.0
+    },
+    {
+     "x": 481.0,
+     "y": 265.0,
+     "z": 0.0
+    },
+    {
+     "x": 481.0,
+     "y": 321.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/trialofall",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "在这里， 死亡才是主宰！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯哈哈， 有趣的家伙， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 35,
+   "map": "map/deadtower/035f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [],
+   "monsters": [],
+   "random": {
+    "budget": 600,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      671.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "只有时刻面临死亡， 强者才能变得更强！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你不怕死亡？ 那就继续往上吧！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 36,
+   "map": "map/deadtower/036f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 459.0,
+     "y": 194.0,
+     "z": 0.0
+    },
+    {
+     "x": 193.0,
+     "y": 312.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/niukesisters",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "死亡游戏开始， 祝你好运！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "以为你会输得很惨， 没想到……上去吧！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 37,
+   "map": "map/deadtower/037f.map",
+   "type": "mixed",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_EVILTOWER_BASIC"
+   ],
+   "apcs": [
+    {
+     "x": 343.0,
+     "y": 255.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [
+    {
+     "mob": 55025,
+     "level": 50,
+     "x": 423.0,
+     "y": 220.0,
+     "z": 0.0
+    }
+   ],
+   "random": {
+    "budget": 0,
+    "spawns": []
+   },
+   "story": "interface/towersstoryimage/auxo",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "嗯哼哼， 希望你能坚持到最后一秒！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "没想到你能躲过亡灵的攻击， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 38,
+   "map": "map/deadtower/038f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 400,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "interface/towersstoryimage/basic",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "如果你在这里倒下， 也算是半个英雄！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你的实力超出我的预料了， 上去吧！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 39,
+   "map": "map/deadtower/039f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 400,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "interface/towersstoryimage/blackdeath",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "在这里， 喘口气的时间都是宝贵的！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "表现不错， 你可以休息下再上去！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 40,
+   "map": "map/deadtower/040f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 400,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "interface/towersstoryimage/phoenix",
+   "dialog": {
+    "start": [
+     {
+      "speaker": 10202,
+      "text": "啊哈哈哈哈！ 挑战者还真是源源不断呢。"
+     },
+     {
+      "speaker": 10202,
+      "text": "那我就继续燃烧吧， 嘿嘿嘿。"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": 10202,
+      "text": "嗯哈哈， 全都烧毁了， 只剩下白茫茫的灰烬……"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 41,
+   "map": "map/deadtower/041f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 481.0,
+     "y": 166.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 500,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "他们等你很久了， 快开始吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "到了这儿， 你只能继续往上了！"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 42,
+   "map": "map/deadtower/042f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 459.0,
+     "y": 194.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 600,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "在这里， 死亡才是主宰！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你越来越勇猛， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 43,
+   "map": "map/deadtower/043f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 700,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "这里越来越危险了， 你好自为之吧！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "嗯， 我要对你刮目相看了， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 44,
+   "map": "map/deadtower/044f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 800,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "在这里， 生与死已经没有区别了！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你已经向我证明了你的强大， 上去吧。"
+     }
+    ]
+   }
+  },
+  {
+   "floor": 45,
+   "map": "map/deadtower/045f.map",
+   "type": "apc",
+   "music": "M_EVILTOWER_02",
+   "ambient": [
+    "AMB_FOREST_03"
+   ],
+   "apcs": [
+    {
+     "x": 340.0,
+     "y": 249.0,
+     "z": 0.0
+    }
+   ],
+   "monsters": [],
+   "random": {
+    "budget": 900,
+    "spawns": [
+     [
+      466.0,
+      192.0
+     ],
+     [
+      211.0,
+      240.0
+     ],
+     [
+      371.0,
+      264.0
+     ],
+     [
+      448.0,
+      336.0
+     ]
+    ]
+   },
+   "story": "",
+   "dialog": {
+    "start": [
+     {
+      "speaker": -1,
+      "text": "你的气势很强， 希望一会还能看见你活著！"
+     }
+    ],
+    "complete": [
+     {
+      "speaker": -1,
+      "text": "你很强， 但是这里不缺更强的挑战者。"
+     },
+     {
+      "speaker": -1,
+      "text": "不想堕落就继续修炼吧， 等待更强的挑战才是唯一的出路。"
+     }
+    ]
+   }
+  }
+ ],
+ "recovery": [
+  {
+   "from": 1,
+   "to": 5,
+   "mp": 20.0,
+   "hp": [
+    [
+     0.0,
+     30.0,
+     30.0
+    ],
+    [
+     30.0,
+     60.0,
+     25.0
+    ],
+    [
+     60.0,
+     90.0,
+     20.0
+    ]
+   ]
+  },
+  {
+   "from": 6,
+   "to": 10,
+   "mp": 10.0,
+   "hp": [
+    [
+     0.0,
+     30.0,
+     20.0
+    ],
+    [
+     30.0,
+     60.0,
+     15.0
+    ],
+    [
+     60.0,
+     90.0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 40,
+   "mp": 0.0,
+   "hp": [
+    [
+     0.0,
+     30.0,
+     9.0
+    ],
+    [
+     30.0,
+     60.0,
+     6.0
+    ],
+    [
+     60.0,
+     90.0,
+     3.0
+    ]
+   ]
+  }
+ ],
+ "client": {
+  "dead tower slave hp equalization": [
+   0.2
+  ],
+  "dead tower skill damage equalization rate": [
+   0.75
+  ],
+  "dead tower high skill initial cool time rate": [
+   1.0,
+   1.0
+  ],
+  "dead tower active status user to user damage rate": [
+   0.5
+  ],
+  "dead tower recovery max stair": [
+   40
+  ],
+  "dead tower gunner hit delay rate": [
+   0.7
+  ],
+  "dead tower gunner stuck rate": [
+   10.0
+  ],
+  "dead tower weapon grade": [
+   10
+  ],
+  "dead tower armor grade": [
+   0
+  ],
+  "dead tower apc active property": [
+   30,
+   0,
+   30,
+   0,
+   30,
+   0,
+   0,
+   30,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "dead tower apc stuck rate": [
+   -40
+  ]
+ }
+}

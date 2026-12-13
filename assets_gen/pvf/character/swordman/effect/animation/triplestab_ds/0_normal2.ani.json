@@ -1,0 +1,1 @@
+{"images":["character/demonicswordsman/effect/triplestab/0_normal",""],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-70,-193],"delay":45,"img":[0,3]},{"pos":[-73,-193],"delay":45,"img":[0,4]},{"pos":[-70,-193],"delay":45,"img":[0,5],"interp":1},{"pos":[-67,-193],"delay":45,"img":[0,5],"rgba":[255,255,255,0]},{"pos":[-101,-313],"delay":45,"img":[1,0]}]}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":300,"lift_up":100,"direction":"horizon","hit_info":["","",-1,3.0],"hit_wav":"SLASH_HIT_04","pvp":{"hit_info":["","",-1,1.5]},"src":"character/mage/attackinfo/thrust.atk"}

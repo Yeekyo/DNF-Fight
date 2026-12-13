@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/atblockbusternormalblock.obj","raw":{},"name":"block buster of at fighter","width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/atblockbuster/atblockbusternormalblock"]},"attack_info":["po/attackinfo/atblockbusternormalblock"]}

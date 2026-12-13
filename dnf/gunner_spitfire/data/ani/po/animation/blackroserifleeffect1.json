@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/blackroserifleeffect1.ani","loop":0,"frames":[{"delay":70,"pos":[-250,-299],"img":["character/gunner/effect/blackrose/rifleeffect1",0]},{"delay":70,"pos":[-250,-299],"img":["character/gunner/effect/blackrose/rifleeffect1",1]}],"total_ms":140}

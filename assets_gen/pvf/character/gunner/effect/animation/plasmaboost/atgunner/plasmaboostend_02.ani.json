@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/plasmaboost/twingdodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-159,-269],"delay":60,"img":[0,3],"dt":0,"rgba":[255,0,0,153],"fx":2},{"pos":[-159,-269],"delay":60,"img":[0,4],"dt":0,"rgba":[255,0,0,75],"fx":2},{"pos":[40,130],"delay":0}]}

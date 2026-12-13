@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/baekhodisappear3.ani","loop":0,"frames":[{"delay":470,"pos":[-237,-330],"img":["character/priest/effect/baekho/w-body",0]},{"delay":0,"pos":[-237,-340],"rgba":[255,255,255,0],"img":["character/priest/effect/baekho/w-body",0]}],"total_ms":470}

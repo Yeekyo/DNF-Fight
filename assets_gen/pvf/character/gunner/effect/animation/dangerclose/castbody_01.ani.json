@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/atinhalation/hand"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-170,-157],"delay":70,"img":[0,7],"dt":0,"rate":[-1.5,1.5],"fx":2},{"pos":[-190,-204],"delay":70,"img":[0,8],"dt":0,"rate":[-1.0,1.0],"fx":2},{"pos":[0,0],"delay":80}]}

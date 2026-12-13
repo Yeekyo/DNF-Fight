@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"dark","reaction":"down","push_aside":100,"lift_up":350,"direction":"horizon","hit_info":"blow","no_blood":[200,1.0],"hit_wav":"FLAPPER_HIT","curse":[0,0,0,0,0,0,0],"bounce":1,"src":"character/mage/attackinfo/transformflapper.atk"}

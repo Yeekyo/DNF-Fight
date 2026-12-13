@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/rapidmoveslashready1.ani","loop":0,"frames":[{"delay":80,"pos":[-232,-333],"dmg":[[-21,-5,0,45,10,79]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",194]},{"delay":80,"pos":[-232,-333],"dmg":[[-6,-5,0,45,10,93]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",195]}],"total_ms":160}

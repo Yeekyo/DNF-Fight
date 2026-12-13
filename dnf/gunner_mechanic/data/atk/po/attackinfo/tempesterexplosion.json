@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"fire","reaction":"damage","push_aside":250,"lift_up":250,"hit_wav":"FIRE_EXPLOSION_CREATE","hit_info":"blow","no_blood":[100,2.0],"pvp":{"reaction":"down","hit_info":"blow","no_blood":[100,1.0]},"src":"passiveobject/character/gunner/attackinfo/tempesterexplosion.atk"}

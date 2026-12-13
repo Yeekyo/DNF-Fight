@@ -1,0 +1,178 @@
+{
+ "id": "common/mob/tower_bantuelite",
+ "name": "班图精锐卫士",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/bantu/beanimation/stay"
+  ],
+  "move": [
+   "animation/bantu/beanimation/move"
+  ],
+  "sit": [
+   "animation/bantu/beanimation/sit"
+  ],
+  "damage_1": [
+   "animation/bantu/beanimation/damage"
+  ],
+  "damage_2": [
+   "animation/bantu/beanimation/damage"
+  ],
+  "down": [
+   "animation/bantu/beanimation/down"
+  ],
+  "overturn": [
+   "animation/bantu/beanimation/overturn"
+  ],
+  "attack": [
+   "animation/bantu/beanimation/attack",
+   "animation/bantu/beanimation/choking",
+   "animation/bantu/beanimation/throwdown",
+   "animation/bantu/beanimation/specialattack"
+  ]
+ },
+ "attack_info": [
+  "animation/bantu/attackinfo/attack",
+  "animation/bantu/attackinfo/choking",
+  "animation/bantu/attackinfo/throwgrab",
+  "animation/bantu/attackinfo/specialattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/bantu/tower_bantuelite.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 160,
+   "EQUIPMENT_PHYSICAL_ATTACK": 100,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 130,
+   "EQUIPMENT_MAGICAL_ATTACK": 100,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[human]",
+   "[melee combat]",
+   "[close-manace]"
+  ],
+  "level": [
+   40,
+   45
+  ],
+  "move_speed": [
+   750,
+   750
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   800,
+   800
+  ],
+  "weight": [
+   60000,
+   60000
+  ],
+  "sight": 500,
+  "targeting_nearest": 1,
+  "warlike": 90,
+  "attack_delay": 1200,
+  "attack_kind": [
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    70,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ],
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    15,
+    0,
+    15,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    55,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1,
+    55,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   23,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   143
+  ],
+  "attack_info": [
+   "animation/bantu/attackinfo/attack",
+   "animation/bantu/attackinfo/choking",
+   "animation/bantu/attackinfo/throwgrab",
+   "animation/bantu/attackinfo/specialattack"
+  ],
+  "etc_attack_info": [
+   "animation/bantu/attackinfo/throwdown"
+  ],
+  "int_data": [
+   5,
+   2000,
+   500,
+   40,
+   20
+  ],
+  "name": "班图精锐卫士",
+  "id": 50503
+ }
+}

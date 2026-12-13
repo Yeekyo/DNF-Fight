@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/damage1.ani","loop":0,"frames":[{"delay":10000,"pos":[-232,-333],"dmg":[[-28,-5,0,30,10,93],[2,-3,1,20,8,65]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",96]}],"total_ms":10000}

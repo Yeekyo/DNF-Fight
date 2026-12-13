@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/pandemonium/3_magic-circle_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":80},{"pos":[-125,-177],"delay":9999,"img":[0,0],"rate":[-1.0,1.0],"fx":2},{"pos":[-148,-199],"delay":1999,"img":[0,2],"rate":[-0.8999999761581421,1.0],"rgba":[255,255,255,50],"fx":2}]}

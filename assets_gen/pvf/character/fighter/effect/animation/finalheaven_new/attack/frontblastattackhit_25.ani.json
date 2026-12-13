@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/chaindestruction/00_dash_floor"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-274,-422],"delay":360,"img":[0,1],"rate":[2.0,2.0],"fx":2,"interp":1},{"pos":[-276,-422],"delay":90,"img":[0,1],"dt":0,"rate":[2.4000000953674316,2.4000000953674316],"rgba":[197,0,0,0],"fx":2},{"pos":[97,306],"delay":120,"rate":[2.0,2.0],"fx":2}]}

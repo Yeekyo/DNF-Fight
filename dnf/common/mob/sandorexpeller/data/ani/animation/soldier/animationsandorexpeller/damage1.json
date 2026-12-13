@@ -1,0 +1,1 @@
+{"src":"monster/soldier/animationsandorexpeller/damage1.ani","loop":0,"frames":[{"delay":200,"pos":[-256,-303],"dmg":[[-42,-10,2,53,20,102]],"img":["monster/soldier/sandorexpellerchest",17]},{"delay":200,"pos":[-256,-303],"dmg":[[-42,-10,2,53,20,102]],"img":["monster/soldier/sandorexpellerchest",18]}],"total_ms":400}

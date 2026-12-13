@@ -1,0 +1,1 @@
+{"damage_bonus":0,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"fire","reaction":"damage","push_aside":200,"lift_up":200,"hit_wav":"SUPPER_01","direction":"horizon","hit_info":"blow","no_blood":[30,0.7],"src":"monster/spirit/attackinfo/fire1attack1.atk"}

@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/flamethrowerboost/fire_glow"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-100,-93],"delay":60,"img":[0,0],"rate":[1.7999999523162842,1.399999976158142],"fx":2},{"pos":[-100,-93],"delay":60,"img":[0,0],"rate":[1.7999999523162842,1.399999976158142],"rgba":[255,255,255,175],"fx":2}]}

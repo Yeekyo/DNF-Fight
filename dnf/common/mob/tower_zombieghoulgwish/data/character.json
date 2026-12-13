@@ -1,0 +1,148 @@
+{
+ "id": "common/mob/tower_zombieghoulgwish",
+ "name": "盗尸者骨狱息",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/zombie/zganimation/stay"
+  ],
+  "move": [
+   "animation/zombie/zganimation/move"
+  ],
+  "sit": [
+   "animation/zombie/zganimation/sit"
+  ],
+  "damage_1": [
+   "animation/zombie/zganimation/damage1"
+  ],
+  "damage_2": [
+   "animation/zombie/zganimation/damage2"
+  ],
+  "down": [
+   "animation/zombie/zganimation/down"
+  ],
+  "overturn": [
+   "animation/zombie/zganimation/overturn"
+  ],
+  "attack": [
+   "animation/zombie/zganimation/attack",
+   "animation/zombie/zganimation/trybite"
+  ],
+  "etc": [
+   "animation/zombie/zganimation/bite",
+   "animation/zombie/zganimation/releasebite"
+  ]
+ },
+ "attack_info": [
+  "animation/zombie/zgattackinfo/attack",
+  "animation/zombie/zgattackinfo/trybite"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/zombie/tower_zombieghoulgwish.mob",
+  "width": [
+   40,
+   10
+  ],
+  "ability": {
+   "HP MAX": 200,
+   "EQUIPMENT_PHYSICAL_ATTACK": 110,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 110,
+   "EQUIPMENT_MAGICAL_ATTACK": 110,
+   "EQUIPMENT_MAGICAL_DEFENSE": 110
+  },
+  "category": [
+   "[undead]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   20,
+   20
+  ],
+  "move_speed": [
+   600,
+   600
+  ],
+  "attack_speed": [
+   600,
+   600
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   60000,
+   60000
+  ],
+  "sight": 500,
+  "targeting_nearest": 1,
+  "warlike": 100,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    10.0,
+    1,
+    50,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    60.0,
+    0.0,
+    0.0,
+    1,
+    30,
+    0,
+    0,
+    0,
+    10,
+    0,
+    10,
+    0
+   ]
+  ],
+  "die_effect": [
+   0,
+   7,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   29
+  ],
+  "attack_info": [
+   "animation/zombie/zgattackinfo/attack",
+   "animation/zombie/zgattackinfo/trybite"
+  ],
+  "etc_attack_info": [
+   "animation/zombie/zgattackinfo/bite"
+  ],
+  "int_data": [
+   2,
+   8,
+   100,
+   500,
+   10000
+  ],
+  "name": "盗尸者骨狱息",
+  "id": 55011
+ }
+}

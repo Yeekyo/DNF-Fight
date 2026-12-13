@@ -1,0 +1,4 @@
+# 原版资源里的图片 / 音频走 Git LFS（JSON 体积小，直接进仓库）
+assets_gen/**/*.webp filter=lfs diff=lfs merge=lfs -text
+assets_gen/**/*.ogg filter=lfs diff=lfs merge=lfs -text
+assets_gen/**/*.png filter=lfs diff=lfs merge=lfs -text

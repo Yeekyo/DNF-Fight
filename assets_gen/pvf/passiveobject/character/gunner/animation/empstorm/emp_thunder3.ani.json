@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/thunderbolttalisman/thunder_c"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-279,-7],"delay":80,"img":[0,0],"rate":[0.75,0.75],"fx":2,"interp":1},{"pos":[-279,-7],"delay":80,"img":[0,1],"rate":[0.75,0.75],"fx":2,"interp":1},{"pos":[-279,-7],"delay":80,"img":[0,2],"rate":[0.75,0.75],"fx":2,"interp":1}]}

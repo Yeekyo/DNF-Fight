@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/priest/animation/apocalypse/lightball6.ani","loop":1,"frames":[{"delay":4000,"pos":[-198,-190],"fx":2,"img":["character/priest/effect/apocalypse/light-etc-d",4]},{"delay":0,"pos":[-198,-190],"rot":-6.280044078826904,"fx":2,"img":["character/priest/effect/apocalypse/light-etc-d",4]}],"total_ms":4000}

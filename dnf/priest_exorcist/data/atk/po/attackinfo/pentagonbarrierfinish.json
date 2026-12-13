@@ -1,0 +1,1 @@
+{"damage_bonus":30000,"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":0,"lift_up":450,"hit_wav":"R_SHOCKWAVE_HIT","hit_info":"etc","no_blood":[50,20.0],"src":"passiveobject/character/priest/attackinfo/pentagonbarrierfinish.atk"}

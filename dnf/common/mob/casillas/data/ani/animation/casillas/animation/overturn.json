@@ -1,0 +1,1 @@
+{"src":"monster/casillas/animation/overturn.ani","loop":1,"frames":[{"delay":100,"pos":[-221,-143],"dmg":[[-28,-7,0,58,14,152]],"rot":3.1415929794311523,"img":["monster/casillas/body/casillas",0]}],"total_ms":100}

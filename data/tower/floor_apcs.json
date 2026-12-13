@@ -1,0 +1,31 @@
+{
+ "_说明": "死亡之塔每层的固定 APC（aicharacter.lst 编号，顺序对应地图 [ai character] 的位）。本客户端 [ai character] 被私服整体替换成 5416（后期气功 APC），原版每层是谁只能推断。evidence：A = 塔台词 <apc::编号> 直接点名；B = 剧情立绘 + APC 名字 / 人数吻合；C = 按楼层难度与 APC 原等级推断（只用带 [death tower item] 的塔专属 APC 或随机池 APC），可凭记忆改。混合层（5/9/10/12/14/15/18/20/22/25/37）的 APC 在二期怪物系统完成后与怪物一起出场。",
+ "floors": {
+  "2": {"apcs": [606], "evidence": "C", "note": "15岁的库兰 Lv17（鬼剑士未转职）"},
+  "3": {"apcs": [5600], "evidence": "C", "note": "迪斯可达人伊瓦 Lv25（街霸）"},
+  "4": {"apcs": [604], "evidence": "C", "note": "一点春虎延爵 Lv25（剑魂；随机池 APC）"},
+  "5": {"apcs": [10402], "evidence": "B", "note": "奥斯巴·格林尼达 Lv25（弹药专家）；剧情图 Throwman + 投掷哥布林"},
+  "9": {"apcs": [501], "evidence": "C", "note": "苍白的阴影狄尔 Lv30（剑魂；随机池 APC）"},
+  "10": {"apcs": [605], "evidence": "A", "note": "骨剑士杰诺 Lv25（鬼泣）；台词 <apc::605>，剧情图 Bone"},
+  "12": {"apcs": [500], "evidence": "C", "note": "暗杀者影丸 Lv40（鬼泣）；剧情图 HunterHunter"},
+  "14": {"apcs": [15204], "evidence": "B", "note": "斯米拉的孩子 Lv40（召唤师：原版 grow 写 1，按技能判定）；剧情图 Smila + 四精灵"},
+  "15": {"apcs": [10201], "evidence": "B", "note": "毒蛇炮狂人洛伊斯 Lv35（机械师）；剧情图 Viper"},
+  "18": {"apcs": [601], "evidence": "B", "note": "冻死的剑士歌拉斯 Lv40（阿修罗）；剧情图 ColdDeath"},
+  "20": {"apcs": [20600], "evidence": "A", "note": "暴风雪雀瑟 Lv35（驱魔师）；台词 <apc::20600>，剧情图 VeryCold"},
+  "22": {"apcs": [602], "evidence": "B", "note": "普俐坦·领主迪恩 Lv40（狂战士）；剧情图 Deim"},
+  "25": {"apcs": [10301], "evidence": "C", "note": "猥琐的萨摩拉纳 Lv45（枪炮师；随机池 APC）；剧情图 DogWoman + 猎犬 ×20"},
+  "28": {"apcs": [15201, 15202, 15203], "evidence": "B", "note": "灼烧 / 爆破 / 烈炎之手 Lv20/30/48（元素师）；剧情图 HotSisters"},
+  "30": {"apcs": [20500, 10504], "evidence": "A", "note": "喋喋不休宇郭 Lv50（圣骑士）+ 爆头狂人巴迪斯坦 Lv50（漫游枪手）；台词点名，剧情图 FriendShip"},
+  "34": {"apcs": [15206, 15207, 15801, 15901], "evidence": "B", "note": "冰 / 火 / 光 / 暗之塔拉库达团员 Lv30（元素师）；剧情图 TrialOfAll"},
+  "36": {"apcs": [5303, 5304], "evidence": "B", "note": "安斯·妮奥凯（柔道家）+ 罗斯·妮奥凯（街霸）Lv40；剧情图 NiukeSisters"},
+  "37": {"apcs": [15205], "evidence": "B", "note": "爱上袄索的女孩 Lv40（召唤师：原版 grow 写 1，按技能判定）；剧情图 Auxo + 魔界之花袄索"},
+  "38": {"apcs": [5003], "evidence": "B", "note": "基础流路基亚 Lv45（柔道家）；剧情图 Basic"},
+  "39": {"apcs": [15502], "evidence": "C", "note": "死亡之纳特亚 Lv50（战斗法师）；剧情图 BlackDeath"},
+  "40": {"apcs": [10202], "evidence": "A", "note": "凤凰 Lv50（漫游枪手）；台词 <apc::10202>，剧情图 Phoenix"},
+  "41": {"apcs": [613], "evidence": "C", "note": "疾病系 - 洛兹贝伦 Lv52（阿修罗）"},
+  "42": {"apcs": [5305], "evidence": "C", "note": "天罗的索雅娜 Lv50（气功师；随机池 APC）"},
+  "43": {"apcs": [5306], "evidence": "C", "note": "阿卡兹：雾影琳迩 Lv50（柔道家；随机池 APC）"},
+  "44": {"apcs": [20601], "evidence": "C", "note": "飓风博尔赫 Lv45（蓝拳圣使；随机池 APC）"},
+  "45": {"apcs": [612], "evidence": "C", "note": "青面修罗·洛兹贝伦 Lv52（阿修罗）"}
+ }
+}

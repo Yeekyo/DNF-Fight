@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":400,"lift_up":200,"direction":"horizon","hit_wav":"R_PUNCH12_HIT","hit_info":"blow","no_blood":[20,3.0],"knock_back":[3,300],"hit_direction":"front","src":"character/priest/attackinfo/spincutter.atk"}

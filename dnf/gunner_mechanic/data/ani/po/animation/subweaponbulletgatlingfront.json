@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/subweaponbulletgatlingfront.ani","loop":0,"frames":[{"delay":100,"pos":[-7,-5],"atk":[[0,-15,-15,50,30,30]],"rate":[1.5,1.5],"img":["character/gunner/effect/bullet/gatling",0]}],"total_ms":100}

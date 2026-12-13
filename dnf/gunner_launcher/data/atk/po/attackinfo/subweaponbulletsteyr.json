@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"element":"none","reaction":"damage","direction":"horizon","hit_info":"etc","blood":[70,1.0],"knock_back":1,"hit_wav":"R_DIFFUSION_GUNA_HIT","src":"passiveobject/character/gunner/attackinfo/subweaponbulletsteyr.atk"}

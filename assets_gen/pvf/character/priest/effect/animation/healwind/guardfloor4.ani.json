@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/judgement/mahoujin"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-200,-200],"delay":400,"rate":[1.0,0.30000001192092896],"fx":2},{"pos":[-200,-200],"delay":240,"img":[0,3],"rate":[1.0,0.30000001192092896],"fx":2,"interp":1},{"pos":[-200,-200],"delay":0,"img":[0,3],"rate":[1.0,0.30000001192092896],"rgba":[255,255,255,0],"fx":2}]}

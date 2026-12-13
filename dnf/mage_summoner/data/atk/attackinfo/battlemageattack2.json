@@ -1,0 +1,1 @@
+{"damage_bonus":10,"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":100,"direction":"horizon","hit_info":"blow","no_blood":[50,2.5],"hit_wav":"SUPLEX_CRASH","pvp":{"damage_bonus":-10,"hit_info":"blow","no_blood":[50,1.5]},"src":"character/mage/attackinfo/battlemageattack2.atk"}

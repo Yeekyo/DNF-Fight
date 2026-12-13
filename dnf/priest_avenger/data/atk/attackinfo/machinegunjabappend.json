@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"down","push_aside":100,"lift_up":400,"direction":"lift_up","hit_wav":"DUPPER_HIT","hit_info":"blow","no_blood":[20,1.5],"src":"character/priest/attackinfo/machinegunjabappend.atk"}

@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/waveeye/(tn)eye"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-104,-67],"delay":100,"img":[0,0],"rate":[0.8999999761581421,0.800000011920929],"rgba":[255,255,255,0],"fx":2,"interp":1},{"pos":[-104,-67],"delay":50,"img":[0,0],"rate":[1.0499999523162842,1.149999976158142],"fx":2,"interp":1},{"pos":[-104,-67],"delay":0,"img":[0,0],"fx":2}]}

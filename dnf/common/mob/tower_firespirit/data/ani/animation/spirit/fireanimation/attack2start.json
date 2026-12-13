@@ -1,0 +1,1 @@
+{"src":"monster/spirit/fireanimation/attack2start.ani","loop":0,"frames":[{"delay":100,"pos":[-195,-200],"dmg":[[-28,-6,-6,38,12,45]],"img":["monster/spirit/ador",23]},{"delay":100,"pos":[-195,-200],"dmg":[[-19,-6,-7,39,12,38]],"img":["monster/spirit/ador",24]}],"total_ms":200}

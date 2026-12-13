@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","hit_wav":"DSTRAIGHT_HIT","direction":"lift_up","hit_info":"blow","no_blood":[-1,-1],"src":"character/fighter/attackinfo/risingupperfinish.atk"}

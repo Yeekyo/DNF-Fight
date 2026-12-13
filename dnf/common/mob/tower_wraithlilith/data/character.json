@@ -1,0 +1,232 @@
+{
+ "id": "common/mob/tower_wraithlilith",
+ "name": "魔女莉斯",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/wraith/wraithlilithani/stay"
+  ],
+  "sit": [
+   "animation/wraith/wraithlilithani/sit"
+  ],
+  "move": [
+   "animation/wraith/wraithlilithani/move"
+  ],
+  "damage_1": [
+   "animation/wraith/wraithlilithani/damage1"
+  ],
+  "damage_2": [
+   "animation/wraith/wraithlilithani/damage2"
+  ],
+  "down": [
+   "animation/wraith/wraithlilithani/down"
+  ],
+  "overturn": [
+   "animation/wraith/wraithlilithani/overturn"
+  ],
+  "attack": [
+   "animation/wraith/wraithlilithani/attack",
+   "animation/wraith/wraithlilithani/trybite",
+   "animation/wraith/wraithlilithani/trybite",
+   "animation/wraith/wraithlilithani/attackcallbat",
+   "animation/wraith/wraithlilithani/attacksajahu",
+   "animation/wraith/wraithlilithani/fireflower"
+  ],
+  "etc": [
+   "animation/wraith/wraithlilithani/drainhp",
+   "animation/wraith/wraithlilithani/releasebite",
+   "animation/wraith/wraithlilithani/die",
+   "animation/wraith/wraithlilithani/ef_die",
+   "animation/wraith/wraithlilithani/drainmp",
+   "animation/wraith/wraithlilithani/ef_drain",
+   "animation/wraith/wraithlilithani/ef_roarstun1",
+   "animation/wraith/wraithlilithani/ef_roarstun2",
+   "animation/wraith/wraithlilithani/ef_glow"
+  ]
+ },
+ "attack_info": [
+  "animation/wraith/attackinfo/attack",
+  "animation/wraith/attackinfo/trybite",
+  "animation/wraith/attackinfo/trybite",
+  "animation/wraith/attackinfo/spectressattack",
+  "animation/wraith/attackinfo/spectressattack",
+  "animation/wraith/attackinfo/spectressattack"
+ ],
+ "base": {
+  "width": [
+   40,
+   10
+  ]
+ },
+ "mob": {
+  "src": "monster/wraith/tower_wraithlilith.mob",
+  "width": [
+   40,
+   10
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 300,
+   "EQUIPMENT_PHYSICAL_ATTACK": 120,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 120,
+   "EQUIPMENT_MAGICAL_ATTACK": 120,
+   "EQUIPMENT_MAGICAL_DEFENSE": 120
+  },
+  "category": [
+   "[undead]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "level": [
+   38,
+   45
+  ],
+  "move_speed": [
+   900,
+   900
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "cast_speed": [
+   700,
+   790
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   65000,
+   65000
+  ],
+  "sight": 450,
+  "targeting_nearest": 1,
+  "warlike": 90,
+  "attack_delay": 1500,
+  "attack_kind": [
+   [
+    80.0,
+    0.0,
+    0.0,
+    1,
+    120,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    60.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    50.0,
+    0.0,
+    0.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    50,
+    0,
+    50,
+    0
+   ],
+   [
+    35.0,
+    0.0,
+    0.0,
+    1,
+    400,
+    200,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ],
+   [
+    30.0,
+    0.0,
+    0.0,
+    1,
+    40,
+    0,
+    40,
+    0,
+    30,
+    0,
+    30,
+    0
+   ],
+   [
+    40.0,
+    0.0,
+    0.0,
+    1,
+    200,
+    0,
+    0,
+    0,
+    100,
+    0,
+    100,
+    0
+   ]
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   131
+  ],
+  "cooltime": [
+   0,
+   3000,
+   3000,
+   5000,
+   5000,
+   0
+  ],
+  "attack_info": [
+   "animation/wraith/attackinfo/attack",
+   "animation/wraith/attackinfo/trybite",
+   "animation/wraith/attackinfo/trybite",
+   "animation/wraith/attackinfo/spectressattack",
+   "animation/wraith/attackinfo/spectressattack",
+   "animation/wraith/attackinfo/spectressattack"
+  ],
+  "etc_attack_info": [
+   "animation/wraith/attackinfo/attack",
+   "animation/wraith/attackinfo/drainhp",
+   "animation/wraith/attackinfo/drainmp"
+  ],
+  "int_data": [
+   7000,
+   20,
+   2000,
+   500,
+   200,
+   10,
+   5000,
+   5000
+  ],
+  "name": "魔女莉斯",
+  "id": 50509
+ }
+}

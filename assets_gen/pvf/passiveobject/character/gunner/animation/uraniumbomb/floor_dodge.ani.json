@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/uraniumbomb/floor"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-228,-82],"delay":0,"fx":2},{"pos":[-228,-82],"delay":1100,"img":[0,1],"fx":2,"interp":1},{"pos":[-228,-82],"delay":0,"img":[0,1],"rgba":[255,255,255,0],"fx":2,"interp":1}]}

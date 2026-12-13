@@ -1,0 +1,610 @@
+{
+ "id": "gunner_spitfire",
+ "name": "弹药专家",
+ "job": "gunner",
+ "grow": 4,
+ "growtype_names": [
+  "枪手",
+  "漫游枪手",
+  "枪炮师",
+  "机械师",
+  "弹药专家",
+  "步兵"
+ ],
+ "chr": "character/gunner/gunner.chr",
+ "base": {
+  "width": [
+   40,
+   10
+  ],
+  "HP MAX": 20.0,
+  "MP MAX": 25.0,
+  "physical attack": 2.5,
+  "physical defense": 2.5,
+  "magical attack": 2.5,
+  "magical defense": 2.5,
+  "inventory limit": 40000.0,
+  "move speed": 820.0,
+  "attack speed": 950.0,
+  "cast speed": 800.0,
+  "hit recovery": 600.0,
+  "jump power": 490.0,
+  "weight": 60000.0,
+  "jump speed": 80,
+  "module damage rate": [
+   1.05,
+   1.0,
+   1.05,
+   1.05
+  ]
+ },
+ "fair_pvp_stats": {
+  "job": 2,
+  "grow": 4,
+  "HP MAX": 38677,
+  "MP MAX": 29800,
+  "physical attack": 3634,
+  "physical defense": 3326,
+  "magical attack": 3624,
+  "magical defense": 3366,
+  "dark resistance": 30,
+  "light resistance": 30,
+  "water resistance": 30,
+  "fire resistance": 30,
+  "inventory limit": 700000,
+  "MP regen speed": 2485,
+  "move speed": 8400,
+  "attack speed": 9500,
+  "cast speed": 8000,
+  "hit recovery": 7210,
+  "jump power": 4900,
+  "weight": 600000,
+  "jump speed": 800
+ },
+ "motions": {
+  "waiting": [
+   "animation/stay"
+  ],
+  "move": [
+   "animation/move"
+  ],
+  "sit": [
+   "animation/sit"
+  ],
+  "damage_1": [
+   "animation/damage1"
+  ],
+  "damage_2": [
+   "animation/damage2"
+  ],
+  "down": [
+   "animation/down"
+  ],
+  "overturn": [
+   "animation/overturn"
+  ],
+  "jump": [
+   "animation/jump"
+  ],
+  "jumpattack": [
+   "animation/jumpattack"
+  ],
+  "rest": [
+   "animation/rest"
+  ],
+  "throw_1-1": [
+   "animation/throw1"
+  ],
+  "throw_1-2": [
+   "animation/throw2"
+  ],
+  "throw_2-1": [
+   "animation/command1"
+  ],
+  "throw_2-2": [
+   "animation/command2"
+  ],
+  "throw_3-1": [
+   "animation/momentarythrow1"
+  ],
+  "throw_3-2": [
+   "animation/momentarythrow2"
+  ],
+  "throw_4-1": [
+   "animation/setrobot"
+  ],
+  "throw_4-2": [
+   "animation/setrobot"
+  ],
+  "dash": [
+   "animation/dash"
+  ],
+  "dashattack": [
+   "animation/dashattack"
+  ],
+  "getitem": [
+   "animation/getitem"
+  ],
+  "buff": [
+   "animation/buff"
+  ],
+  "simple_rest": [
+   "animation/simple_rest"
+  ],
+  "simple_move": [
+   "animation/simple_move"
+  ],
+  "back": [
+   "animation/attack2shootup"
+  ],
+  "attack": [
+   "animation/attack1",
+   "animation/attack2"
+  ],
+  "ghost": [
+   "animation/ghost",
+   "animation/ghost_dodge"
+  ]
+ },
+ "attack_info": {
+  "jumpattack": [
+   "attackinfo/jumpattack"
+  ],
+  "dashattack": [
+   "attackinfo/dashattack"
+  ],
+  "attack": [
+   "attackinfo/attack1",
+   "attackinfo/attack2"
+  ]
+ },
+ "etc_motion": [
+  "animation/attack1shootup",
+  "animation/attack1shootdown",
+  "animation/attack2shootup",
+  "animation/attack2shootdown",
+  "animation/reload",
+  "animation/jumpattackready",
+  "animation/jumpattackright",
+  "animation/jumpattackleft",
+  "animation/jumpattackend",
+  "animation/windmillroll",
+  "animation/windmillstand",
+  "animation/aerialknee",
+  "animation/trytread",
+  "animation/treadshoot",
+  "animation/fastknee",
+  "animation/randomshoot",
+  "animation/bulletguard",
+  "animation/subweaponfrontonce1",
+  "animation/subweaponfrontonce2",
+  "animation/subweaponfrontrapid1",
+  "animation/subweaponfrontrapid2",
+  "animation/subweaponuponce1",
+  "animation/subweaponuponce2",
+  "animation/subweaponuprapid1",
+  "animation/subweaponuprapid2",
+  "animation/walkshootreadystay",
+  "animation/walkshootreadyfront",
+  "animation/walkshootreadyback",
+  "animation/walkshootleftstay",
+  "animation/walkshootleftfront",
+  "animation/walkshootleftback",
+  "animation/walkshootrightstay",
+  "animation/walkshootrightfront",
+  "animation/walkshootrightback",
+  "animation/setrobot",
+  "animation/crossshoot",
+  "animation/reloadinhand",
+  "animation/extruderready",
+  "animation/extrudercharge",
+  "animation/extrudershoot",
+  "animation/multiheadshotready",
+  "animation/multiheadshotshoot1",
+  "animation/multiheadshotshoot2",
+  "animation/multiheadshotshoot3",
+  "animation/multiheadshotshoot4",
+  "animation/multiheadshotfinish",
+  "animation/airraid",
+  "animation/c4remoteready",
+  "animation/c4remotethrow",
+  "animation/countershootready",
+  "animation/countershootshoot",
+  "animation/doublegunhawkthrow",
+  "animation/doublegunhawkcatch",
+  "animation/desperadoready1",
+  "animation/desperadoready2",
+  "animation/desperadoready3",
+  "animation/desperadoaerial",
+  "animation/desperadofinish",
+  "animation/desperadoland",
+  "animation/gaebolgpunch",
+  "animation/blackrose",
+  "animation/airraidex",
+  "animation/airraidexwindmill",
+  "animation/c4remoteexthrow",
+  "animation/multiheadshotextract",
+  "animation/multiheadshotexkick",
+  "animation/randomshootwait",
+  "animation/chargebustercharge",
+  "animation/chargebustershoot",
+  "animation/chargebustershootdown"
+ ],
+ "etc_attack_info": [
+  "attackinfo/windmill",
+  "attackinfo/aerialknee",
+  "attackinfo/trytread",
+  "attackinfo/fastknee",
+  "attackinfo/hitonsubweapon",
+  "attackinfo/airraid",
+  "attackinfo/c4remote",
+  "attackinfo/countershoot",
+  "attackinfo/desperadocrash",
+  "attackinfo/airraidex",
+  "attackinfo/airraidexwindmill",
+  "attackinfo/multiheadshotextract",
+  "attackinfo/multiheadshotexkick"
+ ],
+ "skills": [
+  {
+   "id": 1,
+   "key": "flamebullet",
+   "level": 20,
+   "name": "爆炎弹"
+  },
+  {
+   "id": 2,
+   "key": "freezebullet",
+   "level": 25,
+   "name": "冰冻弹"
+  },
+  {
+   "id": 3,
+   "key": "windmill",
+   "level": 25,
+   "name": "回旋踢"
+  },
+  {
+   "id": 4,
+   "key": "aerialknee",
+   "level": 10,
+   "name": "膝撞"
+  },
+  {
+   "id": 6,
+   "key": "punisher",
+   "level": 10,
+   "name": "踏射"
+  },
+  {
+   "id": 7,
+   "key": "fastknee",
+   "level": 25,
+   "name": "瞬踢"
+  },
+  {
+   "id": 8,
+   "key": "risingwindmill",
+   "level": 1,
+   "name": "起身回旋踢"
+  },
+  {
+   "id": 12,
+   "key": "gatling",
+   "level": 15,
+   "name": "M-137格林机枪"
+  },
+  {
+   "id": 13,
+   "key": "flamethrower",
+   "level": 25,
+   "name": "M-3喷火器"
+  },
+  {
+   "id": 14,
+   "key": "aerialgatling",
+   "level": 10,
+   "name": "BBQ"
+  },
+  {
+   "id": 27,
+   "key": "robotrx78",
+   "level": 15,
+   "name": "RX-78追击者"
+  },
+  {
+   "id": 30,
+   "key": "silverbullet",
+   "level": 15,
+   "name": "银弹"
+  },
+  {
+   "id": 31,
+   "key": "bulletreinforce",
+   "level": 4,
+   "name": "弹药改良"
+  },
+  {
+   "id": 33,
+   "key": "stayonjumpshoot",
+   "level": 10,
+   "name": "空中射击"
+  },
+  {
+   "id": 37,
+   "key": "highanglesliding",
+   "level": 10,
+   "name": "浮空铲"
+  },
+  {
+   "id": 47,
+   "key": "liftshot",
+   "level": 20,
+   "name": "浮空弹"
+  },
+  {
+   "id": 48,
+   "key": "crossshoot",
+   "level": 15,
+   "name": "交叉射击"
+  },
+  {
+   "id": 53,
+   "key": "napalmbomb",
+   "level": 15,
+   "name": "地狱烈炎"
+  },
+  {
+   "id": 56,
+   "key": "grenadenone",
+   "level": 25,
+   "name": "G-14 手雷"
+  },
+  {
+   "id": 57,
+   "key": "grenadelight",
+   "level": 27,
+   "name": "G35L 感电手雷"
+  },
+  {
+   "id": 58,
+   "key": "grenadewater",
+   "level": 22,
+   "name": "G-18C 冰冻手雷"
+  },
+  {
+   "id": 61,
+   "key": "armormasteryleathersp",
+   "level": 1,
+   "name": "弹药师：皮甲专精"
+  },
+  {
+   "id": 69,
+   "key": "advancedbullet",
+   "level": 1,
+   "name": "弹药主宰"
+  },
+  {
+   "id": 70,
+   "key": "blackrose",
+   "level": 1,
+   "name": "黑玫瑰特种战队"
+  },
+  {
+   "id": 76,
+   "key": "flashmine",
+   "level": 30,
+   "name": "闪击地雷"
+  },
+  {
+   "id": 82,
+   "key": "chargingsupply",
+   "level": 1,
+   "name": "弹药支援"
+  },
+  {
+   "id": 169,
+   "key": "backstep",
+   "level": 1,
+   "name": "后跳"
+  },
+  {
+   "id": 174,
+   "key": "basicattackup",
+   "level": 80,
+   "name": "基础精通"
+  },
+  {
+   "id": 175,
+   "key": "jumppowerup",
+   "level": 6,
+   "name": "跃翔"
+  },
+  {
+   "id": 190,
+   "key": "quickstanding",
+   "level": 1,
+   "name": "受身蹲伏"
+  },
+  {
+   "id": 195,
+   "key": "basichpmaxup",
+   "level": 14,
+   "name": "生命之源"
+  }
+ ],
+ "static_skills": [
+  195,
+  14
+ ],
+ "appearance": [
+  {
+   "img": "character/gunner/equipment/weapon/rev/rev0000b",
+   "z": 650,
+   "part": "weapon"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/coat/gn_coat0000b",
+   "z": 900,
+   "part": "coat"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/skin/gn_body0000",
+   "z": 1000,
+   "part": "skin"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/shoes/gn_shoes0000b",
+   "z": 1200,
+   "part": "shoes"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/pants/gn_pants0000b",
+   "z": 1300,
+   "part": "pants"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/shoes/gn_shoes0000a",
+   "z": 1400,
+   "part": "shoes"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/pants/gn_pants0000a",
+   "z": 1500,
+   "part": "pants"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/coat/gn_coat0000a",
+   "z": 1800,
+   "part": "coat"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/hair/gn_hair0000a",
+   "z": 2000,
+   "part": "hair"
+  },
+  {
+   "img": "character/gunner/equipment/avatar/coat/gn_coat0000c",
+   "z": 2300,
+   "part": "coat"
+  },
+  {
+   "img": "character/gunner/equipment/weapon/rev/rev0000c",
+   "z": 2790,
+   "part": "weapon"
+  }
+ ],
+ "weapons": {
+  "rev": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 50.0,
+    "push": 0.7,
+    "unknown": [
+     0.0,
+     -0.1
+    ]
+   },
+   "skill": [
+    1.0,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "auto": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 50.0,
+    "push": 0.61,
+    "unknown": [
+     -0.25,
+     0.1
+    ]
+   },
+   "skill": [
+    0.7,
+    0.9,
+    1.1,
+    1.0
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "musket": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 50.0,
+    "push": 0.8,
+    "unknown": [
+     0.15,
+     0.0
+    ]
+   },
+   "skill": [
+    1.1,
+    1.05,
+    0.95,
+    1.0
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "hcannon": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 50.0,
+    "push": 0.85,
+    "unknown": [
+     0.25,
+     -0.25
+    ]
+   },
+   "skill": [
+    1.25,
+    1.1,
+    0.75,
+    1.0
+   ],
+   "speed": [
+    0,
+    0
+   ]
+  },
+  "bowgun": {
+   "hit": {
+    "type": "blow",
+    "blood": false,
+    "hitstop_ms": 50.0,
+    "push": 0.61,
+    "unknown": [
+     -0.1,
+     0.0
+    ]
+   },
+   "skill": [
+    0.9,
+    0.9,
+    1.0,
+    1.0
+   ],
+   "speed": [
+    20,
+    0
+   ]
+  }
+ },
+ "default_weapon": "rev"
+}

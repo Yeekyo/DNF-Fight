@@ -1,0 +1,1 @@
+{"images":["interface/emoticon/emoballoon"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-18,-22],"delay":200,"img":[0,0],"rate":[0.20000000298023224,0.20000000298023224],"interp":1},{"pos":[-3,-35],"delay":50,"img":[0,0],"interp":1},{"pos":[-3,-35],"delay":30,"img":[0,0],"rate":[1.0499999523162842,1.0499999523162842],"interp":1},{"pos":[-3,-35],"delay":10000,"img":[0,0]}]}

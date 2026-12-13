@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/creatoricerock/icerock_dodge"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-78,-79],"delay":450,"img":[0,3],"atk":[[-62,-10,-62,125,20,125]],"fx":2,"interp":1},{"pos":[-78,-79],"delay":80,"img":[0,3],"rot":-6.283184051513672,"fx":2,"interp":1}]}

@@ -1,0 +1,43 @@
+{
+ "_说明": "原版物件 [etc motion] 中与主动画成对、同时叠加的发光层 / 附加层（DnfPassiveObject._apply_overlay 读取）。键：物件名（obj 文件名）→ {主动画（po/animation/ 之后）: [叠加动画, 或 {m, back, ground}]}。判定依据：同位置、帧数 / 时长相同或相近、叠加混合（fx 2）或 normal/dodge、前层/后层成对命名。2026-12-13 逐个核对 51 个疑似物件（见开发文档“物件成对叠加层”）；标 估 的为按命名与数据推断。",
+ "blackrosebulletrifle": {"blackrosebulletrifle1": ["blackrosebulletrifle2"]},
+ "exsviperbullet": {"exsviperbulletnormal": ["exsviperbulletdodge"]},
+ "flashmine": {"flashmine/waitbody": ["flashmine/waiteffect1", "flashmine/waiteffect2", "flashmine/waitlight1"]},
+ "chaserdark": {
+  "chaserdarkappear1": ["chaserdarkappear2"], "chaserdarkstay1": ["chaserdarkstay2"],
+  "chaserdarkdisappear1": ["chaserdarkdisappear2"], "chaserdarkattack1": ["chaserdarkattack2"]
+ },
+ "chaserbellatrix": {
+  "chaserbellatrixappear1": ["chaserbellatrixappear2"], "chaserbellatrixstay1": ["chaserbellatrixstay2"],
+  "chaserbellatrixdisappear1": ["chaserbellatrixdisappear2"], "chaserbellatrixattack1": ["chaserbellatrixattack2"]
+ },
+ "_launchjol_存疑": "launchjolfire* 叠上后火球几乎完全盖住南瓜本体，更像“火焰杰克”变体（魔道学者融合工艺的杰克追击者就用它做主动画）而不是发光层，不叠加",
+ "provocationdollcreater": {
+  "provocationdollpumpkinfailed1": ["provocationdollpumpkinfailed2"],
+  "provocationdollpumpkinsuccess1": ["provocationdollpumpkinsuccess2"],
+  "provocationdollpumpkingreat1": ["provocationdollpumpkingreat2"]
+ },
+ "_halloweenbuster_存疑": "halloweenbuster2 叠上后整团白光盖住南瓜本体，更像爆炸或另一阶段而不是发光层；halloweenbuster3 单帧用途不明。都不叠加",
+ "_baekho_估": "白虎每阶段 1 脸 / 2 脸发光 / 3 身体 / 4 光环同时叠加（位置、帧数、时长一致）；出现时的地面法阵 floor1~3（11 秒）贴地（估：出现时开始）",
+ "baekho": {
+  "baekhoappear1": ["baekhoappear2", "baekhoappear3", "baekhoappear4",
+   {"m": "baekhofloor1", "ground": true}, {"m": "baekhofloor2", "ground": true}, {"m": "baekhofloor3", "ground": true}],
+  "baekhoaura1": ["baekhoaura2", "baekhoaura3", "baekhoaura4"]
+ },
+ "_baekhothunder_估": "雷球 thunder2（ball-dodge，单帧 120ms）在出现时闪一下（估）",
+ "baekhothunder": {"baekhothunder1": ["baekhothunder2"]},
+ "enteringnirvana": {
+  "enteringnirvana/talisman1": ["enteringnirvana/talisman2"],
+  "enteringnirvana/exp1": ["enteringnirvana/exp2", "enteringnirvana/exp3"]
+ },
+ "_thunderbolttalisman_估": "符咒 1 / 2 成对；贴地法阵 floor1~4 同位置、都是叠加混合、时长同量级，判断为法阵的多层（估）",
+ "thunderbolttalisman": {
+  "thunderbolttalisman1": ["thunderbolttalisman2"],
+  "thunderbolttalismanfloor1": ["thunderbolttalismanfloor2", "thunderbolttalismanfloor3", "thunderbolttalismanfloor4"]
+ },
+ "_ballacre_估": "出现时前层 normal/dodge 与后层 dodge 同时叠加（后层 normal 原脚本在消失时播）；常驻 stay_dodge 与 stay_normal 帧数 / 时长相同，为光环层（估）",
+ "ballacre": {
+  "ballacre/appear_normal": ["ballacre/appear_front_normal", "ballacre/appear_front_dodge", {"m": "ballacre/appear_back_dodge", "back": true}],
+  "ballacre/stay_normal": ["ballacre/stay_dodge"]
+ }
+}

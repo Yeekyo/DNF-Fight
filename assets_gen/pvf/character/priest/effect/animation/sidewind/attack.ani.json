@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/sidewind/02"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-167,-111],"delay":70,"fx":2},{"pos":[-167,-111],"delay":70,"img":[0,0],"sound":"SWIND_01","fx":2},{"pos":[-167,-111],"delay":70,"img":[0,1],"fx":2},{"pos":[-167,-111],"delay":70,"img":[0,2],"fx":2}]}

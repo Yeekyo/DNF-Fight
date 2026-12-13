@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/elementalshower/ice-a-dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-122,-263],"delay":10000,"img":[0,0],"atk":[[-27,-13,-1,55,26,221]],"fx":2},{"pos":[-122,-263],"delay":90,"img":[0,1],"atk":[[-26,-13,0,56,26,133]],"fx":2},{"pos":[-122,-263],"delay":1000,"img":[0,2],"fx":2},{"pos":[-122,-263],"delay":90,"img":[0,2],"flag":1,"fx":2}]}

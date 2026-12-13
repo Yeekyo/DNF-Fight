@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/tigerstrike/tigerstrike_01"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-265,-420],"delay":360,"img":[0,0],"dt":0,"rate":[2.0,2.0],"rgba":[197,0,0,255],"interp":1},{"pos":[-265,-419],"delay":360,"img":[0,0],"dt":0,"rate":[2.0,2.0],"rgba":[197,0,0,0]},{"pos":[102,548],"delay":120,"rate":[2.0,2.0],"rgba":[197,0,0,0],"fx":2}]}

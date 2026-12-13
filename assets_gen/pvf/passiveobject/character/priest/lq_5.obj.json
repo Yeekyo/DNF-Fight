@@ -1,0 +1,1 @@
+{"sections":[["[name]",["Wrath of God Explosion"]],["[layer]",["[normal]"]],["[pass type]",["[pass all]"]],["[piercing power]",[1000]],["[basic motion]",["Effect/Animation/Wrathofgod/wogatka_atk_a.ani"]],["[attack info]",["AttackInfo/WrathOfGodExplosion.atk"]],["[object destroy condition]",["[destroy condition]","[on end of animation]"]],["[/object destroy condition]",[]]]}

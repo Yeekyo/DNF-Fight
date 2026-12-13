@@ -1,0 +1,1 @@
+{"src":"monster/gunner/robot/ez8_ani/stay1.ani","loop":1,"frames":[{"delay":300,"pos":[-45,-61],"dmg":[[-18,-15,-3,41,29,43]],"img":["monster/gunner/ez8/ez8_stay02",0]},{"delay":300,"pos":[-45,-61],"dmg":[[-18,-15,-3,41,29,43]],"img":["monster/gunner/ez8/ez8_stay02",1]}],"total_ms":600}

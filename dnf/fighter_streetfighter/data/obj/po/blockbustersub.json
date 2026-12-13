@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/blockbustersub.obj","raw":{},"name":"砖袭的砖片","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/blockbustersub"]},"attack_info":["po/attackinfo/blockbustersub"]}

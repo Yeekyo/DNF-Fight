@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/finalheaven/bgeffect"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-6,50],"delay":60},{"pos":[-99,-49],"delay":120,"img":[0,3],"dt":0,"rate":[1.7999999523162842,1.7999999523162842],"interp":1},{"pos":[664,-401],"delay":120,"img":[0,3],"dt":0,"rate":[1.7999999523162842,1.7999999523162842],"rgba":[255,255,255,0]},{"pos":[-6,50],"delay":90}]}

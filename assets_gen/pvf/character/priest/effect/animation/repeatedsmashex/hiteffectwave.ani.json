@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/repeatedsmashex/wave"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-220,-220],"delay":300,"img":[0,0],"rate":[0.550000011920929,0.550000011920929],"fx":2,"interp":1},{"pos":[-220,-220],"delay":0,"img":[0,0],"rate":[0.8500000238418579,0.8500000238418579],"rgba":[255,255,255,38],"fx":2}]}

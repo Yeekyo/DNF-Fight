@@ -1,0 +1,1 @@
+{"src":"monster/zombie/zzanimation/bite.ani","loop":0,"frames":[{"delay":120,"pos":[-93,-125],"dmg":[[-9,-7,-1,24,16,59],[3,-7,42,34,16,35]],"img":["monster/zombie/zombie",5]},{"delay":120,"pos":[-93,-125],"dmg":[[-9,-7,-1,24,15,59],[3,-7,42,34,15,35]],"img":["monster/zombie/zombie",6]}],"total_ms":240}

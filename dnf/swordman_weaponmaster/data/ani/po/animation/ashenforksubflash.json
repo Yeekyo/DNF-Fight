@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/animation/ashenforksubflash.ani","loop":0,"frames":[{"delay":100,"pos":[-50,-50],"rate":[0.5,0.5],"fx":2,"img":["monster/common/monsterdieflash",0]},{"delay":100,"pos":[-50,-50],"rate":[2.0,2.0],"rgba":[255,255,255,0],"fx":2,"img":["monster/common/monsterdieflash",0]}],"total_ms":200}

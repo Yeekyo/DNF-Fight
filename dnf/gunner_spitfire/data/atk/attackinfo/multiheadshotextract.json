@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","direction":"lift_up","hit_info":"blow","no_blood":[0,1.0],"lift_up":100,"knock_back":-1,"ignore_weight":1,"src":"character/gunner/attackinfo/multiheadshotextract.atk"}

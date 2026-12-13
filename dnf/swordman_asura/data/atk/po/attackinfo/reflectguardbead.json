@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"element":"dark","reaction":"damage","push_aside":100,"lift_up":50,"knock_back":-1,"hit_wav":"BECK_HIT","hit_info":"blow","no_blood":[100,1.5],"src":"passiveobject/character/swordman/attackinfo/reflectguardbead.atk"}

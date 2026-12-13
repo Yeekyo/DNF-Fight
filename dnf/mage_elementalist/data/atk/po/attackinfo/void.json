@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"element":"dark","reaction":"damage","push_aside":100,"lift_up":50,"hit_wav":"ZIEG_HIT","hit_info":"blow","no_blood":[50,0.2],"src":"passiveobject/character/mage/attackinfo/void.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/animation/sayaex/stay.ani","loop":0,"frames":[{"delay":100000,"pos":[-73,-47],"fx":2,"img":["character/swordman/effect/sayaex/icedodge",20]}],"total_ms":100000,"als":[["[use animation]",["StayBodyNormal.ani","b"]],["[add]",[0,-10,"b"]]]}

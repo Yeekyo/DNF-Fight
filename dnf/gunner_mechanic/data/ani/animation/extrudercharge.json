@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/extrudercharge.ani","loop":0,"frames":[{"delay":700,"pos":[-276,-365],"dmg":[[-8,-5,47,40,10,54],[-17,-5,-1,74,10,52],[33,-5,57,30,10,20]],"dt":1,"img":["character/gunner/equipment/avatar/skin/gn_body%04d",139]}],"total_ms":700}

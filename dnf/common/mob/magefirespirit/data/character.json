@@ -1,0 +1,151 @@
+{
+ "id": "common/mob/magefirespirit",
+ "name": "?德炎",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/magefireanimation/stay"
+  ],
+  "sit": [
+   "animation/spirit/magefireanimation/sit"
+  ],
+  "move": [
+   "animation/spirit/magefireanimation/move"
+  ],
+  "damage_1": [
+   "animation/spirit/magefireanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/magefireanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/magefireanimation/attack1",
+   "animation/spirit/magefireanimation/attack2start"
+  ],
+  "etc": [
+   "animation/spirit/magefireanimation/eatdecoy",
+   "animation/spirit/magefireanimation/caststart",
+   "animation/spirit/magefireanimation/castloop",
+   "animation/spirit/magefireanimation/attack2loop"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/fire1attack1",
+  "animation/spirit/attackinfo/fire1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/magefirespirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "floating_height": 40,
+  "ability": {
+   "HP MAX": 55,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 50,
+   "EQUIPMENT_MAGICAL_DEFENSE": 100
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "sight": 400,
+  "warlike": 100,
+  "attack_delay": 500,
+  "face_image": [
+   "Monster/MonsterFace.img",
+   208
+  ],
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   0
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/fire1attack1",
+   "animation/spirit/attackinfo/fire1attack2"
+  ],
+  "name": "?德炎",
+  "summon_skill_status_up_rate_pvp": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "id": 60007
+ }
+}

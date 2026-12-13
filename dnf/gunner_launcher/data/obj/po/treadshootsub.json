@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/treadshootsub.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/treadshootsub"]},"attack_info":["po/attackinfo/treadshootsub"],"name":"踏射的间接伤害"}

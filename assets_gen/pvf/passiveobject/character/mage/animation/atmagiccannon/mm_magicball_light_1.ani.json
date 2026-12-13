@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atelementalchange/light/mm_magicball_light"],"loop":1,"shadow":0,"coord":0,"frames":[{"pos":[-17,-18],"delay":80,"img":[0,1],"atk":[[-20,-10,-20,40,20,40]],"rate":[2.0,2.0],"fx":2},{"pos":[-17,-18],"delay":80,"img":[0,1],"atk":[[-20,-10,-20,40,20,40]],"rate":[2.0,2.0],"fx":2}]}

@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"element":"none","reaction":"down","lift_up":200,"hit_wav":"BLUNT_HIT","hit_info":"blow","no_blood":[20,1.0],"src":"monster/casillas/attackinfo/quake.atk"}

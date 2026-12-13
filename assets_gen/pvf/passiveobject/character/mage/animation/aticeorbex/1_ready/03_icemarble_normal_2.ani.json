@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/aticeorb/03_icemarble_normal"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-123,-136],"delay":80,"img":[0,0],"rate":[1.5,1.5]},{"pos":[-123,-136],"delay":160,"img":[0,0],"rate":[1.5,1.5]},{"pos":[-123,-136],"delay":240,"img":[0,1],"flag":1,"sound":"ICECRASH_LUMP","rate":[1.5,1.5]}]}

@@ -1,0 +1,1 @@
+{"images":["character/swordman/equipment/avatar/skin/sm_body0000"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-232,-333],"delay":80,"img":[0,193],"dt":0,"rgba":[255,255,255,153],"fx":5,"interp":1},{"pos":[-232,-333],"delay":40,"img":[0,193],"dt":0,"rgba":[255,255,255,0],"fx":5},{"pos":[-232,-333],"delay":40,"fx":5}]}

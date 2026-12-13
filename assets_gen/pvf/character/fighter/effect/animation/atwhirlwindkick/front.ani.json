@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/atwhirlwindkick/front_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-360,-345],"delay":40,"fx":2},{"pos":[-360,-345],"delay":40,"img":[0,0],"fx":2},{"pos":[-360,-345],"delay":40,"img":[0,1],"fx":2},{"pos":[-355,-339],"delay":40,"img":[0,2],"fx":2}]}

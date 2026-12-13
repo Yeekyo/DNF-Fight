@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"light","reaction":"damage","push_aside":100,"lift_up":50,"hit_wav":"BECK_HIT","hit_info":"etc","no_blood":[50,1.0],"src":"passiveobject/character/priest/attackinfo/baekhothunder.atk"}

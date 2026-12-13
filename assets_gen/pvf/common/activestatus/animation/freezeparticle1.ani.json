@@ -1,0 +1,1 @@
+{"images":["common/activestatus/freezeparticle1"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-3,-3],"delay":250,"img":[0,0],"interp":1},{"pos":[-3,-3],"delay":250,"img":[0,1],"rgba":[255,255,255,200],"interp":1},{"pos":[-3,-3],"delay":250,"img":[0,2],"rgba":[255,255,255,150],"interp":1},{"pos":[-3,-3],"delay":250,"img":[0,3],"rgba":[255,255,255,100],"interp":1}]}

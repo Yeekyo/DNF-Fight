@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/throwweb.obj","raw":{},"width":[1,1],"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/throwweb"]},"attack_info":["po/attackinfo/throwweb"],"name":"天罗地网"}

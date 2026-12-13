@@ -1,0 +1,1 @@
+{"sections":[["[name]",["冥灵断魂斩"]],["[floating height]",[0]],["[layer]",["[normal]"]],["[pass type]",["[pass all]"]],["[piercing power]",[1000]],["[basic motion]",["animation/ghostdecollation/attackeffect_01.ani"]],["[object destroy condition]",["[destroy condition]","[on end of animation]","[destroy action]","[object create after destroy]"]],["[/object destroy condition]",[]]]}

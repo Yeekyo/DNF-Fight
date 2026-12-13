@@ -1,0 +1,1 @@
+{"images":["character/fighter/equipment/avatar/skin/ft_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-248,-380],"delay":220,"img":[0,7],"dmg":[[-6,-5,0,32,10,72],[-28,-6,-2,30,12,20]],"dt":1,"sound":"GROUNDKICK_READY"},{"pos":[-248,-380],"delay":60,"img":[0,12],"dmg":[[-3,-5,-4,30,10,79],[-31,-5,-1,32,9,20]],"dt":1}]}

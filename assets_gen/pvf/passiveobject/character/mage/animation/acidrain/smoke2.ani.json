@@ -1,0 +1,1 @@
+{"images":["creature/haagenti/smoke"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-50,-50],"delay":800,"img":[0,4],"rate":[0.30000001192092896,0.30000001192092896],"fx":2,"interp":1},{"pos":[-50,-50],"delay":800,"img":[0,4],"rate":[0.699999988079071,2.0],"fx":2,"interp":1}]}

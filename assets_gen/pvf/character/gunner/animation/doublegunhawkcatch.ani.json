@@ -1,0 +1,1 @@
+{"images":["character/gunner/equipment/avatar/skin/gn_body%04d"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-248,-375],"delay":70,"img":[0,185],"dmg":[[-35,-5,0,50,10,110]],"sound":"R_GN_DGUNHAWK_GUN"},{"pos":[-248,-375],"delay":70,"img":[0,186],"dmg":[[-30,-5,-2,48,10,116]]},{"pos":[-248,-375],"delay":500,"img":[0,186],"dmg":[[-30,-5,-2,48,10,116]]}]}

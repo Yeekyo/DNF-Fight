@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/ripper/22_hand-up-energy_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[0,0],"delay":350},{"pos":[-47,-120],"delay":70,"img":[0,0],"fx":2},{"pos":[63,-118],"delay":70,"img":[0,1],"fx":2},{"pos":[198,-140],"delay":70,"img":[0,1],"rate":[0.6800000071525574,0.7200000286102295],"fx":2},{"pos":[0,0],"delay":70}]}

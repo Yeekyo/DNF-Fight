@@ -1,0 +1,25 @@
+# 生成器名字匹配漏掉的 pvf 文件（复仇者）
+# 恶魔之力（被动）：施放技能后按 Z / X / C 追加的恶魔影子攻击（obj 带 basic motion 与 attack info）
+passiveobject/character/priest/devilstrike1.obj
+passiveobject/character/priest/devilstrike2.obj
+passiveobject/character/priest/devilstrike3.obj
+# 魔化：末日审判者 —— 恶魔形态的身体动作（单图 avenger.img，普攻 / 跑 / 冲刺 / 恶魔之爪 / 恶魔护盾 / 审判）
+character/priest/animation/avengerawakening/stay.ani
+character/priest/animation/avengerawakening/move.ani
+character/priest/animation/avengerawakening/dash.ani
+character/priest/animation/avengerawakening/sit.ani
+character/priest/animation/avengerawakening/getitem.ani
+character/priest/animation/avengerawakening/attack1.ani
+character/priest/animation/avengerawakening/attack2.ani
+character/priest/animation/avengerawakening/attack3.ani
+character/priest/animation/avengerawakening/attack4.ani
+character/priest/animation/avengerawakening/attack4_2.ani
+character/priest/animation/avengerawakening/attack5.ani
+character/priest/animation/avengerawakening/dashattack.ani
+character/priest/animation/avengerawakening/grab.ani
+character/priest/animation/avengerawakening/drag.ani
+character/priest/animation/avengerawakening/torn.ani
+character/priest/animation/avengerawakening/throw.ani
+character/priest/animation/avengerawakening/passing.ani
+character/priest/animation/avengerawakening/pandemoniumstart.ani
+character/priest/animation/avengerawakening/pandemoniumend.ani

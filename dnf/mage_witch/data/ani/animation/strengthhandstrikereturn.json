@@ -1,0 +1,1 @@
+{"src":"character/mage/animation/strengthhandstrikereturn.ani","loop":0,"frames":[{"delay":200,"pos":[-248,-378],"img":["character/mage/equipment/avatar/skin/mg_body%04d",58]},{"delay":200,"pos":[-248,-378],"img":["character/mage/equipment/avatar/skin/mg_body%04d",77]},{"delay":200,"pos":[-248,-378],"img":["character/mage/equipment/avatar/skin/mg_body%04d",76]}],"total_ms":600}

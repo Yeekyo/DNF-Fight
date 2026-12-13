@@ -1,0 +1,1 @@
+{"attack_type":"physic","attack_enemy":1,"reaction":"damage","push_aside":50,"lift_up":100,"hit_wav":"ASTORM_HIT_FIRE","hit_info":"blow","no_blood":[100,1.0],"stun":[0,0,0],"src":"passiveobject/character/fighter/attackinfo/atblockbustersub.atk"}

@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/atblockbuster/atblockbusternormalblock.ani","loop":1,"frames":[{"delay":350,"pos":[-18,-45],"atk":[[-20,-15,-40,41,30,80]],"img":["character/fighter/effect/blockbusterblock",3]},{"delay":80,"pos":[-18,-45],"atk":[[-20,-15,-40,41,30,80]],"rot":6.283185005187988,"img":["character/fighter/effect/blockbusterblock",3]}],"total_ms":430}

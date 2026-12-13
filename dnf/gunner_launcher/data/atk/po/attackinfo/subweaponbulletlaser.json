@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"element":"light","reaction":"down","lift_up":250,"push_aside":100,"direction":"horizon","hit_info":"etc","blood":[50,0.8],"hit_wav":"R_LASERGUNA_HIT","src":"passiveobject/character/gunner/attackinfo/subweaponbulletlaser.atk"}

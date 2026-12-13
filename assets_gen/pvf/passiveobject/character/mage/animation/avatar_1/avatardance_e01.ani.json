@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/avatardance/attackd01"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-200,-608],"delay":60,"img":[0,0]},{"pos":[-200,-608],"delay":60,"img":[0,1]},{"pos":[-200,-608],"delay":60,"img":[0,2]},{"pos":[-200,-608],"delay":60,"img":[0,3]},{"pos":[-200,-608],"delay":60,"img":[0,4],"sound":"R_WZ_ATK"},{"pos":[247,65],"delay":60}]}

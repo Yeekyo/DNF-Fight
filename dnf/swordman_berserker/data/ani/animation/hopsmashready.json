@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/hopsmashready.ani","loop":0,"frames":[{"delay":400,"pos":[-232,-333],"dmg":[[-17,-5,0,30,10,92],[13,-4,1,18,7,64]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",125]}],"total_ms":400}

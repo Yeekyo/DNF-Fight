@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/satelaserdisappeardust.ani","loop":0,"frames":[{"delay":100,"pos":[-83,-26],"rgba":[255,255,255,200],"img":["character/gunner/effect/satelaser/movedust",4]},{"delay":100,"pos":[-83,-26],"rgba":[255,255,255,200],"img":["character/gunner/effect/satelaser/movedust",5]}],"total_ms":200}

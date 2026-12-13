@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"fire","reaction":"damage","push_aside":30,"lift_up":30,"direction":"down","hit_wav":"R_KATANAC_HIT","pvp":{"damage_bonus":-40},"src":"character/swordman/attackinfo/ghost_change_rad_attack1.atk"}

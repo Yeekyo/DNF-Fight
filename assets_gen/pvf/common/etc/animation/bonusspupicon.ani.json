@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/skillicon"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-14,-14],"delay":250,"img":[0,30],"rate":[0.30000001192092896,0.30000001192092896],"rot":10.0,"interp":1},{"pos":[-14,-14],"delay":500,"img":[0,30]},{"pos":[-14,-14],"delay":150,"img":[0,30],"interp":1},{"pos":[-14,26],"delay":0,"img":[0,30],"rgba":[255,255,255,0]}]}

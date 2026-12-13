@@ -1,0 +1,1 @@
+{"src":"character/gunner/animation/momentarythrow2.ani","loop":0,"frames":[{"delay":20,"pos":[-250,-378],"dmg":[[-14,-5,-1,30,10,133]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",22]},{"delay":20,"pos":[-250,-378],"dmg":[[-15,-5,2,31,10,130]],"img":["character/gunner/equipment/avatar/skin/gn_body%04d",21]}],"total_ms":40}

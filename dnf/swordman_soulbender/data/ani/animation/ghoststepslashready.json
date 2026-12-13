@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/ghoststepslashready.ani","loop":0,"frames":[{"delay":160,"pos":[-232,-333],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",194]},{"delay":80,"pos":[-232,-333],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",195]}],"total_ms":240}

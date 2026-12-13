@@ -1,0 +1,1 @@
+{"images":["character/priest/effect/bluedragon/exp_line"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-326,-532],"delay":1400,"img":[0,0],"sound":"DRAGONSPEAR_CRASH","fx":2},{"pos":[-326,-532],"delay":600,"img":[0,0],"fx":2,"interp":1},{"pos":[-326,-532],"delay":0,"img":[0,0],"rate":[0.0,1.0],"fx":2}]}

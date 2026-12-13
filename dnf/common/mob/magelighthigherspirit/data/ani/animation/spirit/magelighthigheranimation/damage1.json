@@ -1,0 +1,1 @@
+{"src":"monster/spirit/magelighthigheranimation/damage1.ani","loop":0,"frames":[{"delay":100,"pos":[-119,-192],"dmg":[[-17,-7,-2,32,13,53]],"img":["monster/spirit/summon_light_soul_n",16]},{"delay":100,"pos":[-119,-192],"dmg":[[-17,-7,-2,32,13,53]],"img":["monster/spirit/summon_light_soul_n",17]}],"total_ms":200}

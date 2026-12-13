@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/wavespinarea/bead"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-50,-50],"delay":45,"img":[0,0],"fx":2,"interp":1},{"pos":[-50,-50],"delay":45,"img":[0,0],"rate":[1.5,1.5],"fx":2,"interp":1},{"pos":[-50,-50],"delay":80,"img":[0,0],"fx":2}]}

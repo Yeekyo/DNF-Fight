@@ -1,0 +1,1 @@
+{"images":["character/swordman/effect/hundredsword/floor_circle"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-249,-73],"delay":200,"img":[0,0],"atk":[[-239,-28,0,478,56,30],[-203,-53,0,406,106,30],[-133,-68,0,266,136,30]],"rate":[0.75,0.75],"interp":1},{"pos":[-249,-73],"delay":0,"img":[0,0],"rgba":[255,255,255,0]}]}

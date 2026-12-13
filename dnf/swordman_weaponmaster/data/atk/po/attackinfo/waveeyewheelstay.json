@@ -1,0 +1,1 @@
+{"attack_type":"magic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":0,"lift_up":100,"hit_info":["","",-1,1.5],"no_blood":[50,1.0],"knock_back":-1,"direction":"horizon","hit_wav":"A_WHEEL_HIT","src":"passiveobject/character/swordman/attackinfo/waveeyewheelstay.atk"}

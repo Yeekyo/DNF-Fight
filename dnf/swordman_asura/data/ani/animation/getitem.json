@@ -1,0 +1,1 @@
+{"src":"character/swordman/animation/getitem.ani","loop":0,"frames":[{"delay":200,"pos":[-232,-333],"dmg":[[-17,-5,0,30,10,60]],"img":["character/swordman/equipment/avatar/skin/sm_body%04d",158]}],"total_ms":200}

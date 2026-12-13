@@ -1,0 +1,154 @@
+{
+ "id": "common/mob/magedarkspirit",
+ "name": "瑟冥特克",
+ "job": "mob",
+ "motions": {
+  "waiting": [
+   "animation/spirit/magedarkanimation/stay"
+  ],
+  "move": [
+   "animation/spirit/magedarkanimation/move"
+  ],
+  "sit": [
+   "animation/spirit/magedarkanimation/sit"
+  ],
+  "damage_1": [
+   "animation/spirit/magedarkanimation/damage1"
+  ],
+  "damage_2": [
+   "animation/spirit/magedarkanimation/damage1"
+  ],
+  "attack": [
+   "animation/spirit/magedarkanimation/attack1",
+   "animation/spirit/magedarkanimation/attack2"
+  ],
+  "etc": [
+   "animation/spirit/magedarkanimation/eatdecoy",
+   "animation/spirit/magedarkanimation/caststart",
+   "animation/spirit/magedarkanimation/castloop"
+  ]
+ },
+ "attack_info": [
+  "animation/spirit/attackinfo/dark1attack1",
+  "animation/spirit/attackinfo/dark1attack2"
+ ],
+ "base": {
+  "width": [
+   60,
+   20
+  ]
+ },
+ "mob": {
+  "src": "monster/spirit/magedarkspirit.mob",
+  "width": [
+   60,
+   20
+  ],
+  "ability": {
+   "HP MAX": 50,
+   "EQUIPMENT_PHYSICAL_DEFENSE": 50,
+   "EQUIPMENT_MAGICAL_DEFENSE": 80
+  },
+  "category": [
+   "[spirit]",
+   "[melee combat]",
+   "[close-carefully]"
+  ],
+  "summon_skill_status_up_rate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "level": [
+   30,
+   45
+  ],
+  "move_speed": [
+   700,
+   700
+  ],
+  "attack_speed": [
+   700,
+   700
+  ],
+  "hit_recovery": [
+   1000,
+   1000
+  ],
+  "weight": [
+   30000,
+   30000
+  ],
+  "die_effect": [
+   0,
+   10,
+   3
+  ],
+  "sight": 400,
+  "warlike": 90,
+  "attack_delay": 500,
+  "attack_kind": [
+   [
+    100.0,
+    0.0,
+    100.0,
+    1,
+    100,
+    0,
+    0,
+    0,
+    20,
+    0,
+    20,
+    0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "attack_down_prob": [
+   100,
+   0
+  ],
+  "face_image": [
+   "Monster/MonsterFace.img",
+   211
+  ],
+  "attack_info": [
+   "animation/spirit/attackinfo/dark1attack1",
+   "animation/spirit/attackinfo/dark1attack2"
+  ],
+  "name": "瑟冥特克",
+  "summon_skill_status_up_rate_pvp": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   2.3,
+   2.3,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "id": 60008
+ }
+}

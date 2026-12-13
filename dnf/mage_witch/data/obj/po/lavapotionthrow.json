@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/mage/lavapotionthrow.obj","raw":{},"floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/lavapotion/lava_potion_throw_n_down"],"etc motion":["po/animation/lavapotion/lava_potion_throw_d_up"],"/etc motion":[]},"name":"火焰爆炸"}

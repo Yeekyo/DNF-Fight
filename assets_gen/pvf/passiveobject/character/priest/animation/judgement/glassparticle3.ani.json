@@ -1,0 +1,1 @@
+{"images":["monster/casillas/appear/p-04"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-9,-15],"delay":2800,"img":[0,0],"rate":[2.0,2.0],"rgba":[255,0,0,255],"fx":2,"interp":1},{"pos":[-9,-15],"delay":0,"img":[0,0],"rate":[2.0,2.0],"rot":10.000039100646973,"rgba":[255,0,0,255],"fx":2}]}

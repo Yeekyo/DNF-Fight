@@ -1,0 +1,1 @@
+{"images":["character/gunner/effect/atmechboltmx/attack02_speed01"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-175,-173],"delay":40,"img":[0,0],"dt":0,"fx":2},{"pos":[-210,-163],"delay":40,"img":[0,1],"dt":0,"fx":2},{"pos":[-227,-160],"delay":40,"img":[0,2],"dt":0,"fx":2,"interp":1},{"pos":[-227,-160],"delay":40,"img":[0,2],"dt":0,"rgba":[255,255,255,0],"fx":2}]}

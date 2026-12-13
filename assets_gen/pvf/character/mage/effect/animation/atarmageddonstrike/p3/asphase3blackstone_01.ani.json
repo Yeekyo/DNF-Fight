@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atarmagaddonstrike/armagaddonstrike_stoneblack"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-308,-266],"delay":320,"img":[0,1],"dt":0,"rate":[-1.5,-1.5],"interp":1},{"pos":[-243,-394],"delay":80,"img":[0,1],"dt":0,"rate":[-1.5,-1.5],"rgba":[255,255,255,0]},{"pos":[-54,17],"delay":80},{"pos":[-54,17],"delay":80}]}

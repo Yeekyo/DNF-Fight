@@ -1,0 +1,1 @@
+{"images":["character/fighter/effect/venommine/venommine"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-18,-20],"delay":70,"img":[0,0],"atk":[[-14,-10,3,27,20,14]]},{"pos":[-18,-20],"delay":60000,"img":[0,1],"atk":[[-14,-10,3,26,20,15]]},{"pos":[-18,-20],"delay":70,"img":[0,2]},{"pos":[-18,-20],"delay":70,"img":[0,3]}]}

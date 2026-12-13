@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"damage","push_aside":100,"lift_up":100,"hit_wav":"HOANYOUNG_HIT","hit_info":"blow","no_blood":[40,1.0],"src":"passiveobject/character/swordman/attackinfo/guardwave.atk"}

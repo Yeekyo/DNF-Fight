@@ -1,0 +1,1 @@
+{"images":["character/mage/effect/atholonglight/shot_effect_dodge"],"loop":0,"shadow":0,"coord":0,"frames":[{"pos":[-27,-45],"delay":80,"img":[0,0],"fx":2},{"pos":[-27,-47],"delay":80,"img":[0,1],"fx":2},{"pos":[-27,-46],"delay":120,"img":[0,2],"fx":2,"interp":1},{"pos":[-27,-46],"delay":80,"img":[0,2],"rgba":[255,255,255,0],"fx":2}]}

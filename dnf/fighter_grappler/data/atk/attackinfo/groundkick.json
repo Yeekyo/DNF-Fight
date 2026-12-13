@@ -1,0 +1,1 @@
+{"attack_type":"physic","reaction":"down","direction":"lift_up","hit_info":"blow","no_blood":[300,-1],"blind":[0,0,0,0,0],"stun":[0,0,0],"hit_wav":"DBBLOW_HIT","src":"character/fighter/attackinfo/groundkick.atk"}

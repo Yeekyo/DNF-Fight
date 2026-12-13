@@ -1,0 +1,1 @@
+{"attack_type":"physic","weapon_damage_apply":1,"attack_enemy":1,"element":"none","reaction":"none","hit_wav":"BLUNT_HIT","ddash_hit":true,"hit_info":"blow","no_blood":[50,1.0],"src":"passiveobject/character/mage/attackinfo/handstrikehitwall.atk"}

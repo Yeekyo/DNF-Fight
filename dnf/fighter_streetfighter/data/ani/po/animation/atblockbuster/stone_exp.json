@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/animation/atblockbuster/stone_exp.ani","loop":0,"frames":[{"delay":250,"pos":[-67,-69],"atk":[[-75,-50,-75,150,100,150]],"img":["character/fighter/effect/atblockbuster/stone",7]},{"delay":80,"pos":[-67,-69],"rgba":[255,255,255,0]}],"total_ms":330}

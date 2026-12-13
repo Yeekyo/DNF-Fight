@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/swordman/momentaryslashwave.obj","raw":{"int data":[0],"/int data":[]},"width":[1,1],"floating_height":0,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/momentaryslash/start"]},"attack_info":["po/attackinfo/momentaryslashwave"],"name":"wave of momentary slash"}

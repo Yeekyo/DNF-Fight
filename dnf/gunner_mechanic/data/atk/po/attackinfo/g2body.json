@@ -1,0 +1,1 @@
+{"attack_type":"magic","attack_enemy":1,"weapon_damage_apply":1,"element":"light","reaction":"damage","push_aside":50,"lift_up":100,"hit_wav":"R_GC_HIT","hit_info":"blow","no_blood":[10,0.5],"src":"passiveobject/character/gunner/attackinfo/g2body.atk"}

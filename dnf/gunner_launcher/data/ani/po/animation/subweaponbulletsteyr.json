@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/subweaponbulletsteyr.ani","loop":1,"frames":[{"delay":10000,"pos":[-12,-16],"atk":[[-17,-15,-50,45,30,70]],"img":["character/gunner/effect/bullet/steyrbullet",0]}],"total_ms":10000}

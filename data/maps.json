@@ -1,0 +1,12 @@
+[
+  {"id": 50025, "name": "雪山修炼场", "file": "map/bwanga/bwanga_pvp.map", "music": "M_PVP_BWANGA", "thumb": 1},
+  {"id": 50036, "name": "酒馆", "file": "map/hendonmyre/hendon_pub_pvp v2.map", "music": "pvp_pub", "thumb": 3},
+  {"id": 50035, "name": "死亡之塔", "file": "map/deadtower/tower_pvp.map", "music": "M_PVP_TOWER", "thumb": 2},
+  {"id": 50037, "name": "荆棘林", "file": "map/sepa/pvpmap_skycastle.map", "music": "RM_PVP", "thumb": 6},
+  {"id": 50040, "name": "天空之城", "file": "map/sepa/pvpmap_skycastle2.map", "music": "RM_PVP", "thumb": 9},
+  {"id": 50038, "name": "泥潭池", "file": "map/sunderland/pvpmap_swamp.map", "music": "RM_PVP", "thumb": 7},
+  {"id": 50039, "name": "毒沼泽", "file": "map/sunderland/pvpmap_swamp2.map", "music": "RM_PVP", "thumb": 8},
+  {"id": 50041, "name": "追击歼灭战", "file": "map/counterattack/counterattack_pvp.map", "music": "M_PVP_COUNTER", "thumb": 10},
+  {"id": 50042, "name": "热血八番街", "file": "map/odesa2/odesa_pvp.map", "music": "M_PVP_ODESA", "thumb": 11},
+  {"id": 50018, "name": "盗贼大本营", "file": "map/astraythief/noschaser.map", "music": "RM_PVP", "thumb": 4}
+]

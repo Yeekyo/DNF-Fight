@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/gunner/animation/grenadenone.ani","loop":1,"frames":[{"delay":150,"pos":[-8,-10],"atk":[[-12,-5,-12,24,10,24]],"img":["character/gunner/effect/grenade/none",0]},{"delay":80,"pos":[-8,-10],"atk":[[-12,-5,-12,24,10,24]],"rot":6.280044078826904,"img":["character/gunner/effect/grenade/none",0]}],"total_ms":230}
