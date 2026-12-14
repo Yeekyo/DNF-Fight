@@ -16,6 +16,8 @@ const THROW_PUSH := 520.0
 const THROW_LIFT := 380.0
 const LAND_DX := 230.0
 const LAND_MS := 450.0
+## 特效：冲击波生成时在落点播 throwenemyfloor0（地震波圈，贴地）/ floor1 / floor2（碎石、尘土）三层。
+const FX := "character/fighter/effect/animation/"
 
 var _target = null
 
@@ -68,7 +70,10 @@ func _throw() -> void:
 		if o.world == null:
 			return
 		var w := spawn("throwenemysub", Vector3.ZERO, {"pct": 0.0, "fixed": fixed, "max_hits": 1})
-		w.pos = Vector3(x, y, 0.0))
+		w.pos = Vector3(x, y, 0.0)
+		o.world.play_fx(FX + "throwenemyfloor0.ani", w.pos, o.facing, {"ground": true})
+		o.world.play_fx(FX + "throwenemyfloor1.ani", w.pos, o.facing, {})
+		o.world.play_fx(FX + "throwenemyfloor2.ani", w.pos, o.facing, {}))
 
 
 func on_ani_end() -> void:

@@ -22,12 +22,16 @@ signal hit_resolved(hit)  # 每次命中结算后（画面显示背击 / 破招 
 ## 一次性画面特效（WorldView 播放，不影响逻辑）：原版由程序在某个点生成的特效 ani，例如枪口火光、子弹命中火花。
 ## path = pvf ani 路径；pos = 世界坐标锚点；opts：args = 替换图片路径里 %d%d 的字符串（如左轮火光 "04"）。
 signal fx(path, pos, facing, opts)
+## 震屏请求（原版 skl [shake screen] 强度 + 毫秒）：只影响画面，由对战场景处理，不进联机同步状态。
+signal shake(level, ms)
+## 全屏特效请求（屏幕坐标 800×600，只影响画面，由 WorldView 的 ScreenFx 播放，不进联机同步状态）：path = pvf ani；opts 见 scripts/render/screen_fx.gd。
+signal screen_fx(path, at, opts)
 var last_hitstop_ms := 0.0   # 最近一次 apply_hit 的实际打击停顿（_resolve_hits 给攻击方用）
 var combo := {}           # 被打者 id -> {hits, dmg}
 var log_hits := false
 var hit_log: Array = []   # 最近命中记录（测试用）
 var _rules := {}
-var rng := RandomNumberGenerator.new()   # 几率判定（异常状态、暴击）；测试 / 录像可固定种子
+var rng := RandomNumberGenerator.new()   # 几率判定（异常状态、暴击、MISS、异常抗性）；测试 / 录像可固定种子
 
 
 ## 使用原版地图：场地边界 = 可走区域外接矩形，障碍物挡路。
@@ -196,6 +200,8 @@ func _resolve_hits() -> void:
 			if DnfBox.any_overlap(boxes, t.world_dmg_boxes()):
 				a.hit_targets[tid] = true
 				var info: DnfAttackInfo = a.cur_atk
+				if roll_miss(a, t, info):   # MISS：这一击对该目标作废（不扣血、不硬直、不停顿、不触发命中回调）
+					continue
 				var dmg := apply_hit(a, t, info)
 				a.hitstop_ms = maxf(a.hitstop_ms, last_hitstop_ms)   # 本次命中实际的打击停顿（含武器修正）
 				a.on_attack_hit(t, info, dmg)
@@ -210,6 +216,12 @@ func _resolve_hits() -> void:
 			if o.dead or not o.can_hit(t) or not _hittable(o.owner_char, t, o.info):
 				continue
 			if DnfBox.any_overlap(boxes, t.world_dmg_boxes()):
+				if roll_miss(o.owner_char, t, o.info, o):
+					# 投射物 MISS：记一次判定（按命中间隔再判，不会每帧重掷），不触发命中回调、不消失（穿过目标）
+					var oid: int = t.get_instance_id()
+					o.hit_count[oid] = int(o.hit_count.get(oid, 0)) + 1
+					o.last_hit_ms[oid] = o.t_ms
+					continue
 				var dmg := apply_hit(o.owner_char, t, o.info, o)
 				o.register_hit(t, dmg)
 				if o.owner_char != null:
@@ -366,8 +378,48 @@ func _hittable(att, t: DnfCharacter, info: DnfAttackInfo) -> bool:
 	return true
 
 
-## 结算一次命中，返回伤害。抓取落地、技能脚本手动结算也走这里。
+# ------------------------------------------------------------------ 命中 / 回避（MISS）
+## MISS 几率（%，估）= clamp((目标回避 − 攻击方命中 + 攻击 [stuck]) × DnfConst.STUCK_RATE, 0, 100)。
+##   - 命中 / 回避见 DnfCharacter.hit_rate / evasion_rate（武器 [stuck] / [stuck resistance]、技能 mods、失明）；
+##     公平决斗场基础命中 = 基础回避 = 0，所以同武器对打时只剩武器 [stuck]（太刀 / 魔杖 / 战镰 +1 → 0.5%，其余 0）。
+##   - 不参与（必中）：抓取（is_grab；原版抓取 atk 也都是 [stuck] −1000）、无攻击者（地图陷阱 / 妖精）、info.extra.no_miss、
+##     攻击 [stuck] ≤ −100（必中类）。异常状态的持续伤害不走 apply_hit，不会 MISS。
+## 只在“碰撞判定”处掷（_resolve_hits 的角色攻击框 / 投射物、DnfCharacter.area_hit）；技能脚本手动 apply_hit（抓取落地、
+## 已确认命中后的追加段、召唤物 hit_target）不再判 MISS。
+func miss_chance(att, t, info: DnfAttackInfo) -> float:
+	if att == null or not is_instance_valid(att) or info == null or info.is_grab or info.extra.get("no_miss", false):
+		return 0.0
+	if not att.has_method("hit_rate") or not t.has_method("evasion_rate"):
+		return 0.0
+	var pct: float = (t.evasion_rate() - att.hit_rate() + info.stuck) * DnfConst.STUCK_RATE
+	return clampf(pct, 0.0, 100.0)
+
+
+## 掷 MISS（确定性：world.rng；几率为 0 时不消耗随机数）。MISS 时发出 hit_resolved（hit.miss = true，画面显示 MISS）。
+func roll_miss(att, t, info: DnfAttackInfo, from_object = null) -> bool:
+	var pct := miss_chance(att, t, info)
+	if pct <= 0.0 or not roll(pct):
+		return false
+	var src = from_object if from_object != null else att
+	hit_resolved.emit({"attacker": att, "target": t, "info": info, "object": from_object, "source": src,
+		"back": false, "counter": false, "crit": false, "blocked": false, "miss": true, "dmg": 0})
+	if log_hits:
+		hit_log.append({"t": now_ms, "src": info.source, "att": att.cid, "dmg": 0, "state": t.state_name(), "miss": true})
+	return true
+
+
+## 结算一次命中，返回伤害。抓取落地、技能脚本手动结算也走这里（不判 MISS，见 roll_miss）。
 ## from_object：投射物 / 召唤物命中时传入（背击、格挡按它的位置判方向）。
+## 震屏：level = 原版 skl [shake screen] 第 1 个值（1~5），ms = 持续毫秒。
+func request_shake(level: float, ms: float) -> void:
+	shake.emit(level, ms)
+
+
+## 在屏幕坐标播放一次全屏特效（暗天波动眼结束时的红眼 / 玻璃碎裂等原版程序生成的屏幕特效）。
+func play_screen_fx(path: String, at: Vector2, opts := {}) -> void:
+	screen_fx.emit(path, at, opts)
+
+
 func play_fx(path: String, at: Vector3, face: int, opts := {}) -> void:
 	if path != "":
 		fx.emit(path, at, face, opts)
@@ -446,7 +498,8 @@ func compute_damage(att, t: DnfCharacter, info: DnfAttackInfo) -> int:
 		return int(info.power_fixed)
 	var mag := info.attack_type == "magic"
 	var atk: float = att.stat("magical attack" if mag else "physical attack")
-	atk *= 1.0 + float(att.mods.get("mag_atk_pct" if mag else "phys_atk_pct", 0.0)) / 100.0
+	# 攻击力加成 %（含力量 / 智力点数换算，DnfCharacter.atk_pct）
+	atk *= 1.0 + (att.atk_pct(mag) if att.has_method("atk_pct") else float(att.mods.get("mag_atk_pct" if mag else "phys_atk_pct", 0.0))) / 100.0
 	var wr: Array = att.weapon_skill_rates(info) if att is DnfCharacter else [1.0, 1.0]   # 武器技能系数（chr [weapon skill info]）
 	var raw := atk * info.power_pct / 100.0 * float(wr[0]) + fixed_part(atk, info.power_fixed) * float(wr[1])
 	var def := t.stat("magical defense" if mag else "physical defense")

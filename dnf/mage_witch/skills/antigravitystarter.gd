@@ -8,6 +8,8 @@ extends "res://dnf/mage_witch/witch_skill.gd"
 ##   叠加 pluto-eye / pluto-light / pluto-spark、贴地法阵 magiccircle）；落地伤害 po/antigravitybodyhitnone；
 ##   大成功冲击波 po/antigravitystartersub（环形扩散 270px）；机械爆炸 po/antigravitynoneexplosion（带 .ptl 粒子）。
 ## 估：机械位置（身前 120）、反重力范围（120×40）、启动延迟 sd(6)ms（600）、浮空力度。
+## 画面：法阵光柱 magiccircle-aura-down<N>（身后）+ up<N>（身前），前 1200ms 空帧；N = 1/2/3 对应 失败 / 成功 / 大成功
+##   （估：1 最弱且只有左半张图，程序左右镜像补齐；2 / 3 是完整一圈，3 带闪电最强）。
 
 const DIST := 120.0       # 估
 const RX := 120.0         # 估
@@ -48,12 +50,22 @@ func _place() -> void:
 	m.info = null
 	m.set_buff_fx("machine", {"loop": [{"ani": ANI + "magiccircle.ani", "ground": true}, {"ani": ANI + "pluto-eye.ani"},
 		{"ani": ANI + "pluto-light.ani"}, {"ani": ANI + "pluto-spark.ani"}]})
+	_aura(m, res)
 	var at := m.pos
 	var dmg: float = pick(res, lv(0, 411.0), lv(1, 514.0), lv(2, 771.0))
 	owner.status.add_timer(sd(6, 600.0), func() -> void: _trigger(at, res, dmg))
 	m.on_end_cb = func(o) -> void:
 		var e := spawn("po/antigravitynoneexplosion", Vector3.ZERO, {"pct": 0.0, "fixed": lv(3, 154.0), "max_hits": 1})
 		e.pos = o.pos
+
+
+func _aura(m: DnfPassiveObject, res: String) -> void:
+	var n: int = pick(res, 1, 2, 3)
+	var es: Array = [{"ani": ANI + "magiccircle-aura-down%d.ani" % n, "back": true}, {"ani": ANI + "magiccircle-aura-up%d.ani" % n}]
+	if n == 1:   # 只有左半张：镜像补右半
+		es += [{"ani": ANI + "magiccircle-aura-down1.ani", "back": true, "mirror": true},
+			{"ani": ANI + "magiccircle-aura-up1.ani", "mirror": true}]
+	m.set_buff_fx("aura", {"start": es})
 
 
 func _trigger(at: Vector3, res: String, dmg: float) -> void:

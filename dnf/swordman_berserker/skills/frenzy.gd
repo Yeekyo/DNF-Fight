@@ -11,11 +11,18 @@ extends DnfSkill
 ## 特效：character/swordman/effect/animation/frenzy/cast（施放血光）、buff（持续血气，跟随身体）
 ## 实现：开关式（再次施放关闭）。普攻动作 / 攻击信息 / 段数在职业脚本 swordman_berserker.gd 里按 on 切换为 frenzy1~4；
 ##       普攻命中按 prop(4)% 几率出血；技能加成由职业脚本的 skill_bonus() / 冷却钩子读取。
-## 未实现：命中、硬直（内核没有对应数值）。
+##       命中：开启期间 mods.hit_pct +prop(2)（2.4%，内部 buff "_frenzy_hit"，关闭时移除；进入 DnfWorld.miss_chance）。
+## 未实现：硬直 +prop(3)（内核没有对应数值）。
 ## 估：施放动作用 buff（summon2 第 9 帧生效）、关闭时不消减 HP。
 
 const FX := "character/swordman/effect/animation/frenzy/"
+## 全身变红：原版效果层（setEffectLayer）纯色覆盖。颜色 / 强度从 技能展示.mp4 量取（估）：
+## 头发 (224,210,180)→(236,155,126)、皮肤 (179,137,108)→(204,92,61)、裤子 (93,106,116)→(163,80,61)，
+## 与 mix(原色, (255,30,0), 0.35) 吻合；乘色（暗部发黑）和颜色减淡（不压绿蓝）都对不上。
+const RED_LAYER := {"mode": 0, "color": Color8(255, 30, 0), "alpha": 0.35}
 const BONUS := {"grabblastblood": [8, 9], "bloodblast": [10, 11], "gorecross": [12, 13]}
+
+const HIT_BUFF_MS := 1.0e9   # 命中加成跟随开关（关闭时移除），时长取极大值；下划线 key 不在 HUD 单列
 
 var on := false
 var _gen := 0      # 每次开启 +1；扣血定时器只认当前代号（避免同 key 重新登记时触发旧回调）
@@ -42,6 +49,8 @@ func _on() -> void:
 	owner.hp = maxf(1.0, owner.hp - prop(0, 28.0))
 	owner.fx_once({"ani": FX + "cast.ani"})
 	owner.set_buff_fx("frenzy", {"loop": [{"ani": FX + "buff.ani"}]})
+	owner.effect_layer = RED_LAYER
+	owner.status.add_buff("_frenzy_hit", HIT_BUFF_MS, {"hit_pct": prop(2, 2.4)})
 	_schedule()
 
 
@@ -60,7 +69,9 @@ func _drain(g: int) -> void:
 
 func _off() -> void:
 	on = false
+	owner.status.remove_buff("_frenzy_hit")
 	owner.clear_buff_fx("frenzy")
+	owner.effect_layer = {}
 
 
 ## 血之狂暴中对技能 key 的攻击力加成（%）与冷却缩减（ms）。
@@ -71,10 +82,14 @@ func skill_bonus(k: String) -> Vector2:
 	return Vector2(prop(b[0], 10.0), prop(b[1], 1.0) * 1000.0)
 
 
-## 二刀流普攻命中：按几率出血。
+## 二刀流普攻命中：按几率出血。魔狱血刹吸收血气中 100%（原版为“特殊出血”，未实现专用状态，按普通出血处理）。
 func on_basic_hit(target) -> void:
 	if on:
-		try_status(target, prop(4, 18.0), "bleeding", prop(6, 3.0) * 1000.0, {"dmg": prop(7, 74.0), "level": prop(5, 70.0)})
+		var absorbing: bool = owner.has_method("hellbenter_absorbing") and owner.hellbenter_absorbing()
+		var params := {"dmg": prop(7, 74.0), "level": prop(5, 70.0)}
+		# 魔狱血刹吸收血气中：100% 出血并附加特殊出血标记（见 hellbenter.gd mark_special）
+		if try_status(target, 100.0 if absorbing else prop(4, 18.0), "bleeding", prop(6, 3.0) * 1000.0, params) and absorbing:
+			owner.skill("hellbenter").mark_special(target)
 
 
 func on_ani_end() -> void:

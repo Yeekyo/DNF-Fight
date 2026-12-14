@@ -31,6 +31,8 @@ func _on_cast_hold(dt: float) -> bool:
 	_charge_ms += dt
 	if _charge_ms == dt:
 		owner.fx_once({"ani": U.FX + "grandwaveoncharge1.ani"})
+		# oncharge2 是 oncharge1 的叠加发光层（同 13×70ms），两者同时播
+		owner.fx_once({"ani": U.FX + "grandwaveoncharge2.ani"})
 	return _charge_ms < float(c.sd(0, 200.0))
 
 

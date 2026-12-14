@@ -18,7 +18,9 @@ func on_start() -> void:
 	_charge = 0.0
 	vars.erase("hold_t")
 	play("homeruncharge")
+	# 蓄气尘土：dust1（under 层，贴地）+ dust2（upper 层，画在身前），同 9 帧 1040ms 成对
 	owner.fx_once({"ani": fx_path("homerun/dust1"), "ground": true})
+	owner.fx_once({"ani": fx_path("homerun/dust2")})
 
 
 func on_update(_dt: float) -> void:

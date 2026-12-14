@@ -1,0 +1,3 @@
+# 生成器名字匹配漏掉的 pvf 文件（驱魔师）
+# 潜龙（chargeweapon，被动没有 skl 引用的物件）：普攻最后一击满蓄气时的冲击波（jam-ground 图）
+passiveobject/character/priest/chargeweaponsub.obj

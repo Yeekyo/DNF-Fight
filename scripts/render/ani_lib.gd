@@ -91,6 +91,7 @@ static func als_entries(ani_data: Dictionary) -> Array:
 ## 由程序在放技能时叠加 character/<职业>/effect/animation/… 的特效 ani。这里按身体动作（src，忽略 .[pvp]）查表，
 ## 返回和 als_entries 同格式的条目，额外带 "skip"：图层从主体第 frame 帧开始，特效自身时间从 skip 毫秒起算。
 ## 条目带 "skill" 时只在该技能使用这个动作时出现（例如上挑借用第 3 段普攻 attack3）。
+## 条目带 "body" 时算作身体图层（例如血之狂暴二刀流手里的第二把剑），和身体一起受角色效果层影响。
 static var _fx_map = null
 
 
@@ -109,10 +110,33 @@ static func skill_fx_entries(ani_data: Dictionary, skill_key := "") -> Array:
 		var la := load_raw(String(e["ani"]))
 		if la.is_empty():
 			continue
+		if e.has("args"):
+			la = with_args(la, String(e["args"]))
 		out.append({"kind": "object" if e.get("obj", false) else "layer", "frame": int(e.get("frame", 0)),
 			"depth": int(e.get("depth", 1)), "name": String(e["ani"]), "skip": float(e.get("skip", 0)), "ani": la,
-			"skill_fx": true})
+			"skill_fx": true, "body": bool(e.get("body", false))})
 	return out
+
+
+## 图片路径模板（%02d / %d%d，原版由程序填编号）替换成 args 的副本，例如极·鬼剑术 weapon00%02d → weapon0001。按 (动画, args) 缓存。
+static var _args_cache := {}
+
+
+static func with_args(la: Dictionary, args: String) -> Dictionary:
+	var ck := String(la.get("src", "")) + "|" + args
+	if _args_cache.has(ck):
+		return _args_cache[ck]
+	var d := la.duplicate()
+	var frames: Array = []
+	for f in la.get("frames", []):
+		var nf: Dictionary = f.duplicate()
+		var im = nf.get("img")
+		if im is Array:
+			nf["img"] = [String(im[0]).replace("%02d", args).replace("%d%d", args), im[1]]
+		frames.append(nf)
+	d["frames"] = frames
+	_args_cache[ck] = d
+	return d
 
 
 ## 帧起始时间表（毫秒）。

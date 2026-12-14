@@ -207,7 +207,7 @@ func _apply_overlay(motion_rel: String) -> void:
 	for x in list:
 		var d: Dictionary = x if x is Dictionary else {"m": x}
 		var e := {"ani": "%s/animation/%s.ani" % [base, String(d["m"])]}
-		for k in ["back", "ground"]:
+		for k in ["back", "ground", "mirror", "hold", "vflip", "sync"]:
 			if d.get(k, false):
 				e[k] = true
 		es.append(e)

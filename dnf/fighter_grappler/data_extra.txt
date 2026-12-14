@@ -1,3 +1,5 @@
 # 生成器名字匹配漏掉的 pvf 文件（柔道家）
 # 末日风暴最后一击冲击波（typhoonsub.obj 的 [etc attack info]）
 passiveobject/character/fighter/attackinfo/typhoonsubfinish.atk
+# 抓轰炮（grabcannon 被动）推开敌人时的冲击波物件（skl 不引用，原版由程序生成）
+passiveobject/character/fighter/grabcannonsub.obj

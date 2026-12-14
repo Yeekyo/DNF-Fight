@@ -30,6 +30,7 @@ func _init(w: DnfWorld = null) -> void:
 	if w != null:
 		w.map_fx.connect(_on_map_fx)
 		w.fx.connect(_on_fx)
+		add_child(ScreenFx.new(w))   # 全屏遮罩 / 屏幕坐标特效（DnfCharacter.screen_dim、DnfWorld.screen_fx）
 
 
 func _process(_d: float) -> void:
@@ -180,20 +181,12 @@ func _on_fx(path: String, at: Vector3, face: int, opts: Dictionary) -> void:
 	if d.is_empty():
 		return
 	var args := String(opts.get("args", ""))
-	if args != "":
-		d = d.duplicate()
-		var frames: Array = []
-		for f in d.get("frames", []):
-			var nf: Dictionary = f.duplicate()
-			var im = nf.get("img")
-			if im is Array and String(im[0]).contains("%d%d"):
-				nf["img"] = [String(im[0]).replace("%d%d", args), im[1]]
-			frames.append(nf)
-		d["frames"] = frames
+	if args != "":   # 图片路径模板 %d%d / %02d（原版由程序填编号）
+		d = AniLib.with_args(d, args)
 	var e := AniView.new()
 	e.autoplay = true
 	e.free_on_end = true
-	e.facing = face
+	e.facing = -face if opts.get("mirror", false) else face   # mirror：左右镜像（只给半张图的特效补另一半）
 	e.position = Vector2(at.x, at.y - at.z)
 	# ground = 贴地特效（魔法阵等），和毒池一样画在所有角色下面
 	e.z_index = Z_BOTTOM + 10 if opts.get("ground", false) else clampi(int(at.y) * 2 + 3, -4000, 4000)

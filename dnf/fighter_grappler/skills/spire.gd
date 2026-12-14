@@ -17,6 +17,9 @@ const FALL_SPEED := 900.0
 const LAND_HOLD := 300.0
 const HOLD_UP := Vector3(25, 0, 40)
 const HOLD_DOWN := Vector3(20, 0, -30)
+## 特效：翻转起到砸地前身体周围的旋风 jumpsuplexrollover / rollunder（4×50 循环，under 在身后），
+##   砸地时 jumpsuplexcrashover / crashunder 各播一次（under 在身后）。估：旋风从翻转持续到落地（原版下落也在转）。
+const FX := "character/fighter/effect/animation/"
 
 var _target = null
 var _t0 := 0.0
@@ -57,6 +60,8 @@ func on_update(dt: float) -> void:
 			if k >= 1.0:
 				phase = 3
 				owner.ani.set_frame(3)
+				owner.set_buff_fx("spire_roll", {"loop": [{"ani": FX + "jumpsuplexrollunder.ani", "back": true},
+					{"ani": FX + "jumpsuplexrollover.ani"}]})
 		3:   # 翻转（第 3~5 帧）后第 6 帧（保持）砸落
 			owner.vel = Vector3.ZERO
 			_hold(HOLD_DOWN if owner.ani.index >= 5 else HOLD_UP)
@@ -84,6 +89,9 @@ func _slam() -> void:
 	owner.pos.z = 0.0
 	owner.vel = Vector3.ZERO
 	owner.ani.set_frame(7)
+	owner.clear_buff_fx("spire_roll")
+	owner.fx_once({"ani": FX + "jumpsuplexcrashunder.ani", "back": true})
+	owner.fx_once({"ani": FX + "jumpsuplexcrashover.ani"})
 	var t = _target
 	_target = null
 	if t == null:
@@ -113,6 +121,7 @@ func on_ani_end() -> void:
 
 func on_end(_interrupted: bool) -> void:
 	owner.gravity_scale = 1.0
+	owner.clear_buff_fx("spire_roll")
 	if _target != null:
 		owner.release_target(_target)
 		_target = null

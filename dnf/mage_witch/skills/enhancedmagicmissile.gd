@@ -43,4 +43,6 @@ func on_release() -> void:
 			if d > 0:
 				me.try_status(t, me.lv(4, 368.0) * 0.1, "lightning", me.lv(6, 3000.0), {"level": me.lv(5, 51.0), "dmg": me.lv(7, 33.0)})})
 	p.ani.loop = true
-	p.set_buff_fx("missile", {"loop": [{"ani": FAM + "headglow%d.ani" % n}, {"ani": FAM + "tail%d.ani" % n, "back": true}]})
+	# 弹头 headnone（主动画）+ headdodge（同帧加色层）+ headglow（发光）+ tail（拖尾，身后）
+	p.set_buff_fx("missile", {"loop": [{"ani": FAM + "headdodge%d.ani" % n}, {"ani": FAM + "headglow%d.ani" % n},
+		{"ani": FAM + "tail%d.ani" % n, "back": true}]})

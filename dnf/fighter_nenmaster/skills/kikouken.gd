@@ -9,6 +9,9 @@ extends DnfSkill
 ##   同一目标每 HIT_MS 可再命中一次（多段）。
 ## 估：HIT_MS、生成偏移 FRONT。
 
+## 特效：throw_2-1（蓄气）期间手部聚气 energycharge（8×70 循环），切到 throw_2-2 推出时清掉。
+const CHARGE_FX := "character/fighter/effect/animation/energycharge.ani"
+
 const HIT_MS := 140.0
 const FRONT := 20.0
 
@@ -20,11 +23,13 @@ func on_start() -> void:
 	_spawned = false
 	phase = 0
 	owner.play_motion("throw_2-1", 0, "cast")
+	owner.set_buff_fx("kikouken_charge", {"loop": [{"ani": CHARGE_FX}]})
 
 
 func on_ani_end() -> void:
 	if phase == 0:
 		phase = 1
+		owner.clear_buff_fx("kikouken_charge")
 		owner.play_motion("throw_2-2", 0, "cast")
 		if not _spawned:
 			_spawned = true
@@ -34,3 +39,7 @@ func on_ani_end() -> void:
 			owner.scale_object_boxes(p, prop(0, 110.0) / 100.0)
 		return
 	finish()
+
+
+func on_end(_interrupted: bool) -> void:
+	owner.clear_buff_fx("kikouken_charge")

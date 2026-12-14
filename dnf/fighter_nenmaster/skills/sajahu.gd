@@ -8,6 +8,8 @@ extends DnfSkill
 ## 估：ROAR_AT（吼出时刻，取 buff 动作 8×80ms 的第 3 帧）；skl 不引用专用身体动作，用 buff motion。
 
 const ROAR_AT := 240.0
+## 特效：大号“喝”字 roarstun1 / roarstun2（首帧 100ms 空，随后 150/70/15ms），起手时跟随本体播放两层。
+const ROAR_FX := "character/fighter/effect/animation/"
 
 var _done := false
 
@@ -16,6 +18,8 @@ func on_start() -> void:
 	owner.vel = Vector3.ZERO
 	_done = false
 	owner.play_motion("buff", 0, "cast")
+	owner.fx_once({"ani": ROAR_FX + "roarstun1.ani"})
+	owner.fx_once({"ani": ROAR_FX + "roarstun2.ani"})
 
 
 func on_update(_dt: float) -> void:

@@ -76,6 +76,7 @@
    8,
    8
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -141,6 +142,7 @@
    101,
    14
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -220,6 +222,7 @@
    138,
    138
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -291,6 +294,7 @@
    100,
    40
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -394,6 +398,10 @@
    168,
    43,
    64
+  ],
+  "shake_screen": [
+   10,
+   150
   ],
   "level_info_from": "pvp",
   "blocks_present": [
@@ -506,6 +514,7 @@
    8,
    17
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -665,6 +674,7 @@
    51,
    51
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -759,6 +769,7 @@
    100,
    1000
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -822,6 +833,7 @@
    18,
    115
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -893,6 +905,7 @@
    6842,
    70
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1002,6 +1015,7 @@
    10,
    103
   ],
+  "shake_screen": null,
   "level_info_from": "base",
   "blocks_present": [
    "base",
@@ -1102,6 +1116,7 @@
    1,
    0
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1189,6 +1204,7 @@
    380,
    120
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1293,6 +1309,7 @@
    10,
    100
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1403,6 +1420,7 @@
    79,
    2100
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1517,6 +1535,7 @@
    2000,
    14
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1582,6 +1601,7 @@
    100
   ],
   "level_row": [],
+  "shake_screen": null,
   "level_info_from": "base",
   "blocks_present": [
    "base",
@@ -1677,6 +1697,10 @@
    158,
    12
   ],
+  "shake_screen": [
+   10,
+   150
+  ],
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1771,6 +1795,10 @@
    279,
    390,
    100
+  ],
+  "shake_screen": [
+   10,
+   150
   ],
   "level_info_from": "pvp",
   "blocks_present": [
@@ -1882,6 +1910,10 @@
    15000,
    209
   ],
+  "shake_screen": [
+   10,
+   150
+  ],
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -1975,6 +2007,10 @@
    9,
    328,
    328
+  ],
+  "shake_screen": [
+   3,
+   150
   ],
   "level_info_from": "pvp",
   "blocks_present": [
@@ -2106,6 +2142,7 @@
    794,
    10
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2234,6 +2271,7 @@
    3000,
    33
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2357,6 +2395,7 @@
    92,
    20
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2423,6 +2462,7 @@
    300
   ],
   "level_row": [],
+  "shake_screen": null,
   "level_info_from": "base",
   "blocks_present": [
    "base"
@@ -2518,6 +2558,7 @@
    154,
    206
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2642,6 +2683,7 @@
    256,
    15310
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2785,6 +2827,7 @@
    500,
    0
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2862,6 +2905,7 @@
    20,
    20
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -2910,6 +2954,7 @@
    200
   ],
   "level_row": [],
+  "shake_screen": null,
   "level_info_from": "base",
   "blocks_present": [
    "base"
@@ -2970,6 +3015,7 @@
    0,
    0
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -3029,6 +3075,7 @@
   "level_row": [
    9000
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -3091,6 +3138,7 @@
    1500,
    100
   ],
+  "shake_screen": null,
   "level_info_from": "pvp",
   "blocks_present": [
    "base",
@@ -3138,6 +3186,7 @@
   "level_row": [
    2400
   ],
+  "shake_screen": null,
   "level_info_from": "base",
   "blocks_present": [
    "base",

@@ -12,8 +12,10 @@ extends "res://dnf/mage_elementalist/mage_skill.gd"
 
 func on_start() -> void:
 	begin_buff()
-	if owner.world != null:   # 原版驱散魔法的地面魔法阵（disenchantarea1，以脚底为中心）
-		owner.world.play_fx("character/mage/effect/animation/disenchantarea1.ani", owner.pos, owner.facing, {"ground": true})
+	if owner.world != null:   # 原版驱散魔法的地面魔法阵（disenchantarea1~4 同组，以脚底为中心；2~4 自带 0/70/140ms 空帧依次错开）
+		for n in 4:
+			owner.world.play_fx("character/mage/effect/animation/disenchantarea%d.ani" % (n + 1), owner.pos, owner.facing,
+				{"ground": true})
 
 
 func on_buff() -> void:

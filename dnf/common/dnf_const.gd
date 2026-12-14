@@ -65,6 +65,36 @@ static var SUMMON_ATK_RATIO := 0.25
 ## G 系无人机仍用 SUMMON_ATK_RATIO（常驻自动攻击）。
 static var ROBOT_ATK_RATIO := 0.5
 
+## ---- 命中 / 回避（MISS）----（任务 12，判定见 DnfWorld.miss_chance）
+## 原版数据（Script.pvf）：
+##   - etc/etcparameter.etc [stuck rate]：`[pvp type]` 0.5、`[dungeon type]` 1.0 → 决斗场 MISS 几率减半（按“MISS 几率倍率”理解，估）。
+##   - 角色 chr / etc/fairpvpstat.etc 没有命中、回避字段 → 公平决斗场基础命中 = 基础回避 = 0。
+##   - 公平决斗场武器（etc/fairpvpequipment.etc 的 pvp_*.equ）：[stuck]（命中修正，% 单位，负 = 更准）与 [stuck resistance]
+##     （回避，0.1% 单位：东方棍 30 = 3%）。.atk 的 [stuck]（同 % 单位）：抓取 / 必中类 −1000，崩拳类 −100，怖拉修 −20，
+##     雷光千击 −1。技能里的命中 / 回避加成（血之狂暴 24 → 2.4%、暗天波动眼 28 → 2.8%）都是 0.1% 单位、说明文字显示为 %。
+## 单位换算（估）：[stuck] 1 = 1%（“命中率 −1%”），[stuck resistance] 10 = 1%。
+static var STUCK_RATE := 0.5
+## 公平决斗场武器的 [stuck] / [stuck resistance]（原值，键 = character.json weapons 的武器类型）。没写的为 0。
+const WEAPON_STUCK := {
+	"katana": [1, 0], "club": [-1, 0], "lswd": [-1, 0],                                   # 鬼剑士（短剑 / 光剑 0）
+	"gauntlet": [-1, 10], "claw": [-1, 0], "boxglove": [-2, 0], "tonfa": [-3, 30],         # 格斗家（手套 0）
+	"musket": [-1, 0], "hcannon": [-1, 0], "bowgun": [-1, 0],                              # 神枪手（左轮 / 自动手枪 0）
+	"spear": [-1, 0], "pole": [-2, 0], "rod": [1, 0], "staff": [-1, 0],                    # 魔法师（扫把 0）
+	"rosary": [-1, 0], "totem": [-1, 0], "scythe": [1, 0], "axe": [-3, 0],                 # 圣职者（十字架 0）
+}
+
+## ---- 力量 / 智力 → 攻击力（任务 15）----
+## 原版 etc/etcparameter.etc [damage fomula constant] 首项 250：攻击力 ∝ (1 + 力量或智力 / 250)。公平决斗场属性表只有最终攻击力、
+## 没有力量 / 智力，按“基础力量 / 智力 ≈ BASE_STAT”（估，与暴走原写法一致）换算：+v 点 ≈ 攻击力 + v / (250 + BASE_STAT) × 100%。
+## 角色 mods 的 "str" / "int"（点数，可为负）在 DnfCharacter.atk_pct 里按此换算后计入物理 / 魔法攻击力。
+const STAT_DIV := 250.0
+static var BASE_STAT := 1000.0
+
+
+static func stat_pct(points: float) -> float:
+	return points / (STAT_DIV + BASE_STAT) * 100.0
+
+
 enum DamageType { NORMAL = 0, SUPER_ARMOR = 1, UNBREAKABLE = 2 }  # ani [DAMAGE TYPE]
 
 
@@ -111,6 +141,8 @@ static func apply(d: Dictionary) -> Array:
 			"DOT_SCALE": DOT_SCALE = maxf(0.0, float(d[k]))
 			"SUMMON_ATK_RATIO": SUMMON_ATK_RATIO = maxf(0.0, float(d[k]))
 			"ROBOT_ATK_RATIO": ROBOT_ATK_RATIO = maxf(0.0, float(d[k]))
+			"STUCK_RATE": STUCK_RATE = maxf(0.0, float(d[k]))
+			"BASE_STAT": BASE_STAT = maxf(0.0, float(d[k]))
 			_:
 				continue
 		done.append(k)

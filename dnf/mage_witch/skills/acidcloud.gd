@@ -32,6 +32,7 @@ func on_release() -> void:
 	var c := spawn("po/acidcloud", Vector3(CLOUD_DX, 0, CLOUD_Z), {"pct": 0.0, "fixed": pick(res, lv(2, 28.0), lv(3, 31.0), lv(4, 34.0)),
 		"life_ms": dur, "hit_interval_ms": maxf(200.0, sd(13, 650.0))})
 	owner.world.play_fx(FX + "acidcloud/%s_n.ani" % res, c.pos, owner.facing)
+	owner.world.play_fx(FX + "acidcloud/%s_d.ani" % res, c.pos, owner.facing)   # 同帧同位置的加色发光层
 	var info_src := c.info
 	c.info = null
 	c.vars["thunder_acc"] = 0.0

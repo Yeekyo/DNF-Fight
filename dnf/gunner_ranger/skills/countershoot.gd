@@ -8,6 +8,15 @@ extends DnfSkill
 ## 动作：countershootready.ani（500ms）→ countershootshoot.ani（510ms，全程霸体，第 1~3 帧前后两侧攻击框）
 ## 攻击：countershoot.atk（[damage] 推 200 浮 50）
 ## 估：准备动作期间霸体；眩晕用延长硬直模拟。
+## 特效：effect/countershoot/hand（双手闪光 3×60ms）在准备动作开始时播；countershoot/shoot（枪口火光 4×80ms）
+##       在 countershootshoot 第 1 帧（两侧攻击框出现）前后两侧枪口各播一次。两个特效 ani 都以脚底为原点，
+##       原版由程序放到手 / 枪口处，这里按身体图估位置（HAND_FX / MUZZLE_FRONT / MUZZLE_BACK，估）。
+
+const FX_HAND := "character/gunner/effect/animation/countershoot/hand.ani"
+const FX_SHOOT := "character/gunner/effect/animation/countershoot/shoot.ani"
+const HAND_FX := Vector2(20, 105)        # 估：准备姿势双手在胸前
+const MUZZLE_FRONT := Vector2(85, 105)   # 估：前手枪口
+const MUZZLE_BACK := Vector2(-55, 100)   # 估：后手枪口（特效左右镜像）
 
 
 func setup() -> void:
@@ -35,6 +44,7 @@ func on_start() -> void:
 	var a: DnfAni = play("countershootready")
 	a.speed *= prop(2, 100.0) / 100.0
 	owner.super_armor_ms = a.total_ms() / a.speed   # 估
+	owner.fx_once({"ani": FX_HAND, "dx": HAND_FX.x, "dy": HAND_FX.y})
 
 
 func on_ani_end() -> void:
@@ -44,6 +54,12 @@ func on_ani_end() -> void:
 		set_attack("countershoot", prop(1))
 	else:
 		finish()
+
+
+func on_frame(i: int, _f: Dictionary) -> void:
+	if phase == 1 and i == 1:
+		owner.fx_once({"ani": FX_SHOOT, "dx": MUZZLE_FRONT.x, "dy": MUZZLE_FRONT.y})
+		owner.fx_once({"ani": FX_SHOOT, "dx": MUZZLE_BACK.x, "dy": MUZZLE_BACK.y, "mirror": true})
 
 
 func on_hit(t, _info: DnfAttackInfo, _dmg: int) -> void:

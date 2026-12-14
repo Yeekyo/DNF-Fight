@@ -13,6 +13,11 @@ extends "res://dnf/mage_elementalist/mage_skill.gd"
 
 const CURSOR_X := 100.0       # 估
 const CURSOR_SPEED := 400.0   # 估：px/s
+const FX := "character/mage/effect/animation/"
+## 画面：游标期间在游标处常驻 thunderstrikearea（左上 1/4 椭圆，四向镜像拼整圈，贴地）；
+##       每落一道闪电在手上播 thunderstrikeblast（电光爆散，与读条手上的 thunderstrikecast 同图）。
+
+var _ring: Array = []
 
 
 func setup() -> void:
@@ -33,6 +38,7 @@ func on_release() -> void:
 	vars["cur_ms"] = 0.0
 	vars["next_ms"] = 0.0
 	owner.inp.consume(K.ATTACK)
+	_ring = ground_ring(vars["cursor"], FX + "thunderstrikearea.ani")
 
 
 func on_custom_ani_end() -> void:
@@ -54,6 +60,7 @@ func on_tick(dt: float) -> void:
 		c.x = clampf(c.x, owner.world.stage_rect.position.x, owner.world.stage_rect.end.x)
 		c.y = clampf(c.y, owner.world.stage_rect.position.y, owner.world.stage_rect.end.y)
 	vars["cursor"] = c
+	move_ring(_ring, c)
 	var timeout := float(vars["cur_ms"]) >= sd(8, 2000.0)
 	var want := false
 	if owner.inp.pressed(K.ATTACK):
@@ -69,7 +76,13 @@ func _bolt(at: Vector3) -> void:
 	vars["left"] = int(vars["left"]) - 1
 	vars["next_ms"] = sd(7, 200.0)
 	var stun := full_charge()
+	owner.fx_once({"ani": FX + "thunderstrikeblast.ani"})
 	spawn_at("po/thunderstrike", Vector3(at.x, at.y, 0), owner.facing, {"pct": by_charge(prop(0), prop(1)),
 		"on_hit": func(_o, t, _d):
 			if stun:
 				try_status(t, prop(4, 100.0), "stun", prop(5, 2.7) * 1000.0)})
+
+
+func on_end(interrupted: bool) -> void:
+	super.on_end(interrupted)
+	kill_ring(_ring)

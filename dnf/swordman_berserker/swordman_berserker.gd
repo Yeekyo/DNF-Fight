@@ -35,6 +35,14 @@ func on_attack_hit(target, info: DnfAttackInfo, dmg: int, from_object = null) ->
 	super.on_attack_hit(target, info, dmg, from_object)
 	if from_object == null and info != null and info.source.begins_with("attack") and _frenzy_on():
 		skill("frenzy").on_basic_hit(target)
+	var hb = skill("hellbenter")
+	if hb != null:
+		hb.on_owner_hit(target)   # 魔狱血刹吸收血气（吸收状态中任意命中）
+
+
+func hellbenter_absorbing() -> bool:
+	var hb = skill("hellbenter")
+	return hb != null and hb.absorbing
 
 
 ## 血之狂暴对嗜魂之手 / 怒气爆发 / 十字斩的加成：施放时减冷却，技能期间 damage_pct 加成（技能结束后生成物的伤害不含加成，估）。

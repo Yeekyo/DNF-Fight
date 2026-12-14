@@ -178,6 +178,7 @@ func start_round() -> void:
 	world.draw_debug = false
 	add_child(world)
 	world.set_physics_process(false)    # 由本节点逐帧调用 step()（必须在 add_child 之后，ready 时会被重新打开）
+	world.shake.connect(shake_for)
 	_world_created()
 	world.set_map(map)
 	var r: Rect2 = world.stage_rect
@@ -610,6 +611,9 @@ func _hit_effect(info: DnfAttackInfo, target: DnfCharacter, attacker, big: bool)
 func _on_hit_resolved(hit: Dictionary) -> void:
 	var t: DnfCharacter = hit["target"]
 	var p := Vector2(t.pos.x + 30.0, t.pos.y - t.pos.z - 130.0)
+	if hit.get("miss", false):   # MISS（DnfWorld.roll_miss）：原版客户端没有 MISS 文字图（combo / digit 图集里都没有），用文字
+		fx.spawn("text", p, Color("#e0e0e0"), "MISS")
+		return
 	if hit.get("guard", false) or hit["blocked"]:
 		fx.spawn("text", p, Color("#9fe0ff"), "格挡")
 		p.y -= 20.0
@@ -667,6 +671,17 @@ func shake(v: float) -> void:
 	shake_amt = maxf(shake_amt, v)
 
 
+## 技能震屏（DnfWorld.request_shake）：原版强度 1~5 × SHAKE_PX_PER_LEVEL 像素，持续 ms 内保持幅度，结束后按原衰减收尾。
+const SHAKE_PX_PER_LEVEL := 2.0   # 估：原版强度 5 ≈ 10px（与 KO 震屏同级）
+var _shake_hold_px := 0.0
+var _shake_hold_ms := 0.0
+
+
+func shake_for(level: float, ms: float) -> void:
+	_shake_hold_px = maxf(_shake_hold_px, level * SHAKE_PX_PER_LEVEL)
+	_shake_hold_ms = maxf(_shake_hold_ms, ms)
+
+
 func _update_camera(snap: bool) -> void:
 	# 原版：镜头只跟随自己的角色（P1），对手可以出屏（地图可走宽 1120~1792，均大于一屏 800）。
 	# 本地双人同屏也按原版跟 P1（用户 2026-12-12 确认“严格按原版”）。
@@ -682,6 +697,11 @@ func _update_camera(snap: bool) -> void:
 		var ty := clampf(mid_y + stage_y - CAM_FOCUS_Y, 0.0, max_y)
 		cam_y = ty if snap else lerpf(cam_y, ty, 0.08)
 	var off := Vector2.ZERO
+	if _shake_hold_ms > 0.0:
+		_shake_hold_ms -= get_process_delta_time() * 1000.0
+		shake_amt = maxf(shake_amt, _shake_hold_px)
+		if _shake_hold_ms <= 0.0:
+			_shake_hold_px = 0.0
 	if shake_amt > 0.1:
 		off = Vector2(randf_range(-1, 1), randf_range(-1, 1)) * shake_amt
 		shake_amt *= 0.85

@@ -56,6 +56,10 @@ func _bloom(at: Vector3) -> void:
 	var rng := prop(7 + stage, [438.0, 584.0, 730.0][stage - 1])
 	var p := spawn("nenflowerblast", Vector3.ZERO, {"pct": pct, "max_hits": 1})
 	p.pos = at
+	p.mirror_main = true   # blast 图只有左半张（右缘正好在原点，×2 后宽 208 ≈ 攻击框 408 的一半），右半由镜像补上
 	owner.scale_object_boxes(p, rng / 730.0, 1.0, 1.0)
 	if owner.world != null:
-		owner.world.play_fx(FX + "line.ani", at, owner.facing, {"ground": true})
+		# 光线 line 与上方延伸段 linetile 成对（etc motion），图同样只有左半张：两个朝向各播一次拼成整张
+		for face in [1, -1]:
+			owner.world.play_fx(FX + "line.ani", at, face, {"ground": true})
+			owner.world.play_fx(FX + "linetile.ani", at, face, {"ground": true})

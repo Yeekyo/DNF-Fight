@@ -40,6 +40,7 @@ func on_update(_dt: float) -> void:
 			owner.ani.set_frame(5)
 			_held_at = t_ms
 			owner.fx_once({"ani": U.FX + "grabexplosion1.ani"})
+			owner.fx_once({"ani": U.FX + "grabexplosion2.ani"})   # 与 grabexplosion1 成对（同时长的火焰层）
 	elif phase == 0 and i >= 4:
 		phase = 3
 		owner.ani.set_frame(9)

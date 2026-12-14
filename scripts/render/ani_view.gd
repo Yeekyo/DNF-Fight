@@ -111,7 +111,8 @@ func _process(delta: float) -> void:
 ## 异常状态：状态动画 / 粒子（StatusFx 子节点）+ 角色效果层（非叠加图层换成 StatusFx 的着色材质）。
 func _update_status(st, delta: float) -> void:
 	if _status_fx == null:
-		if st.effects.is_empty():
+		var el = source.get("effect_layer")
+		if st.effects.is_empty() and (el == null or el.is_empty()):
 			return
 		_status_fx = StatusFx.new()
 		add_child(_status_fx)
@@ -120,8 +121,9 @@ func _update_status(st, delta: float) -> void:
 	_single.set_effect(m)
 	for l in _layers:
 		l.set_effect(m)
-	for x in _als:   # 技能特效是原版程序另外生成的对象，不受角色效果层影响
-		x["node"].set_effect(null if x["e"].get("skill_fx", false) else m)
+	for x in _als:   # 技能特效是原版程序另外生成的对象，不受角色效果层影响；标了 body 的（手里的武器）除外
+		var fx_only: bool = x["e"].get("skill_fx", false) and not x["e"].get("body", false)
+		x["node"].set_effect(null if fx_only else m)
 
 
 func refresh() -> void:

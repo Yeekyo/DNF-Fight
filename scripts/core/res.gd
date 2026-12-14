@@ -35,6 +35,8 @@ func find_root() -> String:
 	cands.append(exe_dir.path_join("../Resources/assets_gen").simplify_path())
 	# 导出的 Windows 版：<名称>.exe 同目录下的 assets_gen（export_win.sh）
 	cands.append(exe_dir.path_join("assets_gen"))
+	# 单文件 Windows 版：assets_gen 合并进 exe 内嵌的 pck
+	cands.append("res://assets_gen")
 	cands.append(ProjectSettings.globalize_path("res://assets_gen"))
 	for c in cands:
 		if DirAccess.dir_exists_absolute(c) and FileAccess.file_exists(c.path_join("manifest.json")):

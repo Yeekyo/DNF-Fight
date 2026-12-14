@@ -3,3 +3,8 @@
 passiveobject/character/fighter/roarstun.obj
 # 螺旋念气场：念气场本体 + 前景 / 黑场 / 爆炸动作
 passiveobject/character/fighter/energyfield.obj
+# 雷霆背摔：背摔摔地后落下的闪电（动画在 passiveobject/common/animation/thunderbolt）
+passiveobject/character/fighter/thunderbolt.obj
+# 蓄念炮：蓄满的念气波攻击信息 + 命中爆光（energyball.obj 的 [etc attack info] 未被收录）
+passiveobject/character/fighter/attackinfo/energyballcharge.atk
+passiveobject/character/fighter/animation/energyballchargehit.ani

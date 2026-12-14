@@ -6,7 +6,7 @@ extends "res://dnf/mage_witch/witch_skill.gd"
 ##   混乱几率 sd(4)×0.1%（10%）。[static data]：sd(0) 旋转时间 1000ms、sd(1) 多段间隔 200ms、sd(5) 混乱 3000ms、
 ##   sd(6) 下降速度 350（以上几项按名称推测，估）。
 ## 动作：broomspinready（起手）→ broomspindelay（慢转，循环带攻击框）/ broomspinattack（连按后的快转）→ 落地 broomspintumble；
-##   atk broomspin（光属性）；冲击波 po/broomspincrash；光效 effect/broomspin/ready、attack。
+##   atk broomspin（光属性）；冲击波 po/broomspincrash；光效 effect/broomspin/ready、delay（慢转）/ attack（快转）。
 ## 实现：空中悬停旋转 sd(0)ms，每 sd(1)ms 重置命中（连按 Z 后间隔减半并换快转动作），之后以 sd(6) 下降，落地出冲击波。
 ##   在地面被强制施放（AI / 测试）时先抬到 LIFT_Z（估）。“感电 Lv 增加”未做。
 
@@ -55,7 +55,8 @@ func _spin_motion() -> void:
 	play("animation/broomspinattack" if _fast else "animation/broomspindelay")
 	owner.ani.loop = true
 	set_attack("attackinfo/broomspin", lv(0, 31.0))
-	owner.set_buff_fx("broomspin", {"loop": [{"ani": FX + "broomspin/attack.ani"}]})
+	# 慢转 broomspindelay 配 effect/broomspin/delay（同 200ms 两帧），连按后的快转配 attack
+	owner.set_buff_fx("broomspin", {"loop": [{"ani": FX + ("broomspin/attack.ani" if _fast else "broomspin/delay.ani")}]})
 
 
 func on_update(dt: float) -> void:

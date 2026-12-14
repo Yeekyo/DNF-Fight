@@ -26,6 +26,8 @@ var level := 1
 var data := {}
 var steps: Array = []          # 解析后的指令
 var cooldown_ms := 0.0
+## 原版 skl [shake screen]：本次施放首次命中时由内核震屏（DnfCharacter.on_attack_hit）。技能自己控制震屏时机时设为 false。
+var auto_shake := true
 var active := false
 var t_ms := 0.0
 var phase := 0

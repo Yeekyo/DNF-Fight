@@ -10,6 +10,10 @@ extends "res://dnf/gunner_launcher/launcher_skill.gd"
 
 const MUZZLE := Vector3(80, 0, 70)   # 估
 const SPEED := 700.0                  # 估
+## 开火特效：effect/cannonball/shoot1（炮口爆焰 5×70ms）+ shoot2 / shoot3（炮口冲击环 150ms）。ani 以脚底为原点，
+## 原版由程序放到炮口；这里放在 MUZZLE 稍后（冲击环在炮口、火焰向前，估）。用 fx_once 跟随本体，不按技能过滤 skill_fx，
+## 免得和共用 subweaponfrontonce2 的激光炮 / 反坦克炮冲突。
+const SHOOT_FX := ["cannonball/shoot1", "cannonball/shoot2", "cannonball/shoot3"]
 
 
 func on_start() -> void:
@@ -22,6 +26,8 @@ func on_ani_end() -> void:
 
 
 func on_fire() -> void:
+	for rel in SHOOT_FX:
+		owner.fx_once({"ani": fx_path(rel), "dx": MUZZLE.x - 10.0, "dy": MUZZLE.z})
 	var full := prop(2, 0.0) <= 0.0
 	var pct := prop(1, 257.0) if full else prop(0, 184.0)
 	var rng := sd(3, 500.0) if full else prop(4, 250.0)

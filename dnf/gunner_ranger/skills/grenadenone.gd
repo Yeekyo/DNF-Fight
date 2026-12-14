@@ -58,3 +58,5 @@ func _grenade_update(o, _dt: float) -> void:
 	info.power(0.0, prop(1, 170.0))
 	info.source = key
 	o.info = info
+	# 原版 [etc motion] BombFloorDodge 与 BombFloorNormal 成对：dodge 层带判定，normal 层是爆炸本体画面（同 grenade_base.gd）
+	o.world.play_fx("passiveobject/character/gunner/animation/grenadenonebombfloornormal.ani", o.pos, o.facing)

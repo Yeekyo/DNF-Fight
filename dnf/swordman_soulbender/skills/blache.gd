@@ -72,6 +72,7 @@ var vars_bite := 266.0
 func _blache_update(o) -> void:
 	if o.ani != null and o.ani.index >= 9 and not o.vars.get("bite", false):
 		o.vars["bite"] = true
+		o.fx_once({"ani": SWAMP + "bite.ani"})   # 合上大颚时的咬合蓝光（3×90ms，估：进入 body1 第 9 帧时播）
 		var info := DnfAttackInfo.from_file(owner.cid, "po/attackinfo/blachefinal")
 		info.power(0.0, vars_bite)
 		info.source = key

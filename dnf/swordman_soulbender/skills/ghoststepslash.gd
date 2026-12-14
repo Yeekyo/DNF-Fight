@@ -12,6 +12,7 @@ extends DnfSkill
 
 const HOLD_MS := 1000.0     # 估：禁锢时间
 const FX := "character/swordman/effect/animation/ghoststepslash/"
+const GS_FX := "character/swordman/effect/animation/ghoststep/"
 
 var _start := Vector3.ZERO
 
@@ -29,6 +30,29 @@ func on_start() -> void:
 	owner.vel = Vector3.ZERO
 	phase = 0
 	play("ghoststepslashready")
+	_hide_stay()
+
+
+## 起手动作 ghoststepslashready 叠加的 ghoststep/slashready1/2（skill_fx）是同一个鬼影的出招姿势，
+## 凭依常驻鬼影 stay1/2 同时显示会出现两个鬼影：鬼影闪期间暂时撤掉凭依特效，结束后恢复（估）。
+## 撤销 buff_fx 会播它的 end（disappear 消失动画），这里先就地去掉 end 再撤销，避免鬼影闪起手时播“消失”。
+func _hide_stay() -> void:
+	var spec = owner.buff_fx.get("ghoststep", null)
+	if spec is Dictionary:
+		vars["stay_hidden"] = true
+		spec.erase("end")
+		owner.clear_buff_fx("ghoststep")
+
+
+func _restore_stay() -> void:
+	if not vars.get("stay_hidden", false):
+		return
+	vars["stay_hidden"] = false
+	var gs = owner.skill("ghoststep")
+	if gs != null and gs.possessed():   # 凭依期间才恢复（不重播 appear 出现动画）
+		owner.set_buff_fx("ghoststep", {
+			"loop": [{"ani": GS_FX + "stay1.ani"}, {"ani": GS_FX + "stay2.ani"}],
+			"end": [{"ani": GS_FX + "disappear1.ani"}, {"ani": GS_FX + "disappear2.ani"}]})
 
 
 func on_ani_end() -> void:
@@ -43,6 +67,10 @@ func on_ani_end() -> void:
 	owner.vel.x = 0.0
 	_slash()
 	finish()
+
+
+func on_end(_interrupted: bool) -> void:
+	_restore_stay()
 
 
 func _slash() -> void:

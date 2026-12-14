@@ -8,6 +8,7 @@ extends DnfSkill
 ##   2) animation/suplex（5 帧 200/100/100/100/300ms）：把目标从身前举过头顶摔到身后（每帧的举起位置为估值）。
 ##   3) 第 4 帧摔地：release_target 结算 attackinfo/suplex（改为击倒 + 小浮空，投技无视霸体），
 ##      同时在落点生成 po/suplexsub 冲击波（固定伤害 prop(2)，被摔的目标不会再吃冲击波）。
+##   4) 学了雷霆背摔（thundersuplex，仅气功师）时，摔地后在目标处落下闪电（见 dnf/fighter_nenmaster/skills/thundersuplex.gd）。
 
 const U := preload("res://dnf/fighter_striker/striker_util.gd")
 ## 估：suplex 每帧被抓目标相对自己的位置（x 前为正, y, z）
@@ -58,6 +59,9 @@ func _slam() -> void:
 	owner.release_target(t, info)
 	var wave := spawn("suplexsub", Vector3(HOLD[4].x, 0, 0), {"pct": 0.0, "fixed": prop(2, 192.0), "max_hits": 1})
 	wave.hit_count[t.get_instance_id()] = 1  # 被摔的目标不再吃冲击波
+	var ts = owner.skill("thundersuplex")
+	if ts != null and ts.has_method("strike"):
+		ts.strike(t)
 
 
 func on_ani_end() -> void:

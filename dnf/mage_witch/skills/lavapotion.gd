@@ -38,6 +38,7 @@ func on_release() -> void:
 
 func _land(at: Vector3, res: String) -> void:
 	owner.world.play_fx(FX + "lavapotion/%s_n.ani" % res, at, owner.facing)
+	owner.world.play_fx(FX + "lavapotion/%s_d.ani" % res, at, owner.facing)   # 同帧同位置的加色发光层
 	if res == FAIL:
 		var e := spawn("po/lavapotionfireexplosion", Vector3.ZERO, {"pct": 0.0, "fixed": lv(2, 395.0), "max_hits": 1})
 		e.pos = at

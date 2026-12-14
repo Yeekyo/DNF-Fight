@@ -9,6 +9,10 @@ extends DnfSkill
 ##   第 2~3 帧向前冲（速度 sd2~sd3 px/s）。
 ## 估：冲撞速度含义、未按住时立即出招。
 
+## 特效：肩撞火焰 shouldertackle.ani 由 skill_fx 挂在身体第 2 帧；命中时在目标处播 shouldertacklehit。
+const HIT_FX := "character/fighter/effect/animation/shouldertacklehit.ani"
+const HIT_DZ := 45.0   # 估：命中图以原点为中心，放在目标身体中部
+
 var _charge := 0.0
 var _released := false
 
@@ -54,3 +58,9 @@ func on_ani_end() -> void:
 
 func on_end(_interrupted: bool) -> void:
 	owner.vel.x = 0.0
+
+
+func on_hit(target, _info, _dmg) -> void:
+	if owner.world != null and target != null:
+		var at: Vector3 = target.pos + Vector3(0, 0, HIT_DZ)
+		owner.world.play_fx(HIT_FX, at, owner.facing, {})

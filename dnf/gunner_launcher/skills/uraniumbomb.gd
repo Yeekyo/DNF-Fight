@@ -45,6 +45,9 @@ func _explode(o) -> void:
 	o.hit_count.clear()
 	o.world.play_fx("passiveobject/character/gunner/animation/uraniumbomb/floor_normal.ani", o.pos, o.facing, {"ground": true})
 	o.world.play_fx("passiveobject/character/gunner/animation/uraniumbomb/cloud_normal.ani", o.pos, o.facing)
+	# 原版 [etc motion] cloud / floor 各有 normal + dodge（叠加发光）两层，同时播（只补画面，判定仍用上面的程序框）
+	o.world.play_fx("passiveobject/character/gunner/animation/uraniumbomb/floor_dodge.ani", o.pos, o.facing, {"ground": true})
+	o.world.play_fx("passiveobject/character/gunner/animation/uraniumbomb/cloud_dodge.ani", o.pos, o.facing)
 	var me = self
 	o.on_hit_cb = func(_o, target, _d):
 		me.try_status(target, me.prop(3, 44.5), "lightning", me.prop(4, 3.0) * 1000.0, {"dmg": me.prop(5, 10.0)})

@@ -7,3 +7,6 @@ passiveobject/character/swordman/attackinfo/vaneslashfinal.atk
 passiveobject/character/swordman/bluntmasterysub.obj
 # 魔狱血刹：最后爆炸（hellbenterfinish.obj 的 etc attack info）
 passiveobject/character/swordman/attackinfo/hellbenterfinishfinal.atk
+# 怒气爆发：原版物件 skl 里没有引用（名字分别是“怒气爆发 主要 / 隐藏”）。presub = 施放时脚下冲击环（浮空），blastblood = 法阵 + 1s 后血柱
+passiveobject/character/swordman/blastblood.obj
+passiveobject/character/swordman/blastbloodpresub.obj

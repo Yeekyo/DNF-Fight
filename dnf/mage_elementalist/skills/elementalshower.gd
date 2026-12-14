@@ -16,6 +16,10 @@ extends "res://dnf/mage_elementalist/mage_skill.gd"
 const ELEMS := ["fire", "water", "light", "dark"]
 const CIRCLE_X := 100.0  # 估
 const END_WAIT_MS := 1700.0  # 最终结晶落地+停留+爆炸的大致时间（0.5+1.1+0.1）
+## 画面：引导期间在魔法阵位置常驻 elementalshowerarea（与天雷游标同图，左上 1/4 椭圆，四向镜像拼整圈，贴地），技能结束时撤掉。
+const AREA_FX := "character/mage/effect/animation/elementalshowerarea.ani"
+
+var _ring: Array = []
 
 
 func setup() -> void:
@@ -34,6 +38,7 @@ func on_release() -> void:
 	vars["ch_ms"] = 0.0
 	vars["wave_ms"] = 0.0
 	vars["final"] = -1.0
+	_ring = ground_ring(vars["circle"], AREA_FX)
 
 
 func on_custom_ani_end() -> void:
@@ -53,6 +58,7 @@ func on_tick(dt: float) -> void:
 		c.x = clampf(c.x, r.position.x, r.end.x)
 		c.y = clampf(c.y, r.position.y, r.end.y)
 	vars["circle"] = c
+	move_ring(_ring, c)
 	vars["ch_ms"] = float(vars["ch_ms"]) + dt
 	if float(vars["final"]) < 0.0:
 		vars["wave_ms"] = float(vars["wave_ms"]) - dt
@@ -106,3 +112,4 @@ func _crystal(o, e: String, exp_pct: float) -> void:
 func on_end(interrupted: bool) -> void:
 	super.on_end(interrupted)
 	owner.super_armor_ms = 0.0
+	kill_ring(_ring)

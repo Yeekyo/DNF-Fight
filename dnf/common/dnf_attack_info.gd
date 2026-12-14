@@ -7,7 +7,7 @@ extends RefCounted
 ##   [attack direction] hit horizon/down/lift up → direction（受击动作方向，lift_up 会把地面目标挑起）
 ##   [push aside] / [lift up]             → 水平推力 / 浮空力
 ##   [damage bonus]                       → 普攻等的额外百分比（-15 表示 85%）
-##   [ignore weight] / [ignore super armor] / [bounce] / [force hit stun time] / [stuck] …
+##   [ignore weight] / [ignore super armor] / [bounce] / [force hit stun time] / [stuck]（命中修正）…
 ## 技能代码在运行时填入 power_pct / power_fixed（来自 skl [level info] 的决斗场数值），
 ## 原版也是程序在运行时覆盖 atk 的威力，.atk 本身不带技能百分比。
 
@@ -28,7 +28,10 @@ var ignore_weight := false
 var ignore_super_armor := false
 var bounce := false
 var force_hit_stun_ms := -1.0
-var stuck_ms := 0.0
+var stuck_ms := 0.0          # 命中时目标额外定身 ms（技能脚本设置；原版 .atk 没有这一项）
+## 原版 .atk [stuck]（生成数据里叫 stuck_time）：命中修正，% 单位，负 = 更准（抓取 / 必中类 −1000，见 DnfConst 命中 / 回避段）。
+## 以前误当成定身时间（数据里全是负数，从未生效），现在只参与 MISS 判定（DnfWorld.miss_chance）。
+var stuck := 0.0
 var hit_wav := ""
 var status := {}            # 异常状态参数原样保存：burn/freeze/stun/lightning/...
 
@@ -66,8 +69,7 @@ static func from_dict(d: Dictionary) -> DnfAttackInfo:
 	a.bounce = int(d.get("bounce", 0)) != 0
 	if d.has("force_hit_stun_time"):
 		a.force_hit_stun_ms = float(d["force_hit_stun_time"])
-	if d.has("stuck_time") and float(d["stuck_time"]) > 0:
-		a.stuck_ms = float(d["stuck_time"])
+	a.stuck = float(d.get("stuck_time", 0.0))
 	a.hit_wav = str(d.get("hit_wav", ""))
 	for k in ["stun", "burn", "blind", "lightning", "poison", "freeze", "slow", "hold", "curse", "sleep", "bleeding", "weakness"]:
 		if d.has(k):

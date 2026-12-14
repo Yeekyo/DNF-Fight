@@ -9,11 +9,24 @@ extends DnfSkill
 ## obj：po/waveeyeclaw（天照：claw1 → claw2，最后一击 waveeyeclawfinal）、po/waveeyespear（闪枪：spearappear → spearattack）、
 ##      po/waveeyewheel（刺轮：wheelappear → wheelloop 多段）、po/waveeye（结束时 finishhit 大范围爆炸）
 ## 行为：开眼后 prop(0) 秒内：
-##   - 自身周围 prop(6) 内的敌人攻速 −prop(7)%（命中率降低：内核无命中判定，未做）；
+##   - 自身周围 prop(6) 内的敌人攻速 −prop(7)%；prop(4) 内的敌人命中率 −prop(5)%（mods.hit_pct，进入 DnfWorld.miss_chance；
+##     决斗场 [stuck rate] 0.5 → 同武器对打时 MISS 约 2.8 × 0.5 = 1.4%，再加对手武器 [stuck]）。范围为椭圆：横 prop(4)、纵深一半（估，
+##     与攻速范围同一写法）；每 AURA_MS 刷新一次短时减益，离开领域后约 0.75 秒失效；
 ##   - 普攻 1~3 击换成 waveeyeattack，变为无属性魔法攻击（swordman_asura.gd start_attack）；
 ##   - 波动剑变异（估的对应关系）：爆炎 → 天照、邪光斩 → 光翼、冰刃 → 闪枪、地裂 → 刺轮，冷却换成变异技的冷却；
 ##   - 结束时天眼爆炸 prop(15)。开眼动作期间霸体。
 ## 估：变异对应关系、天照 / 闪枪出现在前方最近敌人处（找不到则身前 FRONT_X）、刺轮速度与持续、领域光效挂点。
+## 画面（2026-12-14 对照录像 阿修罗.mp4 110~154s）：
+##   - 领域地面圈 aurarange1（黑）/ aurarange2（白）：floor_circle 只有左上四分之一，四向镜像拼整圈，贴地跟随角色；
+##     1 秒内从 0 长大后停在最后一帧保持到结束（末帧延迟 0 = 程序保持）。录像里暗圈全程保持深色，所以 aurarange1 固定黑色
+##     不透明（ani 末帧 alpha 0 在本引擎会让暗圈消失）；白圈长大时的亮环另播一遍（录像 112.1~112.4s 可见，估）。
+##   - 全屏变暗（原版 bottomlayer = monolayer 黑底放大到全屏）：录像量取背景亮度降到约 76%（160→121），约 0.75 秒淡入，
+##     画在地图之上、角色之下（DnfCharacter.screen_dim，ScreenFx 绘制）。middlebacklayer（暗红背景条）不画：原版按不透明
+##     全屏绘制会盖死地图，它的实际图层位置无法从录像确定（估）。
+##   - 结束序列（录像：红眼 148.3s、裂纹 150.6s、碎裂 152.1s，碎完约 0.3 秒恢复亮度）：结束前 EYE_LEAD_MS 背景各处
+##     依次睁开红眼 finisheyehorror1/2（停在睁眼帧直到碎裂）；结束前 CRACK_LEAD_MS 全屏裂纹 finishglass1/2；结束时
+##     玻璃碎裂（finishglassbreak + 大 / 小碎片 + 闪光粒子，原版 ptl waveeyefinishbigglass / smallglass / flash 的数量、
+##     速度、寿命），撤掉暗色遮罩。红眼位置、出现顺序、碎片中心按录像估。
 
 const U := preload("res://dnf/swordman_asura/asura_util.gd")
 const FRONT_X := 150.0
@@ -23,6 +36,19 @@ const AURA_MS := 500.0
 const WHEEL_SPEED := 160.0
 const WHEEL_LIFE := 2000.0
 const WHEEL_INTERVAL := 150.0
+const DIM_ALPHA := 0.25          # 录像量取：领域期间背景亮度约 76%
+const DIM_FADE_IN_MS := 750.0    # 录像量取：111.93→112.70s
+const DIM_FADE_OUT_MS := 300.0   # 录像：碎裂后约 0.3 秒恢复正常亮度
+const EYE_LEAD_MS := 3800.0      # 录像量取：第一只红眼 148.3s，碎裂 152.1s
+const EYE_SPREAD_MS := 600.0     # 录像：约 0.6 秒内红眼陆续睁开（估）
+const CRACK_LEAD_MS := 1500.0    # 录像量取：裂纹 150.6s
+## 红眼的屏幕位置（800×600，录像 149.9s 帧量取的大致分布：画面上半部背景区，约 20 只，估），按出现先后排列。
+const EYES := [Vector2(560, 10), Vector2(370, 10), Vector2(700, 40), Vector2(160, 30), Vector2(480, 45),
+	Vector2(290, 95), Vector2(570, 105), Vector2(60, 90), Vector2(760, 110), Vector2(420, 130),
+	Vector2(80, 150), Vector2(200, 175), Vector2(370, 185), Vector2(650, 175), Vector2(740, 230),
+	Vector2(150, 235), Vector2(280, 245), Vector2(520, 235), Vector2(50, 275), Vector2(600, 280), Vector2(720, 285)]
+const GLASS_AT := Vector2(0, 60)        # 裂纹图（rate 1.6 后约 820×445）锚点：录像 151.6s 裂纹中心约在屏幕 (380, 330)（估）
+const BREAK_AT := Vector2(400, 330)     # 碎裂中心（裂纹交汇处，估）
 
 
 func on_start() -> void:
@@ -48,26 +74,84 @@ func is_on() -> bool:
 func _activate() -> void:
 	var dur := prop(0, 40.0) * 1000.0
 	owner.status.add_buff("waveeye", dur, {})
-	owner.set_buff_fx("waveeye", {"loop": [{"ani": U.FX + "waveeye/aurarange1.ani", "ground": true},
-		{"ani": U.FX + "waveeye/aurarange2.ani", "ground": true}]})
+	owner.set_buff_fx("waveeye", {"start": _aura_fx()})
+	owner.screen_dim["waveeye"] = {"color": [0, 0, 0], "alpha": DIM_ALPHA, "fade_in_ms": DIM_FADE_IN_MS, "fade_out_ms": DIM_FADE_OUT_MS}
 	owner.status.add_timer(AURA_MS, _aura)
+	owner.status.add_timer(maxf(0.0, dur - EYE_LEAD_MS), _eyes)
+	owner.status.add_timer(maxf(0.0, dur - CRACK_LEAD_MS), _cracks)
 	owner.status.add_timer(dur, _finish)
 
 
-## 领域：周围的敌人攻速降低（每 AURA_MS 刷新一次短时减益）。
+## 领域地面圈：四个象限（mirror 左右、vflip 上下）× 黑圈 / 白圈，长大后停在最后一帧（hold）；另播一遍不透明的白色亮环。
+func _aura_fx() -> Array:
+	var out: Array = []
+	for q in [[false, false], [true, false], [false, true], [true, true]]:
+		out.append({"ani": U.FX + "waveeye/aurarange1.ani", "ground": true, "hold": true, "mirror": q[0], "vflip": q[1],
+			"rgba": [0, 0, 0, 255]})
+		out.append({"ani": U.FX + "waveeye/aurarange2.ani", "ground": true, "hold": true, "mirror": q[0], "vflip": q[1]})
+		out.append({"ani": U.FX + "waveeye/aurarange2.ani", "ground": true, "mirror": q[0], "vflip": q[1],
+			"rgba": [255, 255, 255, 255]})
+	return out
+
+
+## 结束前：背景各处依次睁开红眼（eye_none 底图 + eye_ldodge 叠加发光），停在睁眼帧直到碎裂。
+func _eyes() -> void:
+	if not is_on() or owner.world == null or owner.state == DnfCharacter.State.DEAD:
+		return
+	for i in EYES.size():
+		var delay := EYE_SPREAD_MS * float(i) / float(EYES.size())
+		var o := {"layer": "back", "delay_ms": delay, "life_ms": EYE_LEAD_MS - delay + 100.0}
+		owner.world.play_screen_fx(U.PO + "waveeye/finisheyehorror2.ani", EYES[i], o)
+		owner.world.play_screen_fx(U.PO + "waveeye/finisheyehorror1.ani", EYES[i], o)
+
+
+## 结束前：全屏玻璃裂纹（finishglass1 普通 + finishglass2 叠加发光），保持到碎裂。
+func _cracks() -> void:
+	if not is_on() or owner.world == null or owner.state == DnfCharacter.State.DEAD:
+		return
+	for a in ["finishglass1.ani", "finishglass2.ani"]:
+		owner.world.play_screen_fx(U.PO + "waveeye/" + a, GLASS_AT, {"life_ms": CRACK_LEAD_MS + 50.0})
+
+
+## 结束：玻璃碎裂。数量 / 速度 / 寿命 / 透明度取原版 ptl（waveeyefinishbigglass / smallglass：各 15 个，速度 900±150，
+## 寿命 700ms，透明度 100→42%，生成范围 450×150；waveeyefinishflash：300ms 内生成，寿命 700ms，范围 640×400，重力 90）。
+func _shatter() -> void:
+	var w: DnfWorld = owner.world
+	var base := U.PO + "waveeye/"
+	w.play_screen_fx(base + "finishglassbreak.ani", BREAK_AT)
+	var big: Array = []
+	for i in 6:
+		big.append(base + "finishglassbigparticle%d.ani" % (i + 1))
+	var small: Array = []
+	for i in 4:
+		small.append(base + "finishglasssmallparticle%d.ani" % (i + 1))
+	w.play_screen_fx("", BREAK_AT, {"burst": {"anis": big, "count": 15, "area": [450, 150], "speed": [750, 1050],
+		"life_ms": 700.0, "fade": [1.0, 0.42], "gravity": 400.0}})   # 重力：录像碎片向下落（估）
+	w.play_screen_fx("", BREAK_AT, {"burst": {"anis": small, "count": 15, "area": [450, 150], "speed": [750, 1050],
+		"life_ms": 700.0, "fade": [1.0, 0.42], "gravity": 400.0}})
+	w.play_screen_fx("", Vector2(400, 300), {"burst": {"anis": [base + "finishflashparticle1.ani", base + "finishflashparticle2.ani"],
+		"count": 12, "area": [640, 400], "speed": [0, 150], "gravity": 90.0, "life_ms": 700.0, "delay_ms": 300.0}})   # 数量估
+
+
+## 领域：周围的敌人攻速降低、命中率降低（每 AURA_MS 刷新一次短时减益）。
 func _aura() -> void:
 	if not is_on():
 		return
 	var r := prop(6, 200.0)
 	for t in U.enemies_in(owner, owner.pos, r, r * 0.5):
 		t.status.add_buff("waveeye_slow", AURA_MS * 1.5, {"attack_rate": 1.0 - prop(7, 40.0) / 100.0}, true)
+	var rh := prop(4, 700.0)
+	for t in U.enemies_in(owner, owner.pos, rh, rh * 0.5):
+		t.status.add_buff("waveeye_blind", AURA_MS * 1.5, {"hit_pct": -prop(5, 2.8)}, true)
 	owner.status.add_timer(AURA_MS, _aura)
 
 
 func _finish() -> void:
 	owner.clear_buff_fx("waveeye")
+	owner.screen_dim.erase("waveeye")
 	if owner.world == null or owner.state == DnfCharacter.State.DEAD:
 		return
+	_shatter()
 	spawn("po/waveeye", Vector3.ZERO, {"motion": "po/animation/waveeye/finishhit", "pct": 0.0,
 		"fixed": prop(15, 252.0), "max_hits": 1})
 	for a in ["finisheye1.ani", "finisheye2.ani", "finisheyelight.ani"]:

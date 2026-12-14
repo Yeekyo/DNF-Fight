@@ -6,6 +6,9 @@ extends DnfSkill
 ## （受击前钩子 on_owner_pre_hit）。
 ## 不造成伤害（冒烟 hits=0 正常）。
 ## 估：格挡持续时间就是 ani 长度；“正面”判定 = 攻击者不在背后。
+## 特效：格挡成功时在投射物位置播 effect/bulletguardeffect（弹开闪光 5×80ms）。
+
+const FX_GUARD := "character/gunner/effect/animation/bulletguardeffect.ani"
 
 
 func on_start() -> void:
@@ -25,3 +28,6 @@ func on_owner_pre_hit(hit: Dictionary) -> void:
 	g.reaction = "none"
 	hit["info"] = g
 	hit["guard"] = true
+	var obj = hit["object"]
+	if owner.world != null and is_instance_valid(obj):
+		owner.world.play_fx(FX_GUARD, obj.pos, owner.facing)

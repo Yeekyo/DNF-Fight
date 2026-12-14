@@ -91,7 +91,7 @@ func update(src, st, delta: float) -> void:
 		_shock = SHOCK_MS
 	_last_hp = hp
 	_shock = maxf(0.0, _shock - dt) if fx.has("lightning") else 0.0
-	_update_layer(fx)
+	_update_layer(fx, src.get("effect_layer"))
 	_update_anis(fx, _top(src))
 	var frozen := fx.has("freeze")
 	if _was_frozen and not frozen:
@@ -105,7 +105,7 @@ func update(src, st, delta: float) -> void:
 
 
 # ------------------------------------------------------------------ 效果层
-func _update_layer(fx: Dictionary) -> void:
+func _update_layer(fx: Dictionary, skill_layer = null) -> void:
 	var m := -1
 	var col := Color(0, 0, 0, 0)
 	if fx.has("stone"):
@@ -123,6 +123,10 @@ func _update_layer(fx: Dictionary) -> void:
 		m = Mode.NONE; col = Color8(190, 0, 0); col.a = _shuttle(0.0, 90.0, _t, 300.0) / 255.0     # 估
 	elif fx.has("curse"):
 		m = Mode.NONE; col = Color8(40, 0, 60); col.a = 90.0 / 255.0                           # 估
+	if m < 0 and skill_layer is Dictionary and not skill_layer.is_empty():   # 技能常驻效果层（异常状态优先）
+		m = int(skill_layer.get("mode", Mode.NONE))
+		col = skill_layer.get("color", Color.WHITE)
+		col.a = float(skill_layer.get("alpha", 1.0))
 	active = m >= 0
 	if active:
 		mat.set_shader_parameter("mode", m)

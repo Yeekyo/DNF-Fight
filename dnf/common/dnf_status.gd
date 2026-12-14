@@ -14,7 +14,8 @@ extends RefCounted
 ##     无施加者（地图毒池等）不放大。召唤物施加时用召唤物自己的攻击力（已按 SUMMON_ATK_RATIO 折算）。
 ##   - 只给了等级（params.level）没给 dmg 时，按原版 etc/activestatustable.etc [active status power 1]（每级, 基础）
 ##     算出表里持续秒数内的总伤害，按秒分摊；这是原版的绝对值，不再放大（估：对“每级, 基础”的理解；地图毒池也走这条）。
-##   blind 失明：params.vision / hit 为减少视野、命中的百分比（AI 用；命中率暂未参与判定）
+##   blind 失明：params.vision / hit 为减少视野、命中的百分比（hit 计入 DnfCharacter.hit_rate，参与 MISS 判定）
+## 异常状态抗性：apply 时按 DnfCharacter.status_resist 抵抗（_resisted，估）。
 ## 同类状态重复施加时刷新时间，参数取较大值。
 ## 画面表现（效果层着色、状态动画、粒子）在 scripts/render/status_fx.gd，只读 effects。
 ##
@@ -46,6 +47,8 @@ func apply(kind: String, ms: float, params := {}, src = null) -> bool:
 		return false
 	if kind in LOCKS and owner.is_super_armor():
 		return false
+	if _resisted(kind, src):
+		return false
 	if kind in DOTS or kind == "lightning":
 		params = _scaled_dot_params(kind, ms, params, src)
 	var e: Dictionary = effects.get(kind, {})
@@ -67,6 +70,16 @@ func apply(kind: String, ms: float, params := {}, src = null) -> bool:
 		"stun", "freeze", "hold":
 			owner.on_locked(kind, ms)
 	return true
+
+
+## 异常状态抗性（估）：被施加时按 抗性 × 0.1% 的几率抵抗（1000 = 免疫，与原版怪物 [xxx resistance] 1000 = 免疫一致），
+## 等效于 实际几率 = 技能几率 × (1 − 抗性 / 1000)。抗性 = DnfCharacter.status_resist(kind)（全异常 status_resist + 单项 <kind>_resist）。
+## 原版 etc/activestatustable.etc 只有持续时间与威力表、没有抗性公式，这里按 DNF 常识估。自己给自己施加的不判；抗性为 0 时不消耗随机数。
+func _resisted(kind: String, src) -> bool:
+	if src == owner or not owner.has_method("status_resist") or owner.world == null:
+		return false
+	var r: float = owner.status_resist(kind)
+	return r > 0.0 and owner.world.roll(r / 10.0)
 
 
 ## 持续伤害数值换算（见文件头）。返回新字典，不改调用方的参数。
@@ -91,8 +104,8 @@ func _scaled_dot_params(kind: String, ms: float, params: Dictionary, src) -> Dic
 static func _src_attack(src) -> float:
 	if src == null or not is_instance_valid(src) or not src.has_method("stat"):
 		return 0.0
-	var phys: float = src.stat("physical attack") * (1.0 + float(src.mods.get("phys_atk_pct", 0.0)) / 100.0)
-	var mag: float = src.stat("magical attack") * (1.0 + float(src.mods.get("mag_atk_pct", 0.0)) / 100.0)
+	var phys: float = src.stat("physical attack") * (1.0 + src.atk_pct(false) / 100.0)
+	var mag: float = src.stat("magical attack") * (1.0 + src.atk_pct(true) / 100.0)
 	return maxf(phys, mag)
 
 

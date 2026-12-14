@@ -52,7 +52,9 @@ func on_ani_end() -> void:
 		info.power(prop(0, 410.0))
 		info.source = key
 		owner.release_target(target, info)
-		var p := spawn("po/pokethrowsub", BACK, {"pct": 0.0, "fixed": prop(1, 246.0)})
+		# 寿命放到 540ms：叠加层 pokethrowsub2（碎石，obj_overlays）总长 537ms，比主动画 pokethrowsub1（295ms）长；
+		# 主动画最后一帧无攻击框，延长寿命不增加判定时间
+		var p := spawn("po/pokethrowsub", BACK, {"pct": 0.0, "fixed": prop(1, 246.0), "life_ms": 540.0})
 		if p.info != null:
 			p.info.power(0.0, prop(1, 246.0))
 	target = null

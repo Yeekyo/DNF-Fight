@@ -4,7 +4,7 @@ extends DnfSkill
 ##       prop(3) = lv(4)×0.001 束缚 4.303 秒   prop(4) = lv(5) 束缚时附加伤害 13%（当前攻击力，未做）
 ## [static data] sd(0) = 1000：投网射程（估）
 ## ani：animation/throwweb（12 帧 1750ms：第 3~5 帧近身攻击框（甩出的网），第 6 帧 [SET FLAG] 1 = 网飞出）
-## obj：po/throwweb（天罗地网：13 帧 800ms 带攻击框；atk throwweb）；效果 throwwebnormal（身体）、throwwebshoot（发射）
+## obj：po/throwweb（天罗地网：13 帧 800ms 带攻击框；atk throwweb）；效果 throwwebnormal + throwweblineardodge（身体）、throwwebshoot（发射）
 ## 行为：甩网，近身攻击框命中的敌人和飞出的网命中的敌人按几率束缚；每个目标只吃一次（网跳过已被近身命中的目标）。
 ## 估：网的飞行速度 = 射程 / 网动画时长。
 
@@ -17,6 +17,7 @@ func on_start() -> void:
 	play("throwweb")
 	set_attack("attackinfo/throwweb", 0.0, prop(0, 257.0))
 	owner.fx_once({"ani": U.FX + "throwwebnormal.ani"})
+	owner.fx_once({"ani": U.FX + "throwweblineardodge.ani"})   # 与 throwwebnormal 成对的发光层（同帧时长，叠加混合）
 
 
 func on_frame(i: int, f: Dictionary) -> void:

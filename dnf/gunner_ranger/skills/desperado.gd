@@ -15,12 +15,15 @@ extends DnfSkill
 ## 攻击：冲击波 desperadocrash.atk 是 [none] 反应 + 挑起、[stuck] -1000（原版由程序把人挑起来），
 ##       这里改为 [down]，浮空力 CRASH_LIFT（估）；乱射用即时范围判定 + BulletRevolver.atk（[damage] 浮 150）。
 ## 估：开场无敌时间、各段判定框、空中起跳速度、乱射在动作内平均分布。
+## 特效：三段聚力的冲击光（effect/desperado/ready*crash）挂在身体动作上（data/skill_fx.json）；
+##       落地冲击 effect/desperado/burst（8×40ms）在 desperadoland 落地（第 3 帧保持帧结束）时在脚下播。
 
 const START_INVINCIBLE_MS := 700.0   # 估
 const CRASH_LIFT := 330.0            # 估
 const FRONT_BOX := [-40, -45, 0, 300, 90, 140]     # 估：前方乱射
 const AIR_BOX := [-220, -70, -160, 440, 140, 300]  # 估：空中四周乱射（含下方）
 const AIR_VZ := 620.0                # 估
+const FX_BURST := "character/gunner/effect/animation/desperado/burst.ani"
 
 var _shot: DnfAttackInfo
 var _air_shot: DnfAttackInfo
@@ -106,6 +109,7 @@ func on_frame(i: int, _f: Dictionary) -> void:
 	if phase == 4 and i == 3 and owner.is_grounded():
 		owner.ani.set_frame(4)
 		phase = 5
+		owner.fx_once({"ani": FX_BURST})
 
 
 func on_landed() -> void:
@@ -120,6 +124,7 @@ func on_landed() -> void:
 		owner.vel = Vector3.ZERO
 		owner.ani.set_frame(4)
 		phase = 5
+		owner.fx_once({"ani": FX_BURST})
 
 
 func on_end(_interrupted: bool) -> void:

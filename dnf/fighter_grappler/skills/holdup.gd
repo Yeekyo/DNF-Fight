@@ -12,6 +12,9 @@ extends DnfSkill
 const HOLD := Vector3(40, 0, 5)
 const HIT_FRAME := 1
 
+## 特效：抓住时跟随本体播 holdup/hit1；架住 / 肘击的 hit2 / hit3 由 skill_fx 挂在 holduphold / holduphit 身体动作上。
+const GRAB_FX := "character/fighter/effect/animation/holdup/hit1.ani"
+
 var _target = null
 
 
@@ -33,6 +36,7 @@ func on_update(_dt: float) -> void:
 			_target = t
 			phase = 1
 			play("holduphold")
+			owner.fx_once({"ani": GRAB_FX})
 	if _target != null:
 		owner.hold_target(_target, HOLD)
 

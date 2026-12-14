@@ -22,8 +22,14 @@ func grabbable(t, allow_air := false) -> bool:
 	return (allow_air or definite_grab_active()) and t.state in [State.AIR, State.HIT]
 
 
+## 抓轰炮（被动 grabcannon）：背摔 / 抛投 / 螺旋彗星落找不到可抓目标、但攻击框碰到了无法抓取的敌人时推开并造成伤害
+## （判定与结算在 skills/grabcannon.gd；背摔等复用散打的抓技也经由这里，无需改技能脚本）。
 func find_grab_target():
-	return find_grab_target_ex(false)
+	var t = find_grab_target_ex(false)
+	if t == null and has_skill("grabcannon"):
+		var gc = skill("grabcannon")
+		gc.try_cannon()
+	return t
 
 
 func find_grab_target_ex(allow_air: bool):

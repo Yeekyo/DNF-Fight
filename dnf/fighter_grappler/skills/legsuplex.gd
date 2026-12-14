@@ -90,6 +90,8 @@ func _slam() -> void:
 	var t = _target
 	_target = null
 	if t != null:
+		if owner.world != null:   # 砸地火花 legsuplexcrash（与 legsuplexroll 同一图集，以身体原点为锚）
+			owner.world.play_fx("character/fighter/effect/animation/legsuplexcrash.ani", owner.pos, owner.facing, {})
 		owner.hold_target(t, Vector3(HOLD.x, 0, 0))
 		var info := DnfAttackInfo.from_file(owner.cid, "attackinfo/legsuplexkick")
 		info.power(0.0, prop(0, 399.0) * (1.0 + (prop(2, 15.0) / 100.0 if _air else 0.0)))

@@ -75,14 +75,17 @@ func _place() -> void:
 	_furnace = spawn("po/heatingfurnace", Vector3(FURNACE_DX, 0, 0), {"life_ms": lv(0, 4000.0) + 2000.0,
 		"hp": lv(6, 15310.0) / maxf(0.01, sd(17, 50.0) / 100.0), "body_box": [-35, -12, 0, 70, 24, 90]})
 	_furnace.info = null
-	var loop := [{"ani": FURNACE + "foot_n_loop.ani"}, {"ani": FURNACE + "eye_n_loop.ani"}]
+	var loop := [{"ani": FURNACE + "eye_n_loop.ani"}]
 	if _res == GREAT:
-		loop += [{"ani": FURNACE + "great_d_up.ani"}, {"ani": FURNACE + "great_bulb.ani"}]
+		loop += [{"ani": FURNACE + "great_d_up.ani"}, {"ani": FURNACE + "great_d_up_fire.ani"}, {"ani": FURNACE + "great_bulb.ani"}]
 	elif _res == FAIL:
 		loop += [{"ani": FURNACE + "failed_smoke.ani"}]
 	else:
 		loop += [{"ani": FURNACE + "normal_d_up.ani"}]
 	_furnace.set_buff_fx("furnace", {"loop": loop})
+	# 炉脚：foot_n_startup（前 800ms 空帧 = body_n_startup 长度，800~1100ms 伸出炉脚）播完再循环 foot_n_loop。
+	# 不走 obj_overlays：主动画 800ms 时切到 body_n_loop 会撤掉挂在 body_n_startup 上的叠加层，炉脚还没出来就被清掉。
+	_furnace.set_buff_fx("foot", {"start": [{"ani": FURNACE + "foot_n_startup.ani"}], "loop": [{"ani": FURNACE + "foot_n_loop.ani"}]})
 	_furnace.on_update_cb = func(o, _dt) -> void:
 		if o.ani.finished and not o.vars.get("looping", false):
 			o.vars["looping"] = true

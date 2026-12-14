@@ -7,6 +7,8 @@ extends "res://dnf/mage_elementalist/mage_skill.gd"
 ## 原版：缓慢向前飞行的黑色球体，对接触的敌人每 0.5 秒造成一次暗属性伤害（说明：“攻击间隔为0.5秒”）。
 ## 实现：飞行期间停在保持帧，飞完射程后播放消散帧；同一目标命中间隔 500ms。
 ## 估：SPEED、发射位置/高度；读条/释放用 throw motion 3（cast1/cast2）。
+## 画面：蓝电环 void2 由 obj_overlays 叠加（与 void1 帧数 / delay 一致，含 10000ms 保持帧；脚本 hold 主动画时叠加层不同步，
+##       需要内核支持叠加层跟随主动画帧号，见提案 engine_needs）。
 
 const SPEED := 200.0   # 估：px/s
 const HIT_MS := 500.0  # 来自说明文字
@@ -37,6 +39,9 @@ func on_release() -> void:
 				else:
 					o.ani.set_frame(HOLD + 1)
 			if o.t_ms >= fly_ms:
-				o.vel = Vector3.ZERO,
+				o.vel = Vector3.ZERO
+			# 消散帧播完即移除（不留到 life_ms）：蓝电环叠加层 void2（obj_overlays）随物件一起撤掉，不在原地多停
+			if o.ani.finished:
+				o.kill(),
 	})
 	scale_obj_boxes(p, by_charge(prop(4, 134.0), prop(5, 161.0)) / 100.0)

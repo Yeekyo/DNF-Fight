@@ -119,6 +119,32 @@
     "skill": [
      "gatling"
     ]
+   },
+   {
+    "ani": "character/gunner/effect/animation/gatlinggunshootfront.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "gatling"
+   }
+  ],
+  "character/gunner/animation/buff.ani": [
+   {
+    "ani": "character/gunner/effect/animation/subweaponstuckdown/hand_effect.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "subweaponstuckdown"
+   },
+   {
+    "ani": "character/gunner/effect/animation/subweaponstuckdown/eye_effect.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "subweaponstuckdown"
+   },
+   {
+    "ani": "character/gunner/effect/animation/subweaponstuckdown/eye_ligit.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "subweaponstuckdown"
    }
   ],
   "character/priest/animation/antiairupper.ani": [
@@ -146,6 +172,16 @@
     "ani": "character/priest/effect/animation/repeatedsmash/swingrepeat.ani",
     "frame": 2,
     "skip": 140
+   },
+   {
+    "ani": "character/priest/effect/animation/repeatedsmash/crashrepeat1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/repeatedsmash/crashrepeat2.ani",
+    "frame": 0,
+    "skip": 0
    }
   ],
   "character/priest/animation/repeatedsmashfinal.ani": [
@@ -155,16 +191,76 @@
     "skip": 560
    }
   ],
-  "character/priest/animation/throwweaponswing.ani": [
+  "character/priest/animation/throwtalisman1.ani": [
    {
-    "ani": "character/priest/effect/animation/throwweapon/chargeswing.ani",
+    "ani": "character/priest/effect/animation/enteringnirvana1.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "enteringnirvana"
+   },
+   {
+    "ani": "character/priest/effect/animation/thunderbolttalisman/huda_throw_none1.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "thunderbolttalisman"
+   },
+   {
+    "ani": "character/priest/effect/animation/thunderbolttalisman/huda_throw_glow1.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "thunderbolttalisman"
+   }
+  ],
+  "character/priest/animation/throwtalisman2.ani": [
+   {
+    "ani": "character/priest/effect/animation/enteringnirvana2.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "enteringnirvana"
+   },
+   {
+    "ani": "character/priest/effect/animation/thunderbolttalisman/huda_throw_none2.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "thunderbolttalisman"
+   },
+   {
+    "ani": "character/priest/effect/animation/thunderbolttalisman/huda_throw_glow2.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "thunderbolttalisman"
+   }
+  ],
+  "character/priest/animation/bluedragon1.ani": [
+   {
+    "ani": "character/priest/effect/animation/bluedragon/start1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/bluedragon/start2.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/bluedragon/start3.ani",
     "frame": 0,
     "skip": 0
    }
   ],
-  "character/priest/animation/throwweaponthrow.ani": [
+  "character/priest/animation/bluedragon2.ani": [
    {
-    "ani": "character/priest/effect/animation/throwweapon/chargethrow.ani",
+    "ani": "character/priest/effect/animation/bluedragon/change1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/bluedragon/change2.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/bluedragon/change3.ani",
     "frame": 0,
     "skip": 0
    }
@@ -292,9 +388,27 @@
     "ani": "character/swordman/effect/animation/normalwaveslash.ani",
     "frame": 1,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/normalwave.ani",
+    "frame": 1,
+    "skip": 0,
+    "skill": "normalwave"
+   },
+   {
+    "ani": "character/swordman/effect/animation/icewave.ani",
+    "frame": 1,
+    "skip": 0,
+    "skill": "icewave"
+   },
+   {
+    "ani": "character/swordman/effect/animation/firewave.ani",
+    "frame": 1,
+    "skip": 0,
+    "skill": "firewave"
    }
   ],
-  "character/swordman/animation/vaneslash.ani": [
+  "character/swordman/animation/vaneslashtry.ani": [
    {
     "ani": "character/swordman/effect/animation/vaneslash/upper.ani",
     "frame": 2,
@@ -304,6 +418,13 @@
     "ani": "character/swordman/effect/animation/vaneslash/dust.ani",
     "frame": 2,
     "skip": 140
+   }
+  ],
+  "character/swordman/animation/vaneslash.ani": [
+   {
+    "ani": "character/swordman/effect/animation/vaneslash/smash.ani",
+    "frame": 0,
+    "skip": 0
    }
   ],
   "character/swordman/animation/attack3.ani": [
@@ -416,6 +537,18 @@
     "ani": "character/swordman/effect/animation/hundredsword/slash.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash1normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash1normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
    }
   ],
   "character/swordman/animation/hundredswordmoveslash2.ani": [
@@ -423,6 +556,18 @@
     "ani": "character/swordman/effect/animation/hundredsword/slash.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash2normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash2normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
    }
   ],
   "character/swordman/animation/hundredswordmoveslash3.ani": [
@@ -430,6 +575,18 @@
     "ani": "character/swordman/effect/animation/hundredsword/slash.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash3normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash3normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
    }
   ],
   "character/swordman/animation/hundredswordmoveslash4.ani": [
@@ -437,6 +594,18 @@
     "ani": "character/swordman/effect/animation/hundredsword/slash.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash4normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash4normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
    }
   ],
   "character/swordman/animation/hundredswordmoveslash5.ani": [
@@ -444,6 +613,112 @@
     "ani": "character/swordman/effect/animation/hundredsword/slash.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash5normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash5normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash5dodge.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "02"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponslash5dodge.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "03"
+   }
+  ],
+  "character/swordman/animation/hundredswordmoveready1.ani": [
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready1normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready1normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   }
+  ],
+  "character/swordman/animation/hundredswordmoveready2.ani": [
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready2normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready2normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   }
+  ],
+  "character/swordman/animation/hundredswordmoveready3.ani": [
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready3normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready3normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   }
+  ],
+  "character/swordman/animation/hundredswordmoveready4.ani": [
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready4normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready4normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   }
+  ],
+  "character/swordman/animation/hundredswordmoveready5.ani": [
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready5normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "00"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready5normal.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "01"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready5dodge.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "02"
+   },
+   {
+    "ani": "character/swordman/effect/animation/hundredsword/weaponready5dodge.ani",
+    "frame": 0,
+    "skip": 0,
+    "args": "03"
    }
   ],
   "character/swordman/animation/hundredswordfinish.ani": [
@@ -462,6 +737,121 @@
     "frame": 0,
     "skip": 0,
     "depth": -1
+   }
+  ],
+  "character/swordman/animation/weaponcomboheavy1.ani": [
+   {
+    "ani": "character/swordman/effect/animation/weaponcombo/heavy.ani",
+    "frame": 3,
+    "skip": 180
+   }
+  ],
+  "character/swordman/animation/weaponcomboheavy2.ani": [
+   {
+    "ani": "character/swordman/effect/animation/weaponcombo/heavy.ani",
+    "frame": 3,
+    "skip": 180
+   }
+  ],
+  "character/swordman/animation/weaponcombolight1.ani": [
+   {
+    "ani": "character/swordman/effect/animation/weaponcombo/light.ani",
+    "frame": 2,
+    "skip": 120
+   }
+  ],
+  "character/swordman/animation/weaponcombolight2.ani": [
+   {
+    "ani": "character/swordman/effect/animation/weaponcombo/light.ani",
+    "frame": 2,
+    "skip": 120
+   }
+  ],
+  "character/swordman/animation/weaponcombolight3.ani": [
+   {
+    "ani": "character/swordman/effect/animation/weaponcombo/light.ani",
+    "frame": 2,
+    "skip": 120
+   }
+  ],
+  "character/swordman/animation/frenzy1.ani": [
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword1-1.ani",
+    "frame": 0,
+    "skip": 0,
+    "depth": -1,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword1-3.ani",
+    "frame": 0,
+    "skip": 0,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword1-4.ani",
+    "frame": 3,
+    "skip": 180
+   }
+  ],
+  "character/swordman/animation/frenzy2.ani": [
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword2-1.ani",
+    "frame": 0,
+    "skip": 0,
+    "depth": -1,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword2-3.ani",
+    "frame": 0,
+    "skip": 0,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword2-4.ani",
+    "frame": 1,
+    "skip": 60
+   }
+  ],
+  "character/swordman/animation/frenzy3.ani": [
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword3-1.ani",
+    "frame": 0,
+    "skip": 0,
+    "depth": -1,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword3-3.ani",
+    "frame": 0,
+    "skip": 0,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword3-2.ani",
+    "frame": 2,
+    "skip": 120
+   }
+  ],
+  "character/swordman/animation/frenzy4.ani": [
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword4-1.ani",
+    "frame": 0,
+    "skip": 0,
+    "depth": -1,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword4-3.ani",
+    "frame": 0,
+    "skip": 0,
+    "body": true
+   },
+   {
+    "ani": "character/swordman/effect/animation/frenzy/sword4-2.ani",
+    "frame": 2,
+    "skip": 120
    }
   ],
   "character/fighter/animation/dashpunch.ani": [
@@ -502,7 +892,8 @@
    {
     "ani": "character/fighter/effect/animation/lightningdancekick1.ani",
     "frame": 2,
-    "skip": 70
+    "skip": 70,
+    "skill": "lightningdance"
    }
   ],
   "character/fighter/animation/shoot.ani": [
@@ -510,6 +901,12 @@
     "ani": "character/fighter/effect/animation/energyball/shoot.ani",
     "frame": 0,
     "skip": 0
+   },
+   {
+    "ani": "character/fighter/effect/animation/energyballshoot.ani",
+    "frame": 3,
+    "skip": 0,
+    "skill": "energyball"
    }
   ],
   "character/fighter/animation/shouldercharge.ani": [
@@ -655,6 +1052,14 @@
     "skip": 0
    }
   ],
+  "character/fighter/animation/stompfinish.ani": [
+   {
+    "ani": "character/fighter/effect/animation/stomp/lastkick.ani",
+    "frame": 2,
+    "skip": 450,
+    "skill": "stomp"
+   }
+  ],
   "character/gunner/animation/fastknee.ani": [
    {
     "ani": "character/gunner/effect/animation/fastknee.ani",
@@ -771,6 +1176,32 @@
     ]
    }
   ],
+  "character/gunner/animation/desperadoready1.ani": [
+   {
+    "ani": "character/gunner/effect/animation/desperado/ready1crash.ani",
+    "frame": 6,
+    "skip": 0
+   }
+  ],
+  "character/gunner/animation/desperadoready2.ani": [
+   {
+    "ani": "character/gunner/effect/animation/desperado/ready2crash1.ani",
+    "frame": 3,
+    "skip": 0
+   }
+  ],
+  "character/gunner/animation/desperadoready3.ani": [
+   {
+    "ani": "character/gunner/effect/animation/desperado/ready2crash2.ani",
+    "frame": 3,
+    "skip": 0
+   },
+   {
+    "ani": "character/gunner/effect/animation/desperado/ready3crash.ani",
+    "frame": 3,
+    "skip": 0
+   }
+  ],
   "character/mage/animation/thrust.ani": [
    {
     "ani": "character/mage/effect/animation/thrustover.ani",
@@ -849,6 +1280,12 @@
     "frame": 0,
     "skip": 0,
     "skill": "sunburst"
+   },
+   {
+    "ani": "character/mage/effect/animation/launchfluorescentshoot.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "launchfluorescent"
    }
   ],
   "character/mage/animation/cast1.ani": [
@@ -857,6 +1294,417 @@
     "frame": 0,
     "skip": 0,
     "skill": "thunderstrike"
+   }
+  ],
+  "character/swordman/animation/waveeyeattack1.ani": [
+   {
+    "ani": "character/swordman/effect/animation/waveeye/attack1.ani",
+    "frame": 3,
+    "skip": 150
+   }
+  ],
+  "character/swordman/animation/waveeyeattack2.ani": [
+   {
+    "ani": "character/swordman/effect/animation/waveeye/attack2.ani",
+    "frame": 2,
+    "skip": 100
+   }
+  ],
+  "character/swordman/animation/waveeyeattack3.ani": [
+   {
+    "ani": "character/swordman/effect/animation/waveeye/attack3.ani",
+    "frame": 1,
+    "skip": 50
+   }
+  ],
+  "character/swordman/animation/waveeyewing.ani": [
+   {
+    "ani": "character/swordman/effect/animation/waveeye/wing1.ani",
+    "frame": 0,
+    "skip": 0,
+    "depth": -1
+   },
+   {
+    "ani": "character/swordman/effect/animation/waveeye/wing2.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/fighter/animation/legsuplexkick.ani": [
+   {
+    "ani": "character/fighter/effect/animation/legsuplexgrab.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "legsuplex"
+   },
+   {
+    "ani": "character/fighter/effect/animation/legsuplexkick.ani",
+    "frame": 1,
+    "skip": 0,
+    "skill": "legsuplex"
+   }
+  ],
+  "character/fighter/animation/legsuplexthrow.ani": [
+   {
+    "ani": "character/fighter/effect/animation/legsuplexroll.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "legsuplex"
+   }
+  ],
+  "character/fighter/animation/shouldertackle.ani": [
+   {
+    "ani": "character/fighter/effect/animation/shouldertackle.ani",
+    "frame": 2,
+    "skip": 0,
+    "skill": "shouldertackle"
+   }
+  ],
+  "character/fighter/animation/holduphold.ani": [
+   {
+    "ani": "character/fighter/effect/animation/holdup/hit2.ani",
+    "frame": 1,
+    "skip": 100,
+    "skill": "holdup"
+   }
+  ],
+  "character/fighter/animation/holduphit.ani": [
+   {
+    "ani": "character/fighter/effect/animation/holdup/hit3.ani",
+    "frame": 1,
+    "skip": 70,
+    "skill": "holdup"
+   }
+  ],
+  "character/fighter/animation/mountend.ani": [
+   {
+    "ani": "character/fighter/effect/animation/mountend.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "mount"
+   }
+  ],
+  "character/fighter/animation/crazymountstart.ani": [
+   {
+    "ani": "character/fighter/effect/animation/crazymountstart.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "mount"
+   }
+  ],
+  "character/fighter/animation/crazymountend.ani": [
+   {
+    "ani": "character/fighter/effect/animation/crazymountend.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "mount"
+   }
+  ],
+  "character/fighter/animation/blockbuster.ani": [
+   {
+    "ani": "character/fighter/effect/animation/blockbusterblock1.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "blockbuster"
+   },
+   {
+    "ani": "character/fighter/effect/animation/blockbusterblock2.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "blockbuster"
+   },
+   {
+    "ani": "character/fighter/effect/animation/blockbusterglow.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "blockbuster"
+   }
+  ],
+  "character/gunner/animation/gaebolgpunch.ani": [
+   {
+    "ani": "character/gunner/effect/animation/gaebolgpunch.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/gunner/animation/crossshoot.ani": [
+   {
+    "ani": "character/gunner/effect/animation/crossshoot/gun.ani",
+    "frame": 1,
+    "skip": 50
+   },
+   {
+    "ani": "character/gunner/effect/animation/crossshoot/gunbreak.ani",
+    "frame": 3,
+    "skip": 250
+   },
+   {
+    "ani": "character/gunner/effect/animation/crossshoot/body.ani",
+    "frame": 3,
+    "skip": 250
+   }
+  ],
+  "character/mage/animation/whip.ani": [
+   {
+    "ani": "character/mage/effect/animation/whiptomonsterswing.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "whip"
+   }
+  ],
+  "character/mage/animation/changebellatrixup.ani": [
+   {
+    "ani": "character/mage/effect/animation/bellatrix/changeup1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/changeup2.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/pokethrowtry.ani": [
+   {
+    "ani": "character/mage/effect/animation/pokethrow/try.ani",
+    "frame": 4,
+    "skip": 160
+   }
+  ],
+  "character/mage/animation/pokethrowsmash.ani": [
+   {
+    "ani": "character/mage/effect/animation/pokethrow/smash.ani",
+    "frame": 5,
+    "skip": 400
+   }
+  ],
+  "character/mage/animation/randompiercestrikefinish.ani": [
+   {
+    "ani": "character/mage/effect/animation/randompiercestrike/swing.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/attack1none.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/attack1dodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/attack1.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/attack2none.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/attack2dodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/attack2.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/attack3none.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/attack3dodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/attack3.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/dashattacknone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/dashattackdodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/dashattack.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/jumpattacknone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/jumpattackdodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/jumpattack.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/uppernone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/upperdodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/upper.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/swingnone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/swingdodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/swing1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/swing2.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/bellatrix/swingspark.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/buffnone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/buffdodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/changenone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/changedodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/jumpnone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/jumpdodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/movenone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/movedodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/sitnone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/sitdodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/bellatrix/staynone.ani": [
+   {
+    "ani": "character/mage/animation/bellatrix/staydodge.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/transformflapper.ani": [
+   {
+    "ani": "character/mage/effect/animation/transformflapper/flyflap_n1.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/transformflapper/flyflap_d1.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/transformflapperjump.ani": [
+   {
+    "ani": "character/mage/effect/animation/transformflapper/flyflap_n2.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/mage/effect/animation/transformflapper/flyflap_d2.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/mage/animation/blackmantle.ani": [
+   {
+    "ani": "character/mage/effect/animation/blackmantle/001_down_n.ani",
+    "frame": 5,
+    "skip": 0,
+    "depth": -2
+   },
+   {
+    "ani": "character/mage/effect/animation/blackmantle/002_down_d.ani",
+    "frame": 5,
+    "skip": 0,
+    "depth": -1
+   },
+   {
+    "ani": "character/mage/effect/animation/blackmantle/002_up_n.ani",
+    "frame": 5,
+    "skip": 0,
+    "depth": 1
+   },
+   {
+    "ani": "character/mage/effect/animation/blackmantle/001_up_d.ani",
+    "frame": 5,
+    "skip": 0,
+    "depth": 2
+   }
+  ],
+  "character/priest/animation/spincutter1.ani": [
+   {
+    "ani": "character/priest/effect/animation/spincutter/throw/4_rope_normal.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/spincutter/throw/4_rope_normal_0.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/spincutter/throw/5_rope_dodge.ani",
+    "frame": 0,
+    "skip": 0
+   },
+   {
+    "ani": "character/priest/effect/animation/spincutter/throw/5_rope_dodge_0.ani",
+    "frame": 0,
+    "skip": 0
+   }
+  ],
+  "character/swordman/animation/ghoststepslashready.ani": [
+   {
+    "ani": "character/swordman/effect/animation/ghoststep/slashready1.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "ghoststepslash"
+   },
+   {
+    "ani": "character/swordman/effect/animation/ghoststep/slashready2.ani",
+    "frame": 0,
+    "skip": 0,
+    "skill": "ghoststepslash"
    }
   ]
  }

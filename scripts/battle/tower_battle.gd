@@ -51,6 +51,7 @@ func _ready() -> void:
 	world.draw_debug = false
 	add_child(world)
 	world.set_physics_process(false)
+	world.shake.connect(shake_for)
 	world.hit_resolved.connect(_on_hit_resolved)
 	world.hit_resolved.connect(func(hit: Dictionary) -> void:
 		var att = hit.get("attacker")

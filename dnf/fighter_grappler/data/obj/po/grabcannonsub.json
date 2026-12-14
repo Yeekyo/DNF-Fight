@@ -1,0 +1,1 @@
+{"src":"passiveobject/character/fighter/grabcannonsub.obj","raw":{},"name":"抓轰炮的范围伤害","floating_height":1,"layer":"[normal]","pass_type":"[pass all]","piercing_power":1000,"motions":{"basic motion":["po/animation/grabcannonsub"]},"attack_info":["po/attackinfo/grabcannonsub"]}

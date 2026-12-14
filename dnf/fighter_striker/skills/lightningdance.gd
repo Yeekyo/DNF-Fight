@@ -16,6 +16,11 @@ const MAX_Z := 150.0
 const SIDE_DX := 45.0
 const MOVE_SPEED := 1.6
 const DASH_MS := 80.0      # 估：每次移动的耗时
+## 特效：每次冲刺在起点播电光残影 lightningdancemove1~4（图长 70/150/230/310px，按冲刺距离选最接近的一张；
+##   图以原点为中心旋转 180°，光球在原点、光尾朝前方，所以朝向取冲刺方向）；每次命中在目标处播电击 lightningdancehit。
+const FX := "character/fighter/effect/animation/"
+const MOVE_LENS := [70.0, 150.0, 230.0, 310.0]
+const HIT_DZ := 45.0       # 估：电击图以原点为中心，放在目标身体中部
 
 var _from := Vector3.ZERO
 var _to := Vector3.ZERO
@@ -66,6 +71,7 @@ func _next_move() -> void:
 	_to = Vector3(t.pos.x + _side * SIDE_DX, t.pos.y, owner.pos.z)
 	_dash_ms = 0.0
 	owner.facing = 1 if _to.x >= _from.x else -1
+	_move_fx()
 	owner.cur_atk = null
 	owner.invincible_ms = maxf(owner.invincible_ms, DASH_MS + 150.0)
 	play("dash", "none")
@@ -77,3 +83,21 @@ func _kick() -> void:
 	play("attack4")
 	owner.ani.speed *= MOVE_SPEED
 	set_attack("lightningdance", prop(1, 55.0))
+
+
+## 冲刺残影：按冲刺距离选最接近的 moveN，在起点按冲刺方向播放。
+func _move_fx() -> void:
+	if owner.world == null:
+		return
+	var dist := Vector2(_to.x - _from.x, _to.y - _from.y).length()
+	var best := 0
+	for i in MOVE_LENS.size():
+		if absf(float(MOVE_LENS[i]) - dist) < absf(float(MOVE_LENS[best]) - dist):
+			best = i
+	owner.world.play_fx(FX + "lightningdancemove%d.ani" % (best + 1), _from, owner.facing, {})
+
+
+func on_hit(target, _info, _dmg) -> void:
+	if owner.world != null and target != null:
+		var at: Vector3 = target.pos + Vector3(0, 0, HIT_DZ)
+		owner.world.play_fx(FX + "lightningdancehit.ani", at, owner.facing, {})

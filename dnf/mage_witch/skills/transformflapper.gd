@@ -28,11 +28,13 @@ func on_start() -> void:
 	var mul: float = pick(_res, 0.5, 1.0, 1.0)
 	set_attack("attackinfo/transformflapper%s" % ("ex" if ex else ""), lv(8, 209.0) * mul, lv(0, 209.0) * mul)
 	owner.fx_once({"ani": FX + "transformflapper/%s_n.ani" % _res})
+	owner.fx_once({"ani": FX + "transformflapper/%s_d.ani" % _res})   # 同帧同位置的加色发光层
 
 
 func on_frame(i: int, _f: Dictionary) -> void:
 	if i == (2 if owner.ani_rel.contains("jump") else 8):
 		owner.fx_once({"ani": FX + "transformflapper/finish_%s_n.ani" % _res})
+		owner.fx_once({"ani": FX + "transformflapper/finish_%s_d.ani" % _res})
 
 
 func on_hit(target, _info: DnfAttackInfo, dmg: int) -> void:

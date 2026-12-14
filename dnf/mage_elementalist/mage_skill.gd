@@ -257,6 +257,32 @@ func set_obj_motion(o: DnfPassiveObject, rel: String, scale := 1.0) -> void:
 	scale_obj_boxes(o, scale)
 
 
+## 只显示的地面魔法阵（原版图只有左上 1/4 椭圆，程序四向镜像拼整圈，如天雷游标 thunderstrikearea、属性轰炸 elementalshowerarea）：
+## 在世界坐标 at 生成两个朝向相反的空物件（左右镜像），各挂 原图 + vflip 两层贴地常驻循环。返回 [物件, 物件]，用 move_ring / kill_ring 控制。
+## （不用 mirror 键：贴地层每帧被渲染层按物件朝向覆盖 facing，ground + mirror 组合不生效，所以拆成两个反向物件。）
+func ground_ring(at: Vector3, ani_path: String, ms := 60000.0) -> Array:
+	var objs: Array = []
+	for f in [1, -1]:
+		var o := spawn_at("", Vector3(at.x, at.y, 0.0), f, {"life_ms": ms})
+		o.info = null
+		o.set_buff_fx("ring", {"loop": [{"ani": ani_path, "ground": true}, {"ani": ani_path, "ground": true, "vflip": true}]})
+		objs.append(o)
+	return objs
+
+
+func move_ring(objs: Array, at: Vector3) -> void:
+	for o in objs:
+		if is_instance_valid(o) and not o.dead:
+			o.pos = Vector3(at.x, at.y, 0.0)
+
+
+func kill_ring(objs: Array) -> void:
+	for o in objs:
+		if is_instance_valid(o) and not o.dead:
+			o.kill()
+	objs.clear()
+
+
 ## 按“大小比率”缩放投射物攻击框（横向/纵深以框中心缩放，高度从框底向上缩放）。
 ## 原版大小比率作用于整个对象（图像与判定框一起缩放）。ani 数据是缓存共享的，这里深拷贝后再改。
 func scale_obj_boxes(o: DnfPassiveObject, s: float) -> void:

@@ -75,6 +75,11 @@ var mods := {}
 ## 技能在状态开始时 set_buff_fx、结束时 clear_buff_fx；一次性特效（受击闪光等）用 fx_once。
 var buff_fx := {}
 var fx_events: Array = []      # [{id, e}]，渲染层按 id 增量播放
+## 全屏遮罩（渲染层 scripts/render/screen_fx.gd 只读，只影响画面）：key → {"color": [r,g,b], "alpha", "fade_in_ms", "fade_out_ms"}
+var screen_dim := {}
+## 技能设置的常驻效果层（原版 setEffectLayer，只影响画面）：{"mode": StatusFx.Mode, "color": Color, "alpha": 0~1}，空 = 无。
+## 异常状态的效果层优先（冰冻 / 中毒 / 出血等期间显示状态色，结束后恢复）。例：血之狂暴全身变红（frenzy.gd）。
+var effect_layer := {}
 var fx_seq := 0
 
 
@@ -227,6 +232,31 @@ func weapon_hit(info: DnfAttackInfo) -> Dictionary:
 		if info.hit_params.size() >= 2 and float(info.hit_params[1]) >= 0.0:
 			impact = float(info.hit_params[1])
 	return {"type": t, "blood": blood, "hitstop_ms": stop * DnfConst.WEAPON_HITSTOP_SCALE if stop >= 0.0 else -1.0, "impact": impact}
+
+
+## 命中率加成（%，正 = 更准）：武器 [stuck] 取反（DnfConst.WEAPON_STUCK）+ mods.hit_pct（血之狂暴 +、暗天波动眼领域 − 等）
+## − 失明 params.hit。公平决斗场基础命中为 0（chr / fairpvpstat 无此字段）。用于 DnfWorld.miss_chance。
+func hit_rate() -> float:
+	var ws: Array = DnfConst.WEAPON_STUCK.get(weapon_id, [0, 0])
+	return -float(ws[0]) + float(mods.get("hit_pct", 0.0)) - status.param("blind", "hit", 0.0)
+
+
+## 回避率（%）：武器 [stuck resistance]（0.1% 单位）+ mods.evasion_pct。基础为 0。
+func evasion_rate() -> float:
+	var ws: Array = DnfConst.WEAPON_STUCK.get(weapon_id, [0, 0])
+	return float(ws[1]) / 10.0 + float(mods.get("evasion_pct", 0.0))
+
+
+## 异常状态抗性（原版点数，1000 = 免疫）：mods.status_resist（全部异常状态，暴走等）+ mods.<kind>_resist（单项，如 stun_resist）。
+## 由 DnfStatus.apply 使用（见该文件头）。
+func status_resist(kind: String) -> float:
+	return float(mods.get("status_resist", 0.0)) + float(mods.get(kind + "_resist", 0.0))
+
+
+## 攻击力加成（%）：mods.phys_atk_pct / mag_atk_pct + 力量 / 智力点数（mods.str / mods.int）按 DnfConst.stat_pct 换算。
+func atk_pct(magic: bool) -> float:
+	return float(mods.get("mag_atk_pct" if magic else "phys_atk_pct", 0.0)) \
+		+ DnfConst.stat_pct(float(mods.get("int" if magic else "str", 0.0)))
 
 
 ## 速率：USE_STAT_SPEED=false 时恒为 1，只叠加被动修正。
@@ -787,9 +817,13 @@ func area_hit(local_box: Array, info: DnfAttackInfo, max_targets := 0) -> int:
 			cands.append(t)
 	cands.sort_custom(func(a, b): return absf(a.pos.x - pos.x) < absf(b.pos.x - pos.x))
 	var n := 0
+	var tried := 0
 	for t in cands:
-		if max_targets > 0 and n >= max_targets:
+		if max_targets > 0 and tried >= max_targets:
 			break
+		tried += 1
+		if world.roll_miss(self, t, info):   # MISS：不结算、不触发命中回调、不计入返回的命中数，但占用目标名额
+			continue
 		var dmg: int = world.apply_hit(self, t, info)
 		on_attack_hit(t, info, dmg)
 		n += 1
@@ -1007,6 +1041,19 @@ func on_attack_hit(target, info: DnfAttackInfo, dmg: int, from_object = null) ->
 	var s: DnfSkill = from_object.skill if from_object != null else cur_skill
 	if s != null and (from_object != null or info.source == s.key or info == cur_atk):
 		s.on_hit(target, info, dmg)
+		_auto_shake(s)
+
+
+const SHAKE_MAX_MS := 2000.0
+## 原版 skl [shake screen]（强度, 毫秒）：每次施放首次命中时震屏（时机估：原版由程序决定，取首次命中）。只影响画面。
+func _auto_shake(s: DnfSkill) -> void:
+	if not s.auto_shake or world == null or s.vars.get("_shaken", false):
+		return
+	var sh = s.data.get("shake_screen")
+	if sh is Array and sh.size() >= 2:
+		s.vars["_shaken"] = true
+		# 上限 2 秒（估）：59 个技能中 56 个在 100~800ms，怒气爆发 [2, 10000] 明显异常（疑为原版数据笔误）
+		world.request_shake(float(sh[0]), minf(float(sh[1]), SHAKE_MAX_MS))
 
 
 # ================================================================== 判定框

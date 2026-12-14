@@ -65,7 +65,8 @@ func on_landed() -> void:
 	var bm: DnfSkill = owner.mastery("bluntmastery")
 	if bm != null:   # 钝器精通：冲击波范围 +prop(6)%
 		s *= 1.0 + bm.prop(6, 100.0) / 100.0
-	var p := spawn("po/ashenforksub", Vector3(20, 0, 0), {"pct": 0.0, "fixed": prop(1, 198.0)})
+	# life_ms 540：叠加层 ashenforksubdust（9×43+150ms）比主动画（6×55ms，后两帧无攻击框）长，延长存活让扬尘播完（估）
+	var p := spawn("po/ashenforksub", Vector3(20, 0, 0), {"pct": 0.0, "fixed": prop(1, 198.0), "life_ms": 540.0})
 	owner.scale_object_boxes(p, s, s, 1.0)
 	var hm: DnfSkill = owner.mastery("heavyswordmastery")
 	if hm != null:   # 巨剑精通：多段物理攻击力 prop(7) = 16%（估：同一冲击波追加一次判定）
